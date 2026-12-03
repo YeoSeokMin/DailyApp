@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:12:38.145Z",
+  "generatedAt": "2026-12-03T15:19:02.568Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
@@ -34,6 +34,23 @@
       "avgScore": 6.95
     },
     {
+      "category": "Social Networking",
+      "currentCount": 7,
+      "previousCount": 2,
+      "changePercent": 250,
+      "changeDirection": "up",
+      "apps": [
+        "foo ふー",
+        "setlog",
+        "Вкусняшка: гуляем вместе",
+        "Bump: 마지막 소셜 네트워크",
+        "Piik",
+        "원톡(WONTOK): AI 에이전트 톡",
+        "frenzy - friends only"
+      ],
+      "avgScore": 7.3428571428571425
+    },
+    {
       "category": "Entertainment",
       "currentCount": 8,
       "previousCount": 3,
@@ -52,31 +69,38 @@
       "avgScore": 6.85
     },
     {
-      "category": "Social Networking",
-      "currentCount": 5,
-      "previousCount": 2,
-      "changePercent": 150,
+      "category": "Graphics & Design",
+      "currentCount": 2,
+      "previousCount": 1,
+      "changePercent": 100,
       "changeDirection": "up",
       "apps": [
-        "Вкусняшка: гуляем вместе",
-        "Bump: 마지막 소셜 네트워크",
-        "Piik",
-        "원톡(WONTOK): AI 에이전트 톡",
-        "frenzy - friends only"
+        "AltoPaint: Oil & Watercolor",
+        "Artmate: Drawing Together"
       ],
-      "avgScore": 7.42
+      "avgScore": 7.1
     },
     {
-      "category": "News",
-      "currentCount": 2,
+      "category": "Food & Drink",
+      "currentCount": 1,
       "previousCount": 0,
       "changePercent": 100,
       "changeDirection": "up",
       "apps": [
-        "현지뉴스",
-        "CrimeRadar by TownTalk"
+        "Too Good To Go:おいしい選択をはじめよう"
       ],
-      "avgScore": 7.1
+      "avgScore": 8.5
+    },
+    {
+      "category": "Business",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ"
+      ],
+      "avgScore": 8.5
     },
     {
       "category": "Music Creation",
@@ -134,50 +158,10 @@
       "avgScore": 5.5
     },
     {
-      "category": "Artificial Intelligence",
-      "currentCount": 2,
-      "previousCount": 1,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "피클: 나만의 AI 에이전트",
-        "zeta - AIキャラ・あなたの推しとロールプレイチャット"
-      ],
-      "avgScore": 7.85
-    },
-    {
-      "category": "Navigation",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "山でこまったときに開くアプリ"
-      ],
-      "avgScore": 7.2
-    },
-    {
-      "category": "Photo & Video",
-      "currentCount": 7,
-      "previousCount": 4,
-      "changePercent": 75,
-      "changeDirection": "up",
-      "apps": [
-        "IIWII: Film Simulation Camera",
-        "GR Snap - 리코 GR Image Sync",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "Posera: 사진 포즈 가이드 카메라",
-        "nuan - フィルムカメラとRAW現像",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "아띠모 - 사진 정리 · 밀착인화"
-      ],
-      "avgScore": 7.299999999999999
-    },
-    {
       "category": "Utilities",
-      "currentCount": 9,
-      "previousCount": 7,
-      "changePercent": 29,
+      "currentCount": 8,
+      "previousCount": 5,
+      "changePercent": 60,
       "changeDirection": "up",
       "apps": [
         "WakeBox",
@@ -187,25 +171,9 @@
         "Fold Counter",
         "詐欺対策 by NTTタウンページ",
         "ストレージを埋める",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "키냥: 기계식 키보드 타자 소리·키캡 꾸미기 테마"
+        "Wingboard｜Duo対応 片手・左右キーボード"
       ],
-      "avgScore": 6.644444444444445
-    },
-    {
-      "category": "Shopping",
-      "currentCount": 5,
-      "previousCount": 4,
-      "changePercent": 25,
-      "changeDirection": "up",
-      "apps": [
-        "GovAuctions.com - Shop Surplus",
-        "GoWish - Your Digital Wishlist",
-        "DealSeek: Coupons & Discounts",
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "カウシェ - テレビ等で紹介多数！ショッピングアプリ"
-      ],
-      "avgScore": 7.26
+      "avgScore": 6.5375000000000005
     },
     {
       "category": "Music",
@@ -226,41 +194,41 @@
   ],
   "decliningCategories": [
     {
-      "category": "Health & Fitness",
+      "category": "Lifestyle",
+      "currentCount": 3,
+      "previousCount": 5,
+      "changePercent": -40,
+      "changeDirection": "down",
+      "apps": [
+        "Tots Weather",
+        "공군 PTSD 알람",
+        "아파트아이 - 아파트 생활 필수 앱"
+      ],
+      "avgScore": 6.833333333333333
+    },
+    {
+      "category": "Shopping",
+      "currentCount": 3,
+      "previousCount": 6,
+      "changePercent": -50,
+      "changeDirection": "down",
+      "apps": [
+        "GovAuctions.com - Shop Surplus",
+        "GoWish - Your Digital Wishlist",
+        "DealSeek: Coupons & Discounts"
+      ],
+      "avgScore": 7.166666666666667
+    },
+    {
+      "category": "Artificial Intelligence",
       "currentCount": 1,
       "previousCount": 2,
       "changePercent": -50,
       "changeDirection": "down",
       "apps": [
-        "The Birth Bag"
+        "피클: 나만의 AI 에이전트"
       ],
-      "avgScore": 6.5
-    },
-    {
-      "category": "Lifestyle",
-      "currentCount": 3,
-      "previousCount": 6,
-      "changePercent": -50,
-      "changeDirection": "down",
-      "apps": [
-        "공군 PTSD 알람",
-        "아파트아이 - 아파트 생활 필수 앱",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
-      ],
-      "avgScore": 6.933333333333334
-    },
-    {
-      "category": "Productivity",
-      "currentCount": 3,
-      "previousCount": 6,
-      "changePercent": -50,
-      "changeDirection": "down",
-      "apps": [
-        "AI 정리기 - 똑똑한 정리",
-        "AnySchedule - 공유 캘린더·일정 관리 플래너",
-        "노그미: AI 녹음 노트"
-      ],
-      "avgScore": 7.5
+      "avgScore": 7.8
     },
     {
       "category": "Photography",
@@ -287,16 +255,78 @@
     {
       "category": "Health and Fitness",
       "currentCount": 1,
-      "previousCount": 3,
-      "changePercent": -67,
+      "previousCount": 2,
+      "changePercent": -50,
       "changeDirection": "down",
       "apps": [
         "AHEALTH: Get Healthy Get Paid"
       ],
       "avgScore": 8.1
+    },
+    {
+      "category": "Productivity",
+      "currentCount": 3,
+      "previousCount": 7,
+      "changePercent": -57,
+      "changeDirection": "down",
+      "apps": [
+        "Knowledge Horizon",
+        "AI 정리기 - 똑똑한 정리",
+        "AnySchedule - 공유 캘린더·일정 관리 플래너"
+      ],
+      "avgScore": 7.166666666666667
     }
   ],
   "stableCategories": [
+    {
+      "category": "Books",
+      "currentCount": 1,
+      "previousCount": 1,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "Berry eReader"
+      ],
+      "avgScore": 5.8
+    },
+    {
+      "category": "Health & Fitness",
+      "currentCount": 2,
+      "previousCount": 2,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "The Birth Bag"
+      ],
+      "avgScore": 7.15
+    },
+    {
+      "category": "Photo & Video",
+      "currentCount": 5,
+      "previousCount": 5,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "IIWII: Film Simulation Camera",
+        "GR Snap - 리코 GR Image Sync",
+        "뭉게 - 텍스트로 스토리 꾸미기",
+        "Posera: 사진 포즈 가이드 카메라",
+        "nuan - フィルムカメラとRAW現像"
+      ],
+      "avgScore": 7.159999999999999
+    },
+    {
+      "category": "News",
+      "currentCount": 1,
+      "previousCount": 1,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "현지뉴스"
+      ],
+      "avgScore": 7
+    },
     {
       "category": "Medical",
       "currentCount": 1,
@@ -324,8 +354,16 @@
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 55,
+      "count": 53,
       "apps": [
+        "Tots Weather",
+        "foo ふー",
+        "AltoPaint: Oil & Watercolor",
+        "Berry eReader",
+        "Knowledge Horizon",
+        "Too Good To Go:おいしい選択をはじめよう",
+        "Artmate: Drawing Together",
+        "setlog",
         "IIWII: Film Simulation Camera",
         "Able2Control",
         "Вкусняшка: гуляем вместе",
@@ -370,24 +408,17 @@
         "GoWish - Your Digital Wishlist",
         "캐시모어-영수증 앱테크, 돈버는앱 현금 캐시백 리워드",
         "ReelShort - 드라마 및 TV 스트리밍",
-        "DealSeek: Coupons & Discounts",
-        "노그미: AI 녹음 노트",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "아띠모 - 사진 정리 · 밀착인화",
-        "키냥: 기계식 키보드 타자 소리·키캡 꾸미기 테마",
-        "山でこまったときに開くアプリ",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "zeta - AIキャラ・あなたの推しとロールプレイチャット",
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "CrimeRadar by TownTalk",
-        "カウシェ - テレビ等で紹介多数！ショッピングアプリ"
+        "DealSeek: Coupons & Discounts"
       ]
     },
     {
       "keyword": "1인개발가능",
       "category": "tag",
-      "count": 38,
+      "count": 36,
       "apps": [
+        "Tots Weather",
+        "Berry eReader",
+        "setlog",
         "IIWII: Film Simulation Camera",
         "Able2Control",
         "Drink the Ocean!",
@@ -420,19 +451,15 @@
         "frenzy - friends only",
         "AHEALTH: Get Healthy Get Paid",
         "GoWish - Your Digital Wishlist",
-        "DealSeek: Coupons & Discounts",
-        "노그미: AI 녹음 노트",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "아띠모 - 사진 정리 · 밀착인화",
-        "키냥: 기계식 키보드 타자 소리·키캡 꾸미기 테마",
-        "山でこまったときに開くアプリ"
+        "DealSeek: Coupons & Discounts"
       ]
     },
     {
       "keyword": "AI",
       "category": "ai",
-      "count": 16,
+      "count": 15,
       "apps": [
+        "AltoPaint: Oil & Watercolor",
         "원톡(WONTOK): AI 에이전트 톡",
         "Suno 수노 - AI 음악 & 노래",
         "크랙 - 내가 주인공인 웹소설, AI 채팅",
@@ -444,15 +471,13 @@
         "PayMe - Claim Your Money",
         "詐欺対策 by NTTタウンページ",
         "AHEALTH: Get Healthy Get Paid",
-        "DealSeek: Coupons & Discounts",
-        "노그미: AI 녹음 노트",
-        "zeta - AIキャラ・あなたの推しとロールプレイチャット"
+        "DealSeek: Coupons & Discounts"
       ]
     },
     {
       "keyword": "커뮤니티",
       "category": "social",
-      "count": 14,
+      "count": 13,
       "apps": [
         "M8 Music Tracker",
         "Вкусняшка: гуляем вместе",
@@ -463,8 +488,7 @@
         "Tapit - AI 게임 만들기",
         "아파트아이 - 아파트 생활 필수 앱",
         "AnySchedule - 공유 캘린더·일정 관리 플래너",
-        "Rips by Triumph",
-        "山でこまったときに開くアプリ"
+        "Rips by Triumph"
       ]
     },
     {
@@ -490,8 +514,11 @@
     {
       "keyword": "소셜",
       "category": "social",
-      "count": 10,
+      "count": 12,
       "apps": [
+        "foo ふー",
+        "Artmate: Drawing Together",
+        "setlog",
         "Вкусняшка: гуляем вместе",
         "Bump: 마지막 소셜 네트워크",
         "Piik",
@@ -500,8 +527,7 @@
         "뭉게 - 텍스트로 스토리 꾸미기",
         "Rips by Triumph",
         "frenzy - friends only",
-        "GoWish - Your Digital Wishlist",
-        "カウシェ - テレビ等で紹介多数！ショッピングアプリ"
+        "GoWish - Your Digital Wishlist"
       ]
     },
     {
@@ -518,19 +544,6 @@
       ]
     },
     {
-      "keyword": "구독모델",
-      "category": "tag",
-      "count": 6,
-      "apps": [
-        "원톡(WONTOK): AI 에이전트 톡",
-        "Anatomy Recall: 3D 인체 해부학",
-        "Suno 수노 - AI 음악 & 노래",
-        "피클: 나만의 AI 에이전트",
-        "AI 정리기 - 똑똑한 정리",
-        "zeta - AIキャラ・あなたの推しとロールプレイチャット"
-      ]
-    },
-    {
       "keyword": "스트리밍",
       "category": "creator",
       "count": 6,
@@ -541,6 +554,28 @@
         "NostalgicPod",
         "DramaBox - 미니시리즈 스트리밍 플레이어",
         "ReelShort - 드라마 및 TV 스트리밍"
+      ]
+    },
+    {
+      "keyword": "헬스케어",
+      "category": "health",
+      "count": 5,
+      "apps": [
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "The Birth Bag",
+        "AHEALTH: Get Healthy Get Paid"
+      ]
+    },
+    {
+      "keyword": "AR",
+      "category": "ar_vr",
+      "count": 5,
+      "apps": [
+        "Artmate: Drawing Together",
+        "Sidefill: Safari용 화면 끝까지 브라우징",
+        "Open Screen Sharing",
+        "Posera: 사진 포즈 가이드 카메라",
+        "Wingboard｜Duo対応 片手・左右キーボード"
       ]
     },
     {
@@ -556,26 +591,15 @@
       ]
     },
     {
-      "keyword": "AR",
-      "category": "ar_vr",
+      "keyword": "구독모델",
+      "category": "tag",
       "count": 5,
       "apps": [
-        "Sidefill: Safari용 화면 끝까지 브라우징",
-        "Open Screen Sharing",
-        "Posera: 사진 포즈 가이드 카메라",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "CrimeRadar by TownTalk"
-      ]
-    },
-    {
-      "keyword": "크리에이터",
-      "category": "creator",
-      "count": 5,
-      "apps": [
+        "원톡(WONTOK): AI 에이전트 톡",
+        "Anatomy Recall: 3D 인체 해부학",
         "Suno 수노 - AI 음악 & 노래",
-        "Tapit - AI 게임 만들기",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "tomatolayer - 레퍼런스 구도 카메라"
+        "피클: 나만의 AI 에이전트",
+        "AI 정리기 - 똑똑한 정리"
       ]
     },
     {
@@ -591,14 +615,13 @@
       ]
     },
     {
-      "keyword": "니치마켓",
-      "category": "tag",
+      "keyword": "크리에이터",
+      "category": "creator",
       "count": 4,
       "apps": [
-        "M8 Music Tracker",
-        "GigClick: Metronome, Setlist",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "키냥: 기계식 키보드 타자 소리·키캡 꾸미기 테마"
+        "Suno 수노 - AI 음악 & 노래",
+        "Tapit - AI 게임 만들기",
+        "뭉게 - 텍스트로 스토리 꾸미기"
       ]
     },
     {
@@ -624,83 +647,82 @@
       ]
     },
     {
-      "keyword": "일본시장",
-      "category": "tag",
-      "count": 4,
-      "apps": [
-        "複線図トレーニング｜第二種電気工事士",
-        "現金出納帳Pro",
-        "詐欺対策 by NTTタウンページ",
-        "カウシェ - テレビ等で紹介多数！ショッピングアプリ"
-      ]
-    },
-    {
-      "keyword": "사진앱",
+      "keyword": "니치마켓",
       "category": "tag",
       "count": 3,
       "apps": [
-        "IIWII: Film Simulation Camera",
-        "Posera: 사진 포즈 가이드 카메라",
-        "nuan - フィルムカメラとRAW現像"
+        "Tots Weather",
+        "M8 Music Tracker",
+        "GigClick: Metronome, Setlist"
       ]
     },
     {
-      "keyword": "생산성",
+      "keyword": "소셜앱",
       "category": "tag",
       "count": 3,
       "apps": [
-        "WakeBox",
-        "AI 정리기 - 똑똑한 정리",
-        "AnySchedule - 공유 캘린더·일정 관리 플래너"
+        "foo ふー",
+        "setlog",
+        "frenzy - friends only"
       ]
     },
     {
-      "keyword": "에듀테크",
+      "keyword": "마켓플레이스",
       "category": "tag",
       "count": 3,
       "apps": [
-        "Anatomy Recall: 3D 인체 해부학",
-        "複線図トレーニング｜第二種電気工事士",
-        "Hanzumio: 신수와 배우는 중국어"
+        "Too Good To Go:おいしい選択をはじめよう",
+        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+        "GovAuctions.com - Shop Surplus"
+      ]
+    },
+    {
+      "keyword": "매칭",
+      "category": "social",
+      "count": 3,
+      "apps": [
+        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+        "Вкусняшка: гуляем вместе",
+        "Pragmatic Audio PEQ"
       ]
     }
   ],
   "pricingTrends": {
     "distribution": {
       "free": {
-        "count": 49,
-        "percent": 70,
+        "count": 44,
+        "percent": 63,
         "examples": [
-          "Вкусняшка: гуляем вместе",
-          "Drink the Ocean!",
-          "Bump: 마지막 소셜 네트워크"
+          "foo ふー",
+          "AltoPaint: Oil & Watercolor",
+          "Artmate: Drawing Together"
         ]
       },
       "freemium": {
-        "count": 57,
-        "percent": 81,
+        "count": 56,
+        "percent": 80,
         "examples": [
-          "M8 Music Tracker",
-          "IIWII: Film Simulation Camera",
-          "Вкусняшка: гуляем вместе"
+          "Tots Weather",
+          "foo ふー",
+          "AltoPaint: Oil & Watercolor"
         ]
       },
       "subscription": {
-        "count": 47,
-        "percent": 67,
+        "count": 48,
+        "percent": 69,
         "examples": [
-          "Able2Control",
-          "Вкусняшка: гуляем вместе",
-          "Bump: 마지막 소셜 네트워크"
+          "Tots Weather",
+          "foo ふー",
+          "Berry eReader"
         ]
       },
       "onetime": {
-        "count": 32,
-        "percent": 46,
+        "count": 34,
+        "percent": 49,
         "examples": [
-          "M8 Music Tracker",
-          "IIWII: Film Simulation Camera",
-          "Able2Control"
+          "Tots Weather",
+          "AltoPaint: Oil & Watercolor",
+          "Berry eReader"
         ]
       },
       "unknown": {
@@ -711,12 +733,12 @@
     },
     "dominant": {
       "model": "freemium",
-      "count": 57,
-      "percent": 81,
+      "count": 56,
+      "percent": 80,
       "examples": [
-        "M8 Music Tracker",
-        "IIWII: Film Simulation Camera",
-        "Вкусняшка: гуляем вместе"
+        "Tots Weather",
+        "foo ふー",
+        "AltoPaint: Oil & Watercolor"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -724,33 +746,33 @@
   "techTrends": {
     "trends": [
       {
-        "tech": "ai",
-        "count": 16,
-        "percent": 23,
+        "tech": "social",
+        "count": 17,
+        "percent": 24,
         "apps": [
-          "원톡(WONTOK): AI 에이전트 톡",
-          "Suno 수노 - AI 음악 & 노래",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅",
-          "CoinScope: AI Identifier",
-          "Scoopz: Real Life, Real Videos"
+          "foo ふー",
+          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+          "Artmate: Drawing Together",
+          "setlog",
+          "M8 Music Tracker"
         ]
       },
       {
-        "tech": "social",
+        "tech": "ai",
         "count": 15,
         "percent": 21,
         "apps": [
-          "M8 Music Tracker",
-          "Вкусняшка: гуляем вместе",
-          "Bump: 마지막 소셜 네트워크",
-          "현지뉴스",
-          "Piik"
+          "AltoPaint: Oil & Watercolor",
+          "원톡(WONTOK): AI 에이전트 톡",
+          "Suno 수노 - AI 음악 & 노래",
+          "크랙 - 내가 주인공인 웹소설, AI 채팅",
+          "CoinScope: AI Identifier"
         ]
       },
       {
         "tech": "creator",
-        "count": 12,
-        "percent": 17,
+        "count": 11,
+        "percent": 16,
         "apps": [
           "Suno 수노 - AI 음악 & 노래",
           "크랙 - 내가 주인공인 웹소설, AI 채팅",
@@ -761,26 +783,14 @@
       },
       {
         "tech": "ar_vr",
-        "count": 10,
-        "percent": 14,
+        "count": 9,
+        "percent": 13,
         "apps": [
+          "Artmate: Drawing Together",
           "WakeBox",
           "Anatomy Recall: 3D 인체 해부학",
           "Sidefill: Safari용 화면 끝까지 브라우징",
-          "Open Screen Sharing",
-          "Fold Counter"
-        ]
-      },
-      {
-        "tech": "productivity",
-        "count": 5,
-        "percent": 7,
-        "apps": [
-          "Open Screen Sharing",
-          "피클: 나만의 AI 에이전트",
-          "AnySchedule - 공유 캘린더·일정 관리 플래너",
-          "아띠모 - 사진 정리 · 밀착인화",
-          "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
+          "Open Screen Sharing"
         ]
       },
       {
@@ -796,6 +806,26 @@
         ]
       },
       {
+        "tech": "productivity",
+        "count": 4,
+        "percent": 6,
+        "apps": [
+          "Artmate: Drawing Together",
+          "Open Screen Sharing",
+          "피클: 나만의 AI 에이전트",
+          "AnySchedule - 공유 캘린더·일정 관리 플래너"
+        ]
+      },
+      {
+        "tech": "health",
+        "count": 2,
+        "percent": 3,
+        "apps": [
+          "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+          "AHEALTH: Get Healthy Get Paid"
+        ]
+      },
+      {
         "tech": "fintech",
         "count": 2,
         "percent": 3,
@@ -803,57 +833,49 @@
           "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
           "損保大学課程 法律単位 問題集 損害保険大学課程専門コース"
         ]
-      },
-      {
-        "tech": "health",
-        "count": 1,
-        "percent": 1,
-        "apps": [
-          "AHEALTH: Get Healthy Get Paid"
-        ]
       }
     ],
     "dominant": {
-      "tech": "ai",
-      "count": 16,
-      "percent": 23,
+      "tech": "social",
+      "count": 17,
+      "percent": 24,
       "apps": [
-        "원톡(WONTOK): AI 에이전트 톡",
-        "Suno 수노 - AI 음악 & 노래",
-        "크랙 - 내가 주인공인 웹소설, AI 채팅",
-        "CoinScope: AI Identifier",
-        "Scoopz: Real Life, Real Videos"
+        "foo ふー",
+        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+        "Artmate: Drawing Together",
+        "setlog",
+        "M8 Music Tracker"
       ]
     },
     "emerging": [
       {
-        "tech": "ai",
-        "count": 16,
-        "percent": 23,
+        "tech": "social",
+        "count": 17,
+        "percent": 24,
         "apps": [
-          "원톡(WONTOK): AI 에이전트 톡",
-          "Suno 수노 - AI 음악 & 노래",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅",
-          "CoinScope: AI Identifier",
-          "Scoopz: Real Life, Real Videos"
+          "foo ふー",
+          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+          "Artmate: Drawing Together",
+          "setlog",
+          "M8 Music Tracker"
         ]
       },
       {
-        "tech": "social",
+        "tech": "ai",
         "count": 15,
         "percent": 21,
         "apps": [
-          "M8 Music Tracker",
-          "Вкусняшка: гуляем вместе",
-          "Bump: 마지막 소셜 네트워크",
-          "현지뉴스",
-          "Piik"
+          "AltoPaint: Oil & Watercolor",
+          "원톡(WONTOK): AI 에이전트 톡",
+          "Suno 수노 - AI 음악 & 노래",
+          "크랙 - 내가 주인공인 웹소설, AI 채팅",
+          "CoinScope: AI Identifier"
         ]
       },
       {
         "tech": "creator",
-        "count": 12,
-        "percent": 17,
+        "count": 11,
+        "percent": 16,
         "apps": [
           "Suno 수노 - AI 음악 & 노래",
           "크랙 - 내가 주인공인 웹소설, AI 채팅",
@@ -864,14 +886,14 @@
       },
       {
         "tech": "ar_vr",
-        "count": 10,
-        "percent": 14,
+        "count": 9,
+        "percent": 13,
         "apps": [
+          "Artmate: Drawing Together",
           "WakeBox",
           "Anatomy Recall: 3D 인체 해부학",
           "Sidefill: Safari용 화면 끝까지 브라우징",
-          "Open Screen Sharing",
-          "Fold Counter"
+          "Open Screen Sharing"
         ]
       }
     ]
@@ -893,10 +915,24 @@
     },
     {
       "type": "rising_category",
-      "title": "News 카테고리 급부상",
+      "title": "Graphics & Design 카테고리 급부상",
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
-      "category": "News"
+      "category": "Graphics & Design"
+    },
+    {
+      "type": "rising_category",
+      "title": "Food & Drink 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Food & Drink"
+    },
+    {
+      "type": "rising_category",
+      "title": "Business 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Business"
     },
     {
       "type": "rising_category",
@@ -934,42 +970,28 @@
       "category": "Personalization"
     },
     {
-      "type": "rising_category",
-      "title": "Artificial Intelligence 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Artificial Intelligence"
-    },
-    {
-      "type": "rising_category",
-      "title": "Navigation 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Navigation"
-    },
-    {
       "type": "tech_trend",
       "title": "AI 기능 통합 트렌드",
-      "description": "23%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "description": "21%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
       "confidence": "high",
       "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "Education과 Finance 카테고리가 300% 급등하며 경쟁이 적은 블루오션으로 부상하고 있습니다. AI 기능 통합(23%)과 소셜 요소(21%)가 앱 차별화의 핵심 요인으로 자리잡고 있으며, freemium 모델(81%)이 수익화의 주류 전략으로 확립되었습니다.",
+    "trend_summary": "Education과 Finance 카테고리가 300% 급상승하며 경쟁이 적은 블루오션으로 부상하고 있습니다. Social과 AI 기능이 앱의 핵심 차별화 요소로 자리잡고 있으며, Freemium 모델(80%)이 시장 표준으로 굳어지는 추세입니다.",
     "trend_details": [
-      "Education·Finance 카테고리가 300% 급상승했으나 각 4개 앱만 존재해 선점 기회가 열려 있음",
-      "AI 기능을 탑재한 앱이 23%로 증가세이며, 아직 AI를 도입하지 않은 카테고리에서 차별화 여지가 큼",
-      "1인개발가능 태그(38회)와 B2C(55회)가 핫 키워드 상위권으로, 소규모 팀의 직접 소비자 대상 앱 수요가 증가 중"
+      "Education·Finance 카테고리 300% 급등, 앱 수가 적어 선점 효과 기대 가능",
+      "Social 기능(24%)과 AI 통합(21%)이 성공 앱의 공통 요소로 부각",
+      "Freemium + Subscription 조합이 수익화 표준 모델로 자리잡음"
     ],
     "hot_categories": [
       "Education",
       "Finance",
-      "Entertainment",
-      "Social Networking"
+      "Social Networking",
+      "Entertainment"
     ],
-    "opportunity": "AI 기능을 접목한 Education 또는 Finance 앱을 freemium 모델로 출시하면 경쟁이 적은 급성장 카테고리에서 빠르게 초기 사용자를 확보할 수 있습니다.",
-    "action_item": "Education 또는 Finance 카테고리에서 AI 기능을 하나 포함한 MVP를 freemium 구조로 설계하고, 커뮤니티 기반 소셜 요소를 추가해 2주 내 프로토타입을 완성하세요.",
-    "weekly_theme": "AI 교육·금융"
+    "opportunity": "AI 기능을 접목한 Education 또는 Finance 앱은 경쟁 앱이 적고 수요가 급증하는 타이밍에 진입할 수 있는 최적의 기회 영역입니다.",
+    "action_item": "1인 개발 가능한 규모의 AI 기반 학습 또는 개인 금융 관리 앱을 Freemium 모델로 빠르게 출시하고 커뮤니티 기능으로 리텐션을 확보하세요.",
+    "weekly_theme": "AI 교육 금융"
   }
 }
