@@ -1,0 +1,705 @@
+{
+  "date": "2026-12-05",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "4f34a519551932d83d093230",
+      "name": "Sumline: 테이프 계산기",
+      "developer": "Nami Studio",
+      "category": "Utilities",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/3d/5b/a13d5bfe-45f4-fd7a-f5bc-c91c304dcbf3/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/sumline-%ED%85%8C%EC%9D%B4%ED%94%84-%EA%B3%84%EC%82%B0%EA%B8%B0/id6829525653",
+      "idea_summary": "테이프 영수증 방식으로 계산 과정을 가시화하는 계산기",
+      "analysis": {
+        "problem": "일반 계산기는 이전 연산 과정을 볼 수 없어 오류 검토 및 수정이 불가능함 [추론]",
+        "solution": "테이프 계산기 UI로 모든 연산 과정을 스크롤 가능한 목록으로 표시하고 항목별 수정 지원 [확인]",
+        "target_user": "계산 내역 추적이 필요한 소상공인, 경리 담당자, 가계부 관리 사용자 [추론]",
+        "unique_point": "물리적 테이프 계산기의 직관적 UX를 모바일로 충실히 재현한 차별화된 계산기 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Apple Calculator",
+          "PCalc",
+          "Calzy",
+          "Numpad Calculator"
+        ],
+        "timing_reason": "재택근무 증가로 개인 회계·정산 니즈가 높아진 시점에 적합 [추론]",
+        "growth_potential": "틈새 시장이지만 소상공인 B2B 방향으로 확장 가능성 존재 [추론]"
+      },
+      "business": {
+        "monetization": "원타임 유료 구매 또는 프리미엄 기능 IAP 방식으로 수익화 [추론]",
+        "pricing_suggestion": "$1.99~$3.99 원타임 구매로 진입 장벽을 낮추는 전략 권장 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "1~2개월 [추론]",
+        "estimated_cost": "200~400만원 [추론]",
+        "tech_stack": [
+          "SwiftUI",
+          "Core Data",
+          "Combine"
+        ],
+        "key_features": [
+          "테이프 스타일 계산 히스토리",
+          "항목별 수정 및 삭제",
+          "결과 내보내기",
+          "세금 계산 모드"
+        ],
+        "clone_tip": "List 컴포넌트로 계산 히스토리 구현 후 각 셀 편집 가능하게 처리, SwiftUI FocusState 활용 권장 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 5,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#유틸리티",
+        "#틈새시장"
+      ],
+      "verdict": "단순하지만 명확한 니즈를 해결하는 클린 유틸 앱, 1인 개발자 첫 프로젝트로 최적",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "6fb8db22b21de7c57db93111",
+      "name": "gyeop - 포즈가이드",
+      "developer": "Inha Jo",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/42/c1/4142c1c8-c3e2-629f-e893-138f343f7eb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/gyeop-%ED%8F%AC%EC%A6%88%EA%B0%80%EC%9D%B4%EB%93%9C/id6804659040",
+      "idea_summary": "촬영 현장에서 바로 참고할 수 있는 포즈 가이드 앱",
+      "analysis": {
+        "problem": "사진 촬영 시 어떤 포즈를 취할지 몰라 어색하고 반복적인 포즈만 하게 되는 문제 [추론]",
+        "solution": "카테고리별 포즈 레퍼런스 이미지를 제공해 촬영 중 즉시 참고 가능하도록 지원 [확인]",
+        "target_user": "SNS 사진 촬영을 즐기는 20~30대 여성, 커플 사진 사용자, 패션 인플루언서 [추론]",
+        "unique_point": "카메라 앱이 아닌 포즈 참고 전용 도구로 Photography 보조 앱 시장 공략 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Pinterest",
+          "Unfold",
+          "Prequel",
+          "VSCO"
+        ],
+        "timing_reason": "숏폼 콘텐츠와 SNS 사진 문화 성장으로 사진 품질 관심이 지속 증가 중 [추론]",
+        "growth_potential": "K-콘텐츠 열풍과 함께 아시아 시장 확장 가능성 높음 [추측]"
+      },
+      "business": {
+        "monetization": "프리미엄 포즈팩 IAP 또는 월정액 구독으로 수익화 가능 [추론]",
+        "pricing_suggestion": "기본 포즈 무료 제공 후 카테고리별 팩 $0.99~$2.99 판매 freemium 모델 권장 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "300~600만원 [추론]",
+        "tech_stack": [
+          "SwiftUI",
+          "AVFoundation",
+          "CloudKit"
+        ],
+        "key_features": [
+          "카테고리별 포즈 갤러리",
+          "즐겨찾기 및 저장",
+          "포즈 검색 필터",
+          "화면 꺼짐 방지 모드"
+        ],
+        "clone_tip": "포즈 이미지 큐레이션이 핵심 경쟁력, LazyVGrid로 그리드 UI 구현하고 초기 콘텐츠 품질에 집중 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#사진",
+        "#SNS",
+        "#콘텐츠"
+      ],
+      "verdict": "명확한 타겟과 사용 시나리오, SNS 성장과 함께 꾸준한 수요가 예상되는 니치 앱",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "431243859662543d8d46064e",
+      "name": "FitToCal - 운동 캘린더 동기화",
+      "developer": "Jungwoon Park",
+      "category": "Health & Fitness",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/72/5b/af725b90-7560-b46c-7b61-e23ef23274f5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/fittocal-%EC%9A%B4%EB%8F%99-%EC%BA%98%EB%A6%B0%EB%8D%94-%EB%8F%99%EA%B8%B0%ED%99%94/id6757972468",
+      "idea_summary": "운동 기록을 캘린더에 자동 동기화하는 헬스 브릿지 앱",
+      "analysis": {
+        "problem": "운동 기록과 개인 캘린더가 분리되어 있어 운동 계획과 일정을 함께 관리하기 어려움 [추론]",
+        "solution": "HealthKit 운동 데이터를 개인 캘린더 앱에 자동으로 동기화하여 일정 통합 관리 지원 [확인]",
+        "target_user": "운동 루틴을 체계적으로 관리하고 싶은 20~40대 직장인 피트니스 애호가 [추론]",
+        "unique_point": "HealthKit과 EventKit을 연결하는 단순하지만 기존에 없던 iOS 생태계 브릿지 솔루션 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Apple Fitness+",
+          "Hevy",
+          "Strong App",
+          "Strava"
+        ],
+        "timing_reason": "건강 관리 앱 시장 성장과 함께 운동 데이터 통합 니즈가 증가하는 추세 [추론]",
+        "growth_potential": "iOS 생태계 내 HealthKit 연동 앱 수요 증가로 안정적 성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "원타임 구매 또는 연간 구독 방식으로 수익화 [추론]",
+        "pricing_suggestion": "$1.99 원타임 또는 연 $4.99 구독으로 낮은 가격 장벽 형성 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "1~2개월 [추론]",
+        "estimated_cost": "150~300만원 [추론]",
+        "tech_stack": [
+          "SwiftUI",
+          "HealthKit",
+          "EventKit",
+          "UserNotifications"
+        ],
+        "key_features": [
+          "HealthKit 운동 데이터 읽기",
+          "캘린더 이벤트 자동 생성",
+          "동기화 주기 설정",
+          "운동 태그 커스터마이징"
+        ],
+        "clone_tip": "HealthKit·EventKit 권한 처리가 핵심이며 애플 가이드라인에 따른 권한 요청 UX 설계에 집중 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.3
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#헬스",
+        "#생산성",
+        "#iOS전용"
+      ],
+      "verdict": "iOS 생태계 연동을 활용한 간결한 유틸리티, HealthKit 경험 있는 개발자에게 빠른 출시 가능",
+      "country": "kr"
+    },
+    {
+      "rank": 4,
+      "source_id": "4400a87b2f0d4257bdab4c4f",
+      "name": "아임미리 - AI 사주·타로·멘탈 코칭",
+      "developer": "Gi Le Lim",
+      "category": "Entertainment",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/76/d0/4c76d02f-27cc-65cb-6849-45bf58b9b535/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EC%95%84%EC%9E%84%EB%AF%B8%EB%A6%AC-ai-%EC%82%AC%EC%A3%BC-%ED%83%80%EB%A1%9C-%EB%A9%98%ED%83%88-%EC%BD%94%EC%B9%AD/id6761462965",
+      "idea_summary": "AI가 타로·사주·멘탈코칭을 한번에 제공하는 감성 상담 앱",
+      "analysis": {
+        "problem": "심리적 위로와 운세 상담 니즈는 높지만 전문가 상담은 비용 부담이 크고 접근성이 낮음 [추론]",
+        "solution": "AI 기반 타로·사주 해석과 멘탈 코칭을 결합하여 24시간 감성 상담 서비스 제공 [확인]",
+        "target_user": "운세와 심리 상담에 관심 있는 20~40대 한국 여성 사용자 [추론]",
+        "unique_point": "운세(타로·사주)와 멘탈 코칭을 AI로 통합한 감성적 접근의 차별화된 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "점신",
+          "포춘쿠키",
+          "챗GPT 기반 타로봇",
+          "마인드카페"
+        ],
+        "timing_reason": "AI 챗봇 기술 성숙과 MZ세대 운세 콘텐츠 소비 증가가 맞물린 최적 타이밍 [추론]",
+        "growth_potential": "한국을 넘어 아시아 운세 문화권(일본, 대만)으로 확장 잠재력 보유 [추측]"
+      },
+      "business": {
+        "monetization": "월정액 구독(무제한 상담) 또는 상담 횟수별 코인 IAP 방식으로 수익화 [추론]",
+        "pricing_suggestion": "월 ₩4,900~₩9,900 구독 또는 코인 패키지 IAP 이중 수익화 구조 권장 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "3~4개월 [추론]",
+        "estimated_cost": "500~1000만원 [추론]",
+        "tech_stack": [
+          "SwiftUI",
+          "OpenAI API",
+          "Firebase",
+          "RevenueCat"
+        ],
+        "key_features": [
+          "AI 타로 카드 해석",
+          "사주 기반 운세 생성",
+          "멘탈 코칭 대화",
+          "일일 운세 푸시 알림"
+        ],
+        "clone_tip": "GPT API에 타로·사주 프롬프트 엔지니어링 적용이 핵심, 카드 플립 애니메이션 UX로 감성 차별화 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#AI",
+        "#엔터테인먼트",
+        "#구독모델"
+      ],
+      "verdict": "AI와 운세 콘텐츠 결합으로 높은 수익성 기대, 한국 여성 타겟 감성 마케팅이 성패 가름",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "30d428264199d0ead62015a7",
+      "name": "차곡차곡 - 자산",
+      "developer": "junghan cho",
+      "category": "Finance",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/ce/9d/23ce9d91-02b2-71fd-0574-2cfce81bebbb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EC%B0%A8%EA%B3%A1%EC%B0%A8%EA%B3%A1-%EC%9E%90%EC%82%B0/id6780893161",
+      "idea_summary": "흩어진 개인 자산을 한눈에 정리·모니터링하는 자산 관리 앱",
+      "analysis": {
+        "problem": "주식·예금·부동산·코인 등 자산이 여러 플랫폼에 분산되어 전체 현황 파악이 어려움 [추론]",
+        "solution": "개인 자산 정보를 수동 입력 또는 연동으로 한 곳에 통합하여 자산 현황 시각화 제공 [확인]",
+        "target_user": "다양한 자산을 보유한 30~50대 직장인 및 재테크 관심 MZ세대 [추론]",
+        "unique_point": "은행·증권사 앱이 각자 자산만 보여주는 한계를 넘어 전체 자산 통합 뷰 제공 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "뱅크샐러드",
+          "토스",
+          "브로콜리",
+          "자산관리 앱들"
+        ],
+        "timing_reason": "재테크 붐과 다자산 포트폴리오 관리 니즈 증가로 개인 자산 관리 앱 수요 상승 [추론]",
+        "growth_potential": "오픈뱅킹 연동 확장 시 경쟁력 강화 가능하나 대형 플랫폼과의 경쟁이 과제 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독(고급 분석 기능) 또는 광고 없는 유료 버전으로 수익화 [추론]",
+        "pricing_suggestion": "월 ₩2,900~₩5,900 구독 또는 연간 ₩19,900으로 가격 경쟁력 확보 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "300~600만원 [추론]",
+        "tech_stack": [
+          "SwiftUI",
+          "Core Data",
+          "Swift Charts",
+          "CloudKit"
+        ],
+        "key_features": [
+          "자산 카테고리별 등록",
+          "자산 변동 추이 차트",
+          "목표 자산 설정",
+          "CSV 내보내기"
+        ],
+        "clone_tip": "Swift Charts 활용한 시각적 대시보드가 핵심, 초기에는 수동 입력으로 시작해 오픈뱅킹 연동을 단계적으로 추가 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#핀테크",
+        "#자산관리"
+      ],
+      "verdict": "재테크 관심 증가로 꾸준한 수요 예상, 대형 경쟁자가 많아 틈새 차별화 전략이 필수",
+      "country": "kr"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "53189c2c86acd7003ff6974a",
+      "name": "ReelShort - Stream Drama & TV",
+      "developer": "NewLeaf Publishing",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/jXOM9XYUH2SOXsyxUZIdiqYJmE0QzFjebqib4jx47GCgabKOWyggJGTjPJ9Igk-CyqFrcDTmkVS7N5wSRlDs7w",
+      "app_url": "https://play.google.com/store/apps/details?id=com.newleaf.app.android.victor",
+      "idea_summary": "모바일 최적화 세로형 단편 드라마 스트리밍 플랫폼",
+      "analysis": {
+        "problem": "기존 OTT는 편당 40~60분으로 짧은 시간 내 완결성 있는 드라마 소비가 어려움 [추론]",
+        "solution": "1~3분 세로형 단편 에피소드로 구성된 드라마를 모바일 최적화 형태로 스트리밍 [확인]",
+        "target_user": "통근·이동 중 콘텐츠를 소비하는 10~30대 모바일 헤비 유저 [추론]",
+        "unique_point": "TikTok 세로 형식에 익숙한 MZ세대 타겟으로 드라마를 숏폼화한 새로운 콘텐츠 포맷 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "DramaBox",
+          "Viki",
+          "WeTV",
+          "YouTube Shorts"
+        ],
+        "timing_reason": "숏폼 콘텐츠 소비 트렌드와 모바일 OTT 시장 성장이 맞물린 절호의 타이밍 [추론]",
+        "growth_potential": "글로벌 숏폼 드라마 시장은 2026년 급성장 중이며 한국·중국·미국 등 다국가 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "코인 기반 에피소드 구매 및 월정액 구독 혼합 모델로 수익화 [추론]",
+        "pricing_suggestion": "에피소드당 소액 코인 구매 + 월 $6.99~$9.99 무제한 구독 옵션 병행 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4~6개월 [추론]",
+        "estimated_cost": "1000~2000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "ExoPlayer",
+          "Firebase",
+          "AWS S3",
+          "Retrofit"
+        ],
+        "key_features": [
+          "세로형 비디오 스트리밍",
+          "에피소드별 코인 결제",
+          "오프라인 다운로드",
+          "댓글 및 반응 기능"
+        ],
+        "clone_tip": "ExoPlayer 세로형 플레이어 구현과 콘텐츠 큐레이션 파이프라인이 핵심, 초기 오리지널 콘텐츠 10편 이상 확보 필수 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 7.8
+      },
+      "tags": [
+        "#B2C",
+        "#엔터테인먼트",
+        "#숏폼",
+        "#구독모델",
+        "#글로벌"
+      ],
+      "verdict": "숏폼 드라마 시장 성장에 올라탄 앱, 콘텐츠 수급 전략이 성패를 결정",
+      "country": "jp",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "d395fa61b0fcabe77aaee5b4",
+      "name": "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+      "developer": "Kurashiru, Inc.",
+      "category": "Finance",
+      "icon": "https://play-lh.googleusercontent.com/xhqPL7C99bGFHHoGDhgouqWLXLiThILoc4AJXpnp3uVu2HDq9SH7pg2nOvf5H51yndXdSs6pSa7SUm1tNa9p",
+      "app_url": "https://play.google.com/store/apps/details?id=jp.hops",
+      "idea_summary": "영수증 제출로 리워드를 받는 절약 챌린지 앱",
+      "analysis": {
+        "problem": "소비 후 영수증은 버려지고 가계부 작성은 번거로워 절약 습관 형성이 어려움 [추론]",
+        "solution": "쇼핑 영수증을 사진으로 제출하면 포인트 보상을 주는 게임화된 절약 챌린지 앱 [확인]",
+        "target_user": "절약과 가계 관리에 관심 있는 20~40대 직장인 및 주부 [추론]",
+        "unique_point": "영수증 제출을 챌린지화하여 소비 데이터 수집과 사용자 보상을 동시에 달성 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "영수증 리워드 앱들",
+          "가계부 앱",
+          "CashBack 앱"
+        ],
+        "timing_reason": "물가 상승과 절약 트렌드 속에서 소비자의 절약 니즈가 높아진 시점 [추론]",
+        "growth_potential": "영수증 데이터를 활용한 소비 분석 B2B 서비스로 확장 가능성 존재 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익 및 소비 데이터 기반 제휴 마케팅으로 수익화 [추론]",
+        "pricing_suggestion": "앱 무료 운영 후 광고 및 B2B 데이터 판매로 수익 창출 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~4개월 [추론]",
+        "estimated_cost": "500~900만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Camera API",
+          "ML Kit OCR",
+          "Firebase",
+          "Room DB"
+        ],
+        "key_features": [
+          "영수증 OCR 스캔",
+          "포인트 적립 시스템",
+          "챌린지 미션",
+          "절약 통계 대시보드"
+        ],
+        "clone_tip": "ML Kit Text Recognition API로 영수증 텍스트 추출 구현, 챌린지 요소를 게임화하여 DAU 유지에 집중 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#B2C",
+        "#핀테크",
+        "#리워드",
+        "#게임화",
+        "#일본"
+      ],
+      "verdict": "일상 소비 행동을 보상 시스템으로 연결한 영리한 아이디어, 일본에서 검증된 모델",
+      "country": "jp"
+    },
+    {
+      "rank": 3,
+      "source_id": "ee35e1bab82d7d75c61e53f3",
+      "name": "うさポ by クラシル - 歩数・移動・散歩でポイ活",
+      "developer": "Kurashiru, Inc.",
+      "category": "Health and Fitness",
+      "icon": "https://play-lh.googleusercontent.com/C_-OKwqDvZ7rGKChbBe_6tsJTWKEInLWZCXDQE9ctc-S54QO9Ko2_VXilvSs0YDkVixBYjUcSIoVGzcDtlsGeg",
+      "app_url": "https://play.google.com/store/apps/details?id=com.kurashiru.usapo",
+      "idea_summary": "걷기·이동으로 포인트를 획득하는 헬스 리워드 앱",
+      "analysis": {
+        "problem": "걷기 같은 일상 운동은 즉각적인 보상이 없어 꾸준히 유지하기 어려움 [추론]",
+        "solution": "일상 걷기와 이동 활동을 추적하여 포인트를 부여하는 게임화된 건강 앱 제공 [확인]",
+        "target_user": "건강 관리에 관심 있지만 운동을 꾸준히 못하는 20~50대 [추론]",
+        "unique_point": "별도 운동 없이 일상 보행만으로 보상을 얻는 접근성 높은 헬스 게임화 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "캐시워크",
+          "스텝업",
+          "Pacer",
+          "만보기 앱들"
+        ],
+        "timing_reason": "헬스케어 앱 시장 성장과 웰니스 트렌드, 리워드 앱 인기 상승이 맞물림 [추론]",
+        "growth_potential": "광고 플랫폼 연계 및 B2B 기업 복지 서비스로 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익 및 포인트 스폰서십을 통한 B2B 제휴로 수익화 [추론]",
+        "pricing_suggestion": "무료 앱 운영 후 광고 및 브랜드 제휴 포인트 협찬으로 수익 창출 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "300~600만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Fit API",
+          "Firebase",
+          "AdMob"
+        ],
+        "key_features": [
+          "걸음수 추적",
+          "포인트 적립 및 사용",
+          "일일 목표 챌린지",
+          "리더보드"
+        ],
+        "clone_tip": "Google Fit API로 걸음 수 추적 구현은 단순, 광고 수익보다 브랜드 제휴 모델이 장기적으로 유리 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#B2C",
+        "#헬스",
+        "#리워드",
+        "#게임화",
+        "#일본"
+      ],
+      "verdict": "걷기 보상 앱의 검증된 모델, 한국 캐시워크 성공 사례처럼 일본 시장에서 유효한 접근",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "source_id": "2c18ad36956ef74ff91fec2f",
+      "name": "mikke LIVE ミッケライブ-ライブ配信・生配信",
+      "developer": "KUBARU Japan CO.,LTD",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/0yIw6ObM6TfMRqSLcWIufdrt4ksaVt-o0-TBWDfDHCjDQRFI0BOphEdyI_jSjFO0jKWkMGaxXXfXa2ce90-h0g",
+      "app_url": "https://play.google.com/store/apps/details?id=com.kubaru.mikkelive",
+      "idea_summary": "일본 로컬 커뮤니티 기반 라이브 스트리밍 플랫폼",
+      "analysis": {
+        "problem": "글로벌 라이브 스트리밍 플랫폼에서 일본 소규모 커뮤니티 크리에이터가 성장하기 어려운 환경 [추론]",
+        "solution": "일본 로컬 크리에이터와 시청자를 연결하는 라이브 스트리밍 및 방송 참여 플랫폼 제공 [확인]",
+        "target_user": "라이브 방송을 즐기거나 하고 싶은 일본 10~30대 [추론]",
+        "unique_point": "일본 문화와 로컬 크리에이터에 최적화된 커뮤니티 밀착형 라이브 플랫폼 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "SHOWROOM",
+          "17LIVE",
+          "TikTok Live",
+          "니코니코 생방송"
+        ],
+        "timing_reason": "일본 라이브 커머스 및 버추얼 크리에이터 문화 성장으로 라이브 플랫폼 수요 지속 [추론]",
+        "growth_potential": "일본 내 틈새 커뮤니티 공략 후 아시아 확장 가능성 존재하나 경쟁 치열 [추론]"
+      },
+      "business": {
+        "monetization": "가상 선물 및 도네이션 수수료로 수익화 [추론]",
+        "pricing_suggestion": "가상 아이템 판매(코인 패키지) 및 프리미엄 크리에이터 도구 구독으로 이중 수익화 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "4~6개월 [추론]",
+        "estimated_cost": "1000~2000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "WebRTC",
+          "Firebase",
+          "Agora SDK",
+          "Lottie"
+        ],
+        "key_features": [
+          "실시간 라이브 스트리밍",
+          "가상 선물 송수신",
+          "채팅 인터랙션",
+          "팔로우 및 알림 시스템"
+        ],
+        "clone_tip": "WebRTC 직접 구현보다 Agora SDK 사용으로 개발 기간 단축, 가상 선물 애니메이션 완성도가 체류 시간 결정 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#B2C",
+        "#엔터테인먼트",
+        "#라이브",
+        "#일본",
+        "#크리에이터"
+      ],
+      "verdict": "일본 라이브 스트리밍 시장 공략 앱, 차별화된 커뮤니티 전략 없이는 글로벌 경쟁자에 밀릴 위험",
+      "country": "jp"
+    },
+    {
+      "rank": 5,
+      "source_id": "27e5f15e703067e958da66d4",
+      "name": "모디오(modio) - 모든 라디오를 한곳에서",
+      "developer": "Geminisoft",
+      "category": "Music and Audio",
+      "icon": "https://play-lh.googleusercontent.com/72KwupqhyzkYJbXzJGZPMinPbofhXH1VwOZtDZQWaet3Z5rae9xxP157Y-c3rSiIU1ysZygszWIrW_MhJ9POU3Y",
+      "app_url": "https://play.google.com/store/apps/details?id=com.radio.kaudioplatform",
+      "idea_summary": "모든 라디오 채널을 하나의 앱에서 청취하는 라디오 통합 플랫폼",
+      "analysis": {
+        "problem": "원하는 라디오 채널을 듣기 위해 여러 앱을 설치하고 전환해야 하는 불편함 [추론]",
+        "solution": "국내외 다양한 라디오 채널을 하나의 앱에서 통합하여 원스톱 청취 환경 제공 [확인]",
+        "target_user": "라디오를 즐겨 듣는 30~60대, 운전 중 배경음악이 필요한 사용자 [추론]",
+        "unique_point": "채널 전환 없이 모든 라디오를 한 앱에서 접근하는 통합 오디오 플랫폼 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "TuneIn Radio",
+          "iHeartRadio",
+          "Radio.com",
+          "SiriusXM"
+        ],
+        "timing_reason": "오디오 콘텐츠 시장 성장으로 오디오 청취 시간이 증가하는 트렌드 [추론]",
+        "growth_potential": "오디오 광고 시장 성장과 함께 광고 기반 수익화 모델의 성장 가능성 존재 [추론]"
+      },
+      "business": {
+        "monetization": "광고 없는 프리미엄 버전 구독 또는 원타임 구매로 수익화 [추론]",
+        "pricing_suggestion": "기본 광고 버전 무료 + 프리미엄 월 $1.99~$2.99 광고 제거 구독 [추론]",
+        "revenue_potential": "하"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "200~400만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "ExoPlayer",
+          "Radio Browser API",
+          "MediaSession API",
+          "Firebase"
+        ],
+        "key_features": [
+          "라디오 채널 목록 및 검색",
+          "실시간 스트리밍 재생",
+          "즐겨찾기 채널 관리",
+          "백그라운드 재생"
+        ],
+        "clone_tip": "Radio Browser API(무료 오픈소스)로 수만 개 채널 DB 없이 접근 가능, ExoPlayer 백그라운드 재생 구현이 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 2,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 2,
+        "scalability": 3,
+        "overall": 6
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#오디오",
+        "#라디오"
+      ],
+      "verdict": "구현 난이도가 낮고 빠른 출시 가능하나 경쟁이 치열하고 차별화 포인트가 약함",
+      "country": "kr"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "2026년 12월 오늘의 앱 트렌드는 AI 기반 감성 콘텐츠와 일상 행동의 게임화(리워드)로 집약된다. 단순 유틸리티보다 즉각적인 보상 또는 감성적 연결을 제공하는 앱들이 두드러지며, 기존 카테고리의 UX 재해석도 주목할 흐름이다.",
+    "trend_details": [
+      "AI 감성 서비스 확장: 운세·타로·멘탈 코칭 등 감성적 니즈를 AI로 해결하는 앱이 증가하며, 단순 정보 제공을 넘어 대화형 경험을 제공하는 방향으로 진화 중 [추론]",
+      "일상 행동의 리워드화: 걷기, 쇼핑 영수증 제출 등 평범한 일상 행동에 포인트 보상을 연결하는 게임화 앱이 일본·한국에서 꾸준히 성장 중 [추론]",
+      "숏폼 드라마 포맷 성숙: 세로형 단편 드라마 스트리밍이 TikTok 세대 소비 패턴에 맞춰 확산되며 OTT 시장의 새로운 하위 카테고리로 자리잡는 중 [추론]",
+      "도구 앱의 UX 혁신: 테이프 계산기처럼 오래된 카테고리에서 물리적 도구의 UX를 디지털로 재해석하는 시도가 등장하며 틈새 시장 공략 가능성 보여줌 [추론]"
+    ],
+    "hot_categories": [
+      "Entertainment/숏폼드라마",
+      "Finance/리워드",
+      "Health/걷기리워드",
+      "AI/감성상담"
+    ],
+    "opportunity": "AI 감성 서비스와 일상 행동 리워드 앱의 교차점에서 새로운 기회 존재 — 예를 들어 일일 걷기 목표 달성 시 AI 타로 무료 상담을 제공하는 하이브리드 앱이 MZ 여성층에 유효할 것으로 예상 [추론]",
+    "action_item": "오늘의 액션: Sumline처럼 기존 카테고리(계산기, 메모, 타이머 등)에서 물리적 도구의 UX를 디지털로 재해석할 수 있는 아이디어 3가지를 적고, 그중 1개를 주말 프로토타입 대상으로 선정해볼 것"
+  },
+  "data_status": {}
+}
