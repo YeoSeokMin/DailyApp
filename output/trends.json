@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:16:48.862Z",
+  "generatedAt": "2026-12-05T15:22:28.496Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
@@ -20,35 +20,49 @@
       "avgScore": 6.25
     },
     {
-      "category": "Finance",
-      "currentCount": 3,
-      "previousCount": 1,
-      "changePercent": 200,
-      "changeDirection": "up",
-      "apps": [
-        "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
-        "PayMe - Claim Your Money",
-        "現金出納帳Pro"
-      ],
-      "avgScore": 6.666666666666667
-    },
-    {
       "category": "Entertainment",
-      "currentCount": 8,
-      "previousCount": 4,
+      "currentCount": 10,
+      "previousCount": 5,
       "changePercent": 100,
       "changeDirection": "up",
       "apps": [
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
         "zeta（ゼタ） - AIストーリーチャット",
         "Drink the Ocean!",
         "크랙 - 내가 주인공인 웹소설, AI 채팅",
         "Tiny Computers",
         "Tapit - AI 게임 만들기",
         "DramaWave -인기 단편/한일 드라마, 역전극!",
-        "NetShort - 인기 드라마 및 TV 프로그램",
-        "DramaBox - 미니시리즈 스트리밍 플레이어"
+        "NetShort - 인기 드라마 및 TV 프로그램"
       ],
-      "avgScore": 6.85
+      "avgScore": 6.989999999999999
+    },
+    {
+      "category": "Finance",
+      "currentCount": 4,
+      "previousCount": 2,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "차곡차곡 - 자산",
+        "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+        "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
+        "PayMe - Claim Your Money"
+      ],
+      "avgScore": 7.25
+    },
+    {
+      "category": "Music and Audio",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "모디오(modio) - 모든 라디오를 한곳에서"
+      ],
+      "avgScore": 6
     },
     {
       "category": "News and Safety",
@@ -64,7 +78,7 @@
     {
       "category": "Medical",
       "currentCount": 2,
-      "previousCount": 1,
+      "previousCount": 0,
       "changePercent": 100,
       "changeDirection": "up",
       "apps": [
@@ -124,22 +138,6 @@
       "avgScore": 8.5
     },
     {
-      "category": "Music",
-      "currentCount": 6,
-      "previousCount": 3,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "M8 Music Tracker",
-        "Able2Control",
-        "Pragmatic Audio PEQ",
-        "IvyPod",
-        "GigClick: Metronome, Setlist",
-        "NostalgicPod"
-      ],
-      "avgScore": 6.916666666666665
-    },
-    {
       "category": "Music Creation",
       "currentCount": 1,
       "previousCount": 0,
@@ -195,23 +193,17 @@
       "avgScore": 5.5
     },
     {
-      "category": "Utilities",
-      "currentCount": 9,
-      "previousCount": 6,
+      "category": "Health & Fitness",
+      "currentCount": 3,
+      "previousCount": 2,
       "changePercent": 50,
       "changeDirection": "up",
       "apps": [
-        "Trila",
-        "Screen Mirroring・Cast Smart TV",
-        "WakeBox",
-        "Widezilla Browser",
-        "Sidefill: Safari용 화면 끝까지 브라우징",
-        "Open Screen Sharing",
-        "Fold Counter",
-        "詐欺対策 by NTTタウンページ",
-        "ストレージを埋める"
+        "FitToCal - 운동 캘린더 동기화",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "The Birth Bag"
       ],
-      "avgScore": 6.088888888888889
+      "avgScore": 7.2
     },
     {
       "category": "Lifestyle",
@@ -231,6 +223,17 @@
   ],
   "decliningCategories": [
     {
+      "category": "Health and Fitness",
+      "currentCount": 1,
+      "previousCount": 2,
+      "changePercent": -50,
+      "changeDirection": "down",
+      "apps": [
+        "うさポ by クラシル - 歩数・移動・散歩でポイ活"
+      ],
+      "avgScore": 7
+    },
+    {
       "category": "Artificial Intelligence",
       "currentCount": 1,
       "previousCount": 2,
@@ -242,41 +245,17 @@
       "avgScore": 7.8
     },
     {
-      "category": "Photography",
-      "currentCount": 1,
-      "previousCount": 2,
-      "changePercent": -50,
-      "changeDirection": "down",
-      "apps": [
-        "내가 당신을 사랑할 때 보이는 순간들: 빈티지 카메라앱"
-      ],
-      "avgScore": 6.2
-    },
-    {
-      "category": "Productivity",
-      "currentCount": 3,
-      "previousCount": 7,
-      "changePercent": -57,
-      "changeDirection": "down",
-      "apps": [
-        "Knowledge Horizon",
-        "AI 정리기 - 똑똑한 정리",
-        "AnySchedule - 공유 캘린더·일정 관리 플래너"
-      ],
-      "avgScore": 7.166666666666667
-    },
-    {
       "category": "Photo & Video",
       "currentCount": 3,
-      "previousCount": 7,
-      "changePercent": -57,
+      "previousCount": 8,
+      "changePercent": -62,
       "changeDirection": "down",
       "apps": [
+        "gyeop - 포즈가이드",
         "IIWII: Film Simulation Camera",
-        "GR Snap - 리코 GR Image Sync",
-        "뭉게 - 텍스트로 스토리 꾸미기"
+        "GR Snap - 리코 GR Image Sync"
       ],
-      "avgScore": 6.8
+      "avgScore": 7
     },
     {
       "category": "Shopping",
@@ -289,9 +268,39 @@
         "GovAuctions.com - Shop Surplus"
       ],
       "avgScore": 7.25
+    },
+    {
+      "category": "Productivity",
+      "currentCount": 2,
+      "previousCount": 8,
+      "changePercent": -75,
+      "changeDirection": "down",
+      "apps": [
+        "Knowledge Horizon",
+        "AI 정리기 - 똑똑한 정리"
+      ],
+      "avgScore": 7
     }
   ],
   "stableCategories": [
+    {
+      "category": "Utilities",
+      "currentCount": 8,
+      "previousCount": 8,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "Sumline: 테이프 계산기",
+        "Trila",
+        "Screen Mirroring・Cast Smart TV",
+        "WakeBox",
+        "Widezilla Browser",
+        "Sidefill: Safari용 화면 끝까지 브라우징",
+        "Open Screen Sharing",
+        "Fold Counter"
+      ],
+      "avgScore": 6.262499999999999
+    },
     {
       "category": "Travel",
       "currentCount": 1,
@@ -315,16 +324,18 @@
       "avgScore": 5.8
     },
     {
-      "category": "Health & Fitness",
-      "currentCount": 2,
-      "previousCount": 2,
+      "category": "Music",
+      "currentCount": 4,
+      "previousCount": 4,
       "changePercent": 0,
       "changeDirection": "stable",
       "apps": [
-        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
-        "The Birth Bag"
+        "M8 Music Tracker",
+        "Able2Control",
+        "Pragmatic Audio PEQ",
+        "IvyPod"
       ],
-      "avgScore": 7.15
+      "avgScore": 7.225
     },
     {
       "category": "News",
@@ -347,25 +358,24 @@
         "FREECASH 遊びながらポイント獲得"
       ],
       "avgScore": 5.5
-    },
-    {
-      "category": "Sports",
-      "currentCount": 1,
-      "previousCount": 1,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "Rips by Triumph"
-      ],
-      "avgScore": 6.5
     }
   ],
   "hotKeywords": [
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 50,
+      "count": 51,
       "apps": [
+        "Sumline: 테이프 계산기",
+        "gyeop - 포즈가이드",
+        "FitToCal - 운동 캘린더 동기화",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "차곡차곡 - 자산",
+        "ReelShort - Stream Drama & TV",
+        "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+        "うさポ by クラシル - 歩数・移動・散歩でポイ活",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "모디오(modio) - 모든 라디오를 한곳에서",
         "Subwhere AR",
         "日とと記",
         "Screen Mirroring・Cast Smart TV",
@@ -406,23 +416,20 @@
         "複線図トレーニング｜第二種電気工事士",
         "Pragmatic Audio PEQ",
         "피클: 나만의 AI 에이전트",
-        "AI 정리기 - 똑똑한 정리",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "AnySchedule - 공유 캘린더·일정 관리 플래너",
-        "GigClick: Metronome, Setlist",
-        "NostalgicPod",
-        "現金出納帳Pro",
-        "詐欺対策 by NTTタウンページ",
-        "내가 당신을 사랑할 때 보이는 순간들: 빈티지 카메라앱",
-        "Rips by Triumph",
-        "DramaBox - 미니시리즈 스트리밍 플레이어"
+        "AI 정리기 - 똑똑한 정리"
       ]
     },
     {
       "keyword": "1인개발가능",
       "category": "tag",
-      "count": 33,
+      "count": 32,
       "apps": [
+        "Sumline: 테이프 계산기",
+        "gyeop - 포즈가이드",
+        "FitToCal - 운동 캘린더 동기화",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "차곡차곡 - 자산",
+        "모디오(modio) - 모든 라디오를 한곳에서",
         "Subwhere AR",
         "日とと記",
         "Trila",
@@ -448,21 +455,15 @@
         "Pragmatic Audio PEQ",
         "Fold Counter",
         "공군 PTSD 알람",
-        "IvyPod",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "AnySchedule - 공유 캘린더·일정 관리 플래너",
-        "GigClick: Metronome, Setlist",
-        "NostalgicPod",
-        "現金出納帳Pro",
-        "내가 당신을 사랑할 때 보이는 순간들: 빈티지 카메라앱",
-        "ストレージを埋める"
+        "IvyPod"
       ]
     },
     {
       "keyword": "AI",
       "category": "ai",
-      "count": 15,
+      "count": 16,
       "apps": [
+        "아임미리 - AI 사주·타로·멘탈 코칭",
         "G検定 対策 問題集 500問・解説・用語集",
         "zeta（ゼタ） - AIストーリーチャット",
         "AltoPaint: Oil & Watercolor",
@@ -474,33 +475,17 @@
         "Tapit - AI 게임 만들기",
         "피클: 나만의 AI 에이전트",
         "AI 정리기 - 똑똑한 정리",
-        "PayMe - Claim Your Money",
-        "詐欺対策 by NTTタウンページ"
-      ]
-    },
-    {
-      "keyword": "커뮤니티",
-      "category": "social",
-      "count": 14,
-      "apps": [
-        "CrimeRadar by TownTalk",
-        "M8 Music Tracker",
-        "Вкусняшка: гуляем вместе",
-        "현지뉴스",
-        "Piik",
-        "원톡(WONTOK): AI 에이전트 톡",
-        "Scoopz: Real Life, Real Videos",
-        "Tapit - AI 게임 만들기",
-        "아파트아이 - 아파트 생활 필수 앱",
-        "AnySchedule - 공유 캘린더·일정 관리 플래너",
-        "Rips by Triumph"
+        "PayMe - Claim Your Money"
       ]
     },
     {
       "keyword": "콘텐츠",
-      "category": "creator",
-      "count": 13,
+      "category": "tag",
+      "count": 15,
       "apps": [
+        "gyeop - 포즈가이드",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
         "Screen Mirroring・Cast Smart TV",
         "현지뉴스",
         "Widezilla Browser",
@@ -512,14 +497,45 @@
         "DramaWave -인기 단편/한일 드라마, 역전극!",
         "NetShort - 인기 드라마 및 TV 프로그램",
         "공군 PTSD 알람",
-        "AI 정리기 - 똑똑한 정리",
-        "DramaBox - 미니시리즈 스트리밍 플레이어"
+        "AI 정리기 - 똑똑한 정리"
+      ]
+    },
+    {
+      "keyword": "커뮤니티",
+      "category": "social",
+      "count": 12,
+      "apps": [
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "CrimeRadar by TownTalk",
+        "M8 Music Tracker",
+        "Вкусняшка: гуляем вместе",
+        "현지뉴스",
+        "Piik",
+        "원톡(WONTOK): AI 에이전트 톡",
+        "Scoopz: Real Life, Real Videos",
+        "Tapit - AI 게임 만들기",
+        "아파트아이 - 아파트 생활 필수 앱"
+      ]
+    },
+    {
+      "keyword": "구독모델",
+      "category": "tag",
+      "count": 8,
+      "apps": [
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "zeta（ゼタ） - AIストーリーチャット",
+        "원톡(WONTOK): AI 에이전트 톡",
+        "Anatomy Recall: 3D 인체 해부학",
+        "Suno 수노 - AI 음악 & 노래",
+        "피클: 나만의 AI 에이전트",
+        "AI 정리기 - 똑똑한 정리"
       ]
     },
     {
       "keyword": "소셜",
       "category": "social",
-      "count": 10,
+      "count": 8,
       "apps": [
         "foo ふー",
         "Artmate: Drawing Together",
@@ -528,23 +544,48 @@
         "Bump: 마지막 소셜 네트워크",
         "Piik",
         "원톡(WONTOK): AI 에이전트 톡",
-        "Scoopz: Real Life, Real Videos",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "Rips by Triumph"
+        "Scoopz: Real Life, Real Videos"
       ]
     },
     {
-      "keyword": "일본시장",
+      "keyword": "프로",
+      "category": "subscription",
+      "count": 7,
+      "apps": [
+        "Sumline: 테이프 계산기",
+        "Drink the Ocean!",
+        "Piik",
+        "WakeBox",
+        "Open Screen Sharing",
+        "NetShort - 인기 드라마 및 TV 프로그램",
+        "Pragmatic Audio PEQ"
+      ]
+    },
+    {
+      "keyword": "유틸리티",
       "category": "tag",
       "count": 7,
       "apps": [
-        "日とと記",
+        "Sumline: 테이프 계산기",
         "Trila",
-        "G検定 対策 問題集 500問・解説・用語集",
-        "M3デジカルスマート診察券",
-        "複線図トレーニング｜第二種電気工事士",
-        "現金出納帳Pro",
-        "詐欺対策 by NTTタウンページ"
+        "Screen Mirroring・Cast Smart TV",
+        "WakeBox",
+        "Widezilla Browser",
+        "Sidefill: Safari용 화면 끝까지 브라우징",
+        "Open Screen Sharing"
+      ]
+    },
+    {
+      "keyword": "엔터테인먼트",
+      "category": "tag",
+      "count": 6,
+      "apps": [
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "Tiny Computers",
+        "DramaWave -인기 단편/한일 드라마, 역전극!",
+        "NetShort - 인기 드라마 및 TV 프로그램"
       ]
     },
     {
@@ -561,42 +602,61 @@
       ]
     },
     {
-      "keyword": "유틸리티",
+      "keyword": "틈새시장",
       "category": "tag",
-      "count": 6,
+      "count": 5,
       "apps": [
-        "Trila",
-        "Screen Mirroring・Cast Smart TV",
-        "WakeBox",
-        "Widezilla Browser",
-        "Sidefill: Safari용 화면 끝까지 브라우징",
-        "Open Screen Sharing"
+        "Sumline: 테이프 계산기",
+        "CoinScope: AI Identifier",
+        "GR Snap - 리코 GR Image Sync",
+        "Pragmatic Audio PEQ",
+        "Fold Counter"
       ]
     },
     {
-      "keyword": "구독모델",
+      "keyword": "핀테크",
       "category": "tag",
-      "count": 6,
+      "count": 5,
       "apps": [
-        "zeta（ゼタ） - AIストーリーチャット",
-        "원톡(WONTOK): AI 에이전트 톡",
-        "Anatomy Recall: 3D 인체 해부학",
-        "Suno 수노 - AI 음악 & 노래",
-        "피클: 나만의 AI 에이전트",
-        "AI 정리기 - 똑똑한 정리"
+        "차곡차곡 - 자산",
+        "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+        "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
+        "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
+        "PayMe - Claim Your Money"
       ]
     },
     {
-      "keyword": "프로",
-      "category": "subscription",
-      "count": 6,
+      "keyword": "스트리밍",
+      "category": "creator",
+      "count": 5,
       "apps": [
-        "Drink the Ocean!",
-        "Piik",
-        "WakeBox",
-        "Open Screen Sharing",
+        "ReelShort - Stream Drama & TV",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "DramaWave -인기 단편/한일 드라마, 역전극!",
         "NetShort - 인기 드라마 및 TV 프로그램",
-        "Pragmatic Audio PEQ"
+        "IvyPod"
+      ]
+    },
+    {
+      "keyword": "크리에이터",
+      "category": "creator",
+      "count": 5,
+      "apps": [
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "Suno 수노 - AI 음악 & 노래",
+        "Tapit - AI 게임 만들기"
+      ]
+    },
+    {
+      "keyword": "일본시장",
+      "category": "tag",
+      "count": 5,
+      "apps": [
+        "日とと記",
+        "Trila",
+        "G検定 対策 問題集 500問・解説・用語集",
+        "M3デジカルスマート診察券",
+        "複線図トレーニング｜第二種電気工事士"
       ]
     },
     {
@@ -610,126 +670,72 @@
       ]
     },
     {
-      "keyword": "스트리밍",
-      "category": "creator",
-      "count": 5,
-      "apps": [
-        "DramaWave -인기 단편/한일 드라마, 역전극!",
-        "NetShort - 인기 드라마 및 TV 프로그램",
-        "IvyPod",
-        "NostalgicPod",
-        "DramaBox - 미니시리즈 스트리밍 플레이어"
-      ]
-    },
-    {
-      "keyword": "크리에이터",
-      "category": "creator",
-      "count": 4,
-      "apps": [
-        "Suno 수노 - AI 음악 & 노래",
-        "Tapit - AI 게임 만들기",
-        "뭉게 - 텍스트로 스토리 꾸미기"
-      ]
-    },
-    {
-      "keyword": "틈새시장",
-      "category": "tag",
-      "count": 4,
-      "apps": [
-        "CoinScope: AI Identifier",
-        "GR Snap - 리코 GR Image Sync",
-        "Pragmatic Audio PEQ",
-        "Fold Counter"
-      ]
-    },
-    {
-      "keyword": "핀테크",
-      "category": "tag",
-      "count": 4,
-      "apps": [
-        "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
-        "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
-        "PayMe - Claim Your Money",
-        "現金出納帳Pro"
-      ]
-    },
-    {
-      "keyword": "에듀테크",
+      "keyword": "생산성",
       "category": "tag",
       "count": 3,
       "apps": [
-        "G検定 対策 問題集 500問・解説・用語集",
-        "Anatomy Recall: 3D 인체 해부학",
-        "複線図トレーニング｜第二種電気工事士"
+        "FitToCal - 운동 캘린더 동기화",
+        "WakeBox",
+        "AI 정리기 - 똑똑한 정리"
       ]
     },
     {
-      "keyword": "미국시장",
+      "keyword": "글로벌",
       "category": "tag",
       "count": 3,
       "apps": [
-        "CrimeRadar by TownTalk",
-        "GovAuctions.com - Shop Surplus",
-        "PayMe - Claim Your Money"
+        "ReelShort - Stream Drama & TV",
+        "Subwhere AR",
+        "NetShort - 인기 드라마 및 TV 프로그램"
       ]
     },
     {
-      "keyword": "한국시장",
+      "keyword": "리워드",
       "category": "tag",
       "count": 3,
       "apps": [
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
-      ]
-    },
-    {
-      "keyword": "니치마켓",
-      "category": "tag",
-      "count": 3,
-      "apps": [
-        "Tots Weather",
-        "M8 Music Tracker",
-        "GigClick: Metronome, Setlist"
+        "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+        "うさポ by クラシル - 歩数・移動・散歩でポイ活",
+        "FREECASH 遊びながらポイント獲得"
       ]
     }
   ],
   "pricingTrends": {
     "distribution": {
       "free": {
-        "count": 41,
-        "percent": 59,
+        "count": 37,
+        "percent": 53,
         "examples": [
-          "Subwhere AR",
-          "日とと記",
-          "Screen Mirroring・Cast Smart TV"
+          "gyeop - 포즈가이드",
+          "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+          "うさポ by クラシル - 歩数・移動・散歩でポイ活"
         ]
       },
       "freemium": {
-        "count": 57,
-        "percent": 81,
+        "count": 55,
+        "percent": 79,
         "examples": [
-          "Subwhere AR",
-          "日とと記",
-          "Trila"
+          "Sumline: 테이프 계산기",
+          "gyeop - 포즈가이드",
+          "아임미리 - AI 사주·타로·멘탈 코칭"
         ]
       },
       "subscription": {
         "count": 47,
         "percent": 67,
         "examples": [
-          "Subwhere AR",
-          "日とと記",
-          "Screen Mirroring・Cast Smart TV"
+          "gyeop - 포즈가이드",
+          "FitToCal - 운동 캘린더 동기화",
+          "아임미리 - AI 사주·타로·멘탈 코칭"
         ]
       },
       "onetime": {
-        "count": 33,
-        "percent": 47,
+        "count": 32,
+        "percent": 46,
         "examples": [
-          "Trila",
-          "G検定 対策 問題集 500問・解説・用語集",
-          "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
+          "Sumline: 테이프 계산기",
+          "FitToCal - 운동 캘린더 동기화",
+          "차곡차곡 - 자산"
         ]
       },
       "unknown": {
@@ -740,12 +746,12 @@
     },
     "dominant": {
       "model": "freemium",
-      "count": 57,
-      "percent": 81,
+      "count": 55,
+      "percent": 79,
       "examples": [
-        "Subwhere AR",
-        "日とと記",
-        "Trila"
+        "Sumline: 테이프 계산기",
+        "gyeop - 포즈가이드",
+        "아임미리 - AI 사주·타로·멘탈 코칭"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -753,27 +759,39 @@
   "techTrends": {
     "trends": [
       {
-        "tech": "social",
+        "tech": "ai",
         "count": 16,
         "percent": 23,
         "apps": [
-          "foo ふー",
-          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
-          "Artmate: Drawing Together",
-          "setlog",
-          "M8 Music Tracker"
+          "Sumline: 테이프 계산기",
+          "아임미리 - AI 사주·타로·멘탈 코칭",
+          "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+          "G検定 対策 問題集 500問・解説・用語集",
+          "Screen Mirroring・Cast Smart TV"
         ]
       },
       {
-        "tech": "ai",
+        "tech": "social",
         "count": 14,
         "percent": 20,
         "apps": [
-          "G検定 対策 問題集 500問・解説・用語集",
-          "Screen Mirroring・Cast Smart TV",
-          "zeta（ゼタ） - AIストーリーチャット",
-          "AltoPaint: Oil & Watercolor",
-          "원톡(WONTOK): AI 에이전트 톡"
+          "mikke LIVE ミッケライブ-ライブ配信・生配信",
+          "foo ふー",
+          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+          "Artmate: Drawing Together",
+          "setlog"
+        ]
+      },
+      {
+        "tech": "creator",
+        "count": 11,
+        "percent": 16,
+        "apps": [
+          "아임미리 - AI 사주·타로·멘탈 코칭",
+          "ReelShort - Stream Drama & TV",
+          "mikke LIVE ミッケライブ-ライブ配信・生配信",
+          "Suno 수노 - AI 음악 & 노래",
+          "크랙 - 내가 주인공인 웹소설, AI 채팅"
         ]
       },
       {
@@ -781,35 +799,23 @@
         "count": 10,
         "percent": 14,
         "apps": [
+          "차곡차곡 - 자산",
           "Subwhere AR",
           "Screen Mirroring・Cast Smart TV",
           "CrimeRadar by TownTalk",
-          "Artmate: Drawing Together",
-          "WakeBox"
-        ]
-      },
-      {
-        "tech": "creator",
-        "count": 10,
-        "percent": 14,
-        "apps": [
-          "Suno 수노 - AI 음악 & 노래",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅",
-          "Scoopz: Real Life, Real Videos",
-          "古文漢文 でた単 言の葉",
-          "DramaWave -인기 단편/한일 드라마, 역전극!"
+          "Artmate: Drawing Together"
         ]
       },
       {
         "tech": "subscription",
-        "count": 5,
-        "percent": 7,
+        "count": 6,
+        "percent": 9,
         "apps": [
+          "Sumline: 테이프 계산기",
           "Drink the Ocean!",
           "Piik",
           "WakeBox",
-          "Open Screen Sharing",
-          "NetShort - 인기 드라마 및 TV 프로그램"
+          "Open Screen Sharing"
         ]
       },
       {
@@ -817,10 +823,10 @@
         "count": 4,
         "percent": 6,
         "apps": [
+          "FitToCal - 운동 캘린더 동기화",
           "Artmate: Drawing Together",
           "Open Screen Sharing",
-          "피클: 나만의 AI 에이전트",
-          "AnySchedule - 공유 캘린더·일정 관리 플래너"
+          "피클: 나만의 AI 에이전트"
         ]
       },
       {
@@ -843,40 +849,52 @@
       }
     ],
     "dominant": {
-      "tech": "social",
+      "tech": "ai",
       "count": 16,
       "percent": 23,
       "apps": [
-        "foo ふー",
-        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
-        "Artmate: Drawing Together",
-        "setlog",
-        "M8 Music Tracker"
+        "Sumline: 테이프 계산기",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+        "G検定 対策 問題集 500問・解説・用語集",
+        "Screen Mirroring・Cast Smart TV"
       ]
     },
     "emerging": [
       {
-        "tech": "social",
+        "tech": "ai",
         "count": 16,
         "percent": 23,
         "apps": [
-          "foo ふー",
-          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
-          "Artmate: Drawing Together",
-          "setlog",
-          "M8 Music Tracker"
+          "Sumline: 테이프 계산기",
+          "아임미리 - AI 사주·타로·멘탈 코칭",
+          "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+          "G検定 対策 問題集 500問・解説・用語集",
+          "Screen Mirroring・Cast Smart TV"
         ]
       },
       {
-        "tech": "ai",
+        "tech": "social",
         "count": 14,
         "percent": 20,
         "apps": [
-          "G検定 対策 問題集 500問・解説・用語集",
-          "Screen Mirroring・Cast Smart TV",
-          "zeta（ゼタ） - AIストーリーチャット",
-          "AltoPaint: Oil & Watercolor",
-          "원톡(WONTOK): AI 에이전트 톡"
+          "mikke LIVE ミッケライブ-ライブ配信・生配信",
+          "foo ふー",
+          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
+          "Artmate: Drawing Together",
+          "setlog"
+        ]
+      },
+      {
+        "tech": "creator",
+        "count": 11,
+        "percent": 16,
+        "apps": [
+          "아임미리 - AI 사주·타로·멘탈 코칭",
+          "ReelShort - Stream Drama & TV",
+          "mikke LIVE ミッケライブ-ライブ配信・生配信",
+          "Suno 수노 - AI 음악 & 노래",
+          "크랙 - 내가 주인공인 웹소설, AI 채팅"
         ]
       },
       {
@@ -884,23 +902,11 @@
         "count": 10,
         "percent": 14,
         "apps": [
+          "차곡차곡 - 자산",
           "Subwhere AR",
           "Screen Mirroring・Cast Smart TV",
           "CrimeRadar by TownTalk",
-          "Artmate: Drawing Together",
-          "WakeBox"
-        ]
-      },
-      {
-        "tech": "creator",
-        "count": 10,
-        "percent": 14,
-        "apps": [
-          "Suno 수노 - AI 음악 & 노래",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅",
-          "Scoopz: Real Life, Real Videos",
-          "古文漢文 でた単 言の葉",
-          "DramaWave -인기 단편/한일 드라마, 역전극!"
+          "Artmate: Drawing Together"
         ]
       }
     ]
@@ -916,9 +922,16 @@
     {
       "type": "rising_category",
       "title": "Finance 카테고리 급부상",
-      "description": "200% 증가했지만 앱 수가 적어 진입 기회",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
       "category": "Finance"
+    },
+    {
+      "type": "rising_category",
+      "title": "Music and Audio 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Music and Audio"
     },
     {
       "type": "rising_category",
@@ -989,21 +1002,37 @@
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
       "category": "Personalization"
+    },
+    {
+      "type": "rising_category",
+      "title": "Health & Fitness 카테고리 급부상",
+      "description": "50% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Health & Fitness"
+    },
+    {
+      "type": "tech_trend",
+      "title": "AI 기능 통합 트렌드",
+      "description": "23%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "confidence": "high",
+      "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "Education(+300%)과 Finance(+200%) 카테고리가 급부상하며 AI·소셜 기능과 결합한 앱들이 주목받고 있습니다. 프리미엄(81%)과 구독 모델(67%)이 수익화의 주류로 자리잡았으며, 1인 개발 가능 태그가 33회로 높은 관심을 받아 소규모 팀의 진입 여건이 개선되고 있습니다. B2C 직접 판매와 AI 기술 결합이 이번 주 가장 강한 흐름입니다.",
+    "trend_summary": "Education 카테고리가 300% 급등하며 가장 뜨거운 성장세를 보이고 있고, Entertainment와 Finance도 100% 성장하며 시장 확장이 가속화되고 있습니다. '1인개발가능' 태그가 32회로 높은 빈도를 기록해 인디 개발자 친화적 시장이 형성되고 있으며, AI 기능 통합(23%)과 소셜 요소(20%)가 앱 차별화의 핵심 축으로 자리잡고 있습니다.",
     "trend_details": [
-      "Education 카테고리 300% 급등: 앱 수가 적어 경쟁 밀도가 낮고, AI 튜터링·개인화 학습 등 차별화 여지가 큼",
-      "AI 기술이 20% 앱에 채택되며 핵심 기능으로 부상, 소셜(23%)과 결합한 AI 커뮤니티형 앱이 증가 추세",
-      "구독 모델(67%)과 프리미엄(81%) 병행 전략이 대세—무료 진입 후 구독 전환으로 LTV를 극대화하는 구조"
+      "Education 카테고리 300% 급등: 앱 수가 4개로 적어 시장 포화 전 선점 가능한 블루오션",
+      "Freemium 모델이 79%로 압도적 주류 — 무료 진입 후 구독 전환 전략이 현재 시장 표준",
+      "AI·소셜·크리에이터 기술 트렌드 3종이 전체 앱의 59%를 구성하며 신규 앱의 필수 요소로 부상"
     ],
     "hot_categories": [
       "Education",
-      "Finance"
+      "Finance",
+      "Entertainment",
+      "Music and Audio"
     ],
-    "opportunity": "AI 기능을 탑재한 Education 앱은 경쟁 앱 수가 적고 성장률이 가장 높아, 1인 개발자가 프리미엄+구독 모델로 빠르게 진입할 수 있는 최적의 기회 영역입니다.",
-    "action_item": "AI API(예: Claude)를 활용한 개인화 학습 또는 금융 관리 앱의 MVP를 프리미엄+구독 구조로 설계하고, 일본 시장(7회 언급) 등 틈새 지역을 초기 타깃으로 2주 내 출시 계획을 수립하세요.",
-    "weekly_theme": "AI 교육 구독"
+    "opportunity": "Education 카테고리는 300% 성장에도 진입 앱이 4개에 불과해 AI 튜터링·개인화 학습 등 1인 개발 가능한 EdTech 앱의 선점 기회가 가장 크다.",
+    "action_item": "Freemium + 구독 모델을 기본 설계로 삼고, AI 기능을 1개 이상 탑재한 Education 또는 Finance 카테고리 앱의 MVP를 이번 주 내로 기획하라.",
+    "weekly_theme": "AI 교육 선점"
   }
 }

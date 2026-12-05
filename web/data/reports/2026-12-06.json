@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-06",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "a3907dca14a7b122046f58af",
+      "name": "Wingboard｜Duo対応 片手・左右キーボード",
+      "developer": "Kanana Studio",
+      "category": "Utilities",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/d4/bd/c3d4bd75-913f-7af1-8a74-8394c7209ecc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/wingboard-duo%E5%AF%BE%E5%BF%9C-%E7%89%87%E6%89%8B-%E5%B7%A6%E5%8F%B3%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6826861752",
+      "idea_summary": "한 손 타이핑 최적화 커스텀 키보드 앱",
+      "analysis": {
+        "problem": "대화면 스마트폰을 한 손으로 사용할 때 반대편 키에 엄지손가락이 닿지 않는 불편함 [추론]",
+        "solution": "키보드 레이아웃을 왼손/오른손 중 선택한 방향으로 집약시켜 한 손 타이핑을 최적화 [확인]",
+        "target_user": "이동 중 한 손으로 스마트폰을 사용하는 직장인, 대형 화면 기기 사용자, Duo 기기 소유자 [추론]",
+        "unique_point": "Duo 기기 호환과 좌우 양방향 한 손 모드를 모두 지원하는 차별화된 접근 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Microsoft SwiftKey",
+          "Gboard",
+          "Fleksy"
+        ],
+        "timing_reason": "6.5인치 이상 대화면 스마트폰 보급 확대와 멀티태스킹 수요 증가로 한 손 조작 니즈 증가 [추론]",
+        "growth_potential": "폴더블·대화면 기기 시장 성장과 함께 니치 유틸리티 수요가 꾸준히 증가할 가능성 [추론]"
+      },
+      "business": {
+        "monetization": "유료 앱 단일 구매 또는 프리미엄 기능 구독 방식으로 추정 [추론]",
+        "pricing_suggestion": "$1.99~$3.99 단일 구매 또는 월 $0.99 구독으로 낮은 진입장벽 유지 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "iOS 커스텀 키보드 익스텐션 기반 2~4개월 [추론]",
+        "estimated_cost": "300~600만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "UIKit",
+          "iOS Keyboard Extension API"
+        ],
+        "key_features": [
+          "좌우 한 손 레이아웃 전환",
+          "키 크기 커스터마이징",
+          "Duo 기기 최적화",
+          "자동완성 연동"
+        ],
+        "clone_tip": "iOS Custom Keyboard Extension API 활용, 키 위치 오프셋 계산 로직이 핵심이며 한국어 자모 배열 커스텀 버전으로 차별화 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 3,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#유틸리티",
+        "#키보드"
+      ],
+      "verdict": "대화면 시대 틈새 키보드 앱, 한국어 자모 배열 버전으로 현지화 차별화 가능",
+      "country": "jp",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "237974d59e0a9c46829753bb",
+      "name": "For Reel 포릴 - 알아서 만드는 Vlog 영상",
+      "developer": "Dongwoo Ha",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/64/f4/9764f4d6-c692-e470-9999-d8286ddc81b6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/for-reel-%ED%8F%AC%EB%A6%B4-%EC%95%8C%EC%95%84%EC%84%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-vlog-%EC%98%81%EC%83%81/id6809392871",
+      "idea_summary": "사진·클립을 자동으로 감성 브이로그로 변환하는 AI 편집기",
+      "analysis": {
+        "problem": "브이로그를 만들고 싶지만 편집 시간과 기술이 없는 일반 사용자의 콘텐츠 제작 장벽 [추론]",
+        "solution": "촬영한 사진과 영상 클립을 자동으로 선별·편집하여 완성도 높은 브이로그 스타일 영상을 생성 [확인]",
+        "target_user": "여행·일상을 기록하고 SNS에 공유하고 싶은 20~30대 비편집 사용자 [추론]",
+        "unique_point": "별도 편집 없이 자동으로 완성된 브이로그를 만들어주는 AI 기반 자동화 차별점 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "CapCut",
+          "Vlog Star",
+          "Quik by GoPro",
+          "Canva Video"
+        ],
+        "timing_reason": "숏폼 플랫폼(릴스, 틱톡) 성장과 사용자 생성 콘텐츠 수요 급증으로 자동 편집 니즈 증가 [추론]",
+        "growth_potential": "AI 영상 편집 자동화 트렌드와 맞물려 콘텐츠 크리에이터 시장에서 빠른 성장 가능성 [추론]"
+      },
+      "business": {
+        "monetization": "구독 기반 프리미엄 기능(고화질 내보내기, 추가 템플릿) 또는 크레딧 기반 IAP 방식 추정 [추론]",
+        "pricing_suggestion": "월 $4.99~$9.99 구독 또는 영상 10개당 크레딧 결제로 가벼운 진입 허용 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "AI 편집 로직 포함 4~8개월 [추론]",
+        "estimated_cost": "600~1200만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "AVFoundation",
+          "CoreML",
+          "FFmpeg",
+          "Firebase"
+        ],
+        "key_features": [
+          "자동 클립 선별 AI",
+          "배경음악 자동 싱크",
+          "템플릿 기반 레이아웃",
+          "자막 자동 생성",
+          "소셜 공유 연동"
+        ],
+        "clone_tip": "AVFoundation으로 클립 병합 후 CoreML로 하이라이트 장면 감지 파이프라인 구축이 핵심, 초기 MVP는 타임스탬프 기반 단순 컷 편집으로 빠른 출시 추천 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8
+      },
+      "tags": [
+        "#1인개발도전",
+        "#B2C",
+        "#AI편집",
+        "#숏폼"
+      ],
+      "verdict": "AI 자동 편집 수요 급증 타이밍에 맞는 강력한 아이디어, 경쟁이 매우 치열함",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "36704aa914c47cc6166339c2",
+      "name": "뭉게 - 텍스트로 스토리 꾸미기",
+      "developer": "Stacklog Lab",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/ec/15/22ec1582-43ca-4525-3bf4-c639b6d9da89/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EB%AD%89%EA%B2%8C-%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%BE%B8%EB%AF%B8%EA%B8%B0/id6811491086",
+      "idea_summary": "텍스트와 배경으로 감성 스토리 카드를 빠르게 제작",
+      "analysis": {
+        "problem": "SNS에 공유할 감성적인 텍스트 카드나 스토리 이미지를 쉽고 빠르게 만들 수 있는 도구 부재 [추론]",
+        "solution": "텍스트, 배경, 데코레이션 요소를 조합하여 스타일리쉬한 비주얼 스토리를 만드는 직관적 에디터 제공 [확인]",
+        "target_user": "인스타그램 스토리·카드뉴스를 자주 공유하는 10~30대 SNS 활성 사용자 [추론]",
+        "unique_point": "텍스트 중심 감성 스토리 꾸미기에 특화된 단순하고 빠른 UX 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Unfold",
+          "Canva",
+          "Mojo",
+          "Phonto"
+        ],
+        "timing_reason": "인스타그램 스토리와 카드뉴스 형식의 텍스트 기반 콘텐츠 소비가 여전히 활발한 시장 [추론]",
+        "growth_potential": "한국 인디 개발 앱으로 국내 SNS 사용자 대상 그로스 가능성 존재, 글로벌 확장은 경쟁 치열 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 템플릿·폰트·배경팩 IAP 또는 구독 방식 추정 [추론]",
+        "pricing_suggestion": "기본 무료, 프리미엄 팩 $1.99~$4.99 일시불 또는 월 $2.99 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "200~400만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "UIKit",
+          "Core Graphics",
+          "Firebase Storage"
+        ],
+        "key_features": [
+          "텍스트 스타일링 에디터",
+          "배경 색상/이미지 커스터마이징",
+          "데코레이션 스티커",
+          "SNS 공유 최적화 내보내기"
+        ],
+        "clone_tip": "Core Graphics 기반 캔버스 에디터 구현이 핵심, 초기엔 고정 레이아웃 템플릿 방식으로 MVP 빠르게 출시 후 레이어 시스템으로 점진적 확장 추천 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#SNS",
+        "#디자인툴"
+      ],
+      "verdict": "SNS 꾸미기 수요는 견고하나 경쟁 치열, 한국형 감성 특화 콘텐츠로 차별화 필요",
+      "country": "kr"
+    },
+    {
+      "rank": 4,
+      "source_id": "6b592cd4de628f45ec107200",
+      "name": "Mai Drum Studio",
+      "developer": "Chungseok Kim",
+      "category": "Music",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/0c/fe/9d0cfe65-ec29-2ad5-3031-233cf318a6e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/mai-drum-studio/id6803006343",
+      "idea_summary": "모바일에서 실제감 있는 드럼 연습과 비트 녹음 스튜디오",
+      "analysis": {
+        "problem": "드럼을 배우거나 연습하려는 사람이 실물 드럼 없이 모바일로 현실적인 타격감과 리듬을 연습할 수단 부족 [추론]",
+        "solution": "가상 드럼 패드와 녹음 기능을 통해 언제 어디서나 드럼 연습 및 비트 창작이 가능한 환경 제공 [확인]",
+        "target_user": "드럼 입문자, 모바일로 비트 메이킹을 즐기는 아마추어 뮤지션, 음악 제작에 관심 있는 10~30대 [추론]",
+        "unique_point": "한국 인디 개발자가 만든 고품질 가상 드럼 앱으로 직관적 UI와 실제 드럼 사운드 샘플 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Drum Pad Machine",
+          "Real Drum",
+          "Drumbit",
+          "GarageBand"
+        ],
+        "timing_reason": "홈 뮤직 프로덕션 관심 증가 및 음악 교육 디지털화 트렌드 [추론]",
+        "growth_potential": "음악 제작 입문자 시장은 꾸준히 성장하나 GarageBand 등 무료 경쟁 앱이 강력한 편 [추론]"
+      },
+      "business": {
+        "monetization": "추가 드럼킷 팩, 레코딩 기능 잠금 해제 등 IAP 방식 추정 [추론]",
+        "pricing_suggestion": "기본 무료, 프리미엄 킷 팩 $1.99~$4.99 IAP [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "400~700만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "AVAudioEngine",
+          "Core Audio",
+          "AudioKit"
+        ],
+        "key_features": [
+          "다중 드럼킷 사운드 샘플",
+          "저레이턴시 타격 감지",
+          "녹음 및 루프 기능",
+          "BPM 메트로놈",
+          "MIDI 출력"
+        ],
+        "clone_tip": "AudioKit 프레임워크를 활용하면 개발 기간을 단축할 수 있으며, 저레이턴시 오디오 처리가 사용자 경험의 핵심 차별화 요소 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 2,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#음악",
+        "#교육"
+      ],
+      "verdict": "음악 교육 시장 꾸준한 수요, 무료 GarageBand와의 차별화 포인트 명확히 필요",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "6343a07afc07d022be6f73d6",
+      "name": "Audoc: 문서·PDF 읽어주기",
+      "developer": "Picassosoft",
+      "category": "Productivity",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/56/bf/da56bf17-5c61-1af6-b23c-02225795e993/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/audoc-%EB%AC%B8%EC%84%9C-pdf-%EC%9D%BD%EC%96%B4%EC%A3%BC%EA%B8%B0/id6809787936",
+      "idea_summary": "문서·PDF를 TTS로 읽어주는 오디오 접근성 리더기",
+      "analysis": {
+        "problem": "긴 문서나 PDF를 눈으로 읽기 어려운 상황(이동 중, 시각 피로, 접근성 필요)에서의 콘텐츠 소비 불편함 [추론]",
+        "solution": "텍스트-투-스피치(TTS) 기술로 문서와 PDF를 자연스러운 음성으로 읽어주는 오디오 리더 제공 [확인]",
+        "target_user": "통근자, 시각 장애인, 멀티태스킹 직장인, 독서량을 늘리고 싶은 학생 [추론]",
+        "unique_point": "문서·PDF 특화 TTS 앱으로 단순한 접근성 도구를 넘어 생산성 향상 도구로 포지셔닝 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Voice Dream Reader",
+          "NaturalReader",
+          "Speechify",
+          "Microsoft Immersive Reader"
+        ],
+        "timing_reason": "AI 보이스 기술 발전으로 자연스러운 TTS 품질이 급격히 향상된 시점 [추론]",
+        "growth_potential": "오디오 학습 및 접근성 시장 성장과 함께 꾸준한 수요 증가 예상 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 AI 음성 팩, 고급 기능(속도 조절, 북마크) 구독 방식 추정 [추론]",
+        "pricing_suggestion": "월 $3.99~$7.99 구독 또는 연간 $29.99 플랜 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "250~500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "AVSpeechSynthesizer",
+          "PDFKit",
+          "Firebase",
+          "OpenAI TTS API"
+        ],
+        "key_features": [
+          "PDF/문서 텍스트 파싱",
+          "고품질 AI TTS 음성",
+          "재생 속도 조절",
+          "북마크 및 하이라이팅",
+          "백그라운드 재생"
+        ],
+        "clone_tip": "PDFKit으로 텍스트 추출 후 AVSpeechSynthesizer 또는 OpenAI TTS API 연동, 한국어 고품질 음성 지원이 국내 시장 차별화 포인트 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#접근성",
+        "#생산성",
+        "#TTS"
+      ],
+      "verdict": "접근성·생산성 니즈 명확하고 AI TTS 품질이 핵심 차별화 요소로 작용",
+      "country": "kr"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "9b3c6457ab306ddd59a59baa",
+      "name": "Sakana AI App",
+      "developer": "Sakana AI",
+      "category": "Productivity",
+      "icon": "https://play-lh.googleusercontent.com/NwPQfFGAa9WCMj9XEXuDvdVyPZHj2RXzvD--eXtfuSC7rCqKURVa1Xur3EvVTnSQB8OvcQzfJ5qMezEBawVoTeo",
+      "app_url": "https://play.google.com/store/apps/details?id=ai.sakana.app",
+      "idea_summary": "일본 AI 연구소 Sakana AI의 경량 고효율 일상 대화 챗봇",
+      "analysis": {
+        "problem": "일상적인 질문, 아이디어 정리, 업무 보조를 위한 접근하기 쉬운 AI 어시스턴트 필요 [추론]",
+        "solution": "일본 AI 스타트업 Sakana AI가 개발한 경량·효율적 AI 모델 기반의 대화형 챗봇 앱 제공 [확인]",
+        "target_user": "AI 어시스턴트를 일상에서 활용하려는 테크 얼리어답터 및 직장인, 특히 일본·아시아 시장 사용자 [추론]",
+        "unique_point": "빅테크 모델 대비 차별화된 소규모 고효율 AI 모델(자연 영감 AI 아키텍처)을 적용한 접근 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Perplexity",
+          "Copilot"
+        ],
+        "timing_reason": "AI 챗봇 시장이 성숙기에 접어들며 특화·효율 모델에 대한 수요가 생기는 시점 [추론]",
+        "growth_potential": "일본·아시아 시장 특화 AI 앱으로서의 포지셔닝 가능성 존재, 그러나 빅테크 경쟁 극히 치열 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 또는 API 사용량 기반 과금 방식 추정 [추론]",
+        "pricing_suggestion": "월 $5~$10 구독으로 경쟁 AI 앱 대비 저렴한 가격 포지셔닝 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "AI 모델 연동 포함 4~8개월 [추론]",
+        "estimated_cost": "500~1000만원(모델 API 비용 별도) [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Jetpack",
+          "Retrofit",
+          "WebSocket",
+          "LLM API"
+        ],
+        "key_features": [
+          "대화형 AI 채팅",
+          "대화 히스토리 저장",
+          "멀티턴 컨텍스트 유지",
+          "음성 입력 지원"
+        ],
+        "clone_tip": "자체 모델 없이 OpenAI/Claude API 연동으로 MVP 구현 가능, 법률·의료·교육 등 특정 도메인 버티컬 AI 챗봇으로 차별화하는 전략 추천 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 1,
+        "profitability": 3,
+        "scalability": 5,
+        "overall": 7
+      },
+      "tags": [
+        "#B2C",
+        "#AI챗봇",
+        "#생산성",
+        "#일본시장"
+      ],
+      "verdict": "AI 챗봇 시장 경쟁 극히 치열, 도메인 특화 버티컬 전략 없으면 차별화 어려움",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "eb52072a3c1723cc3b8559e6",
+      "name": "당근 - 당신 근처의 지역 생활 커뮤니티",
+      "developer": "Danggeun Market Inc.",
+      "category": "Shopping",
+      "icon": "https://play-lh.googleusercontent.com/VZw7xpXum12IRdCJQ_CbeJEGixGrJw9irWkqvIIgp78hQRt7tk_aPOzFRDKMqr3RgMhhzj8VFr7dFPU4GaHhXQ",
+      "app_url": "https://play.google.com/store/apps/details?id=com.towneers.www",
+      "idea_summary": "GPS 기반 동네 중고거래와 지역 커뮤니티 연결 하이퍼로컬 슈퍼앱",
+      "analysis": {
+        "problem": "원거리 거래의 불편함과 불신, 지역 주민 간 연결 부재, 동네 정보 접근 어려움 [추론]",
+        "solution": "GPS 기반 반경 내 이웃과 중고 거래, 지역 소식 공유, 동네 서비스 연결 플랫폼 제공 [확인]",
+        "target_user": "절약 지향 20~40대, 지역 커뮤니티 참여를 원하는 주민, 소상공인 [확인]",
+        "unique_point": "단순 중고거래를 넘어 지역 커뮤니티·알바·부동산까지 확장한 하이퍼로컬 슈퍼앱 전략 [확인]"
+      },
+      "market": {
+        "competitors": [
+          "번개장터",
+          "중고나라",
+          "Facebook Marketplace",
+          "OfferUp"
+        ],
+        "timing_reason": "하이퍼로컬 커뮤니티 플랫폼의 글로벌 확장(일본, 캐나다) 진행 중으로 모델 검증 완료 단계 [확인]",
+        "growth_potential": "글로벌 하이퍼로컬 마켓플레이스 모델로 복제 가능성 높음, 각국 시장 1위 선점이 핵심 [추론]"
+      },
+      "business": {
+        "monetization": "광고(지역 비즈니스 프로모션), 프리미엄 노출, 금융 서비스(당근페이) 등 다각화 [확인]",
+        "pricing_suggestion": "기본 무료 거래, 비즈니스 광고비 과금 모델 유지 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "MVP 6~12개월 [추론]",
+        "estimated_cost": "1000~3000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Jetpack",
+          "Google Maps API",
+          "Firebase",
+          "WebSocket",
+          "Spring Boot"
+        ],
+        "key_features": [
+          "GPS 기반 반경 설정",
+          "상품 사진 등록/검색",
+          "1:1 채팅",
+          "지역 커뮤니티 피드",
+          "안전 거래 시스템"
+        ],
+        "clone_tip": "초기엔 특정 지역/도시에 집중하여 유동인구 밀도 높은 지역에서 먼저 네트워크 효과 형성 필수, 치킨앤에그 문제 해결이 최대 과제 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 7.8
+      },
+      "tags": [
+        "#B2C",
+        "#마켓플레이스",
+        "#하이퍼로컬",
+        "#커뮤니티"
+      ],
+      "verdict": "검증된 비즈니스 모델, 신규 시장 1위 선점 전략과 초기 커뮤니티 형성이 성공 열쇠",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "5d3cb4e648e46d9fcb595b19",
+      "name": "AHEALTH: Get Healthy Get Paid",
+      "developer": "Gravity Ltd",
+      "category": "Health and Fitness",
+      "icon": "https://play-lh.googleusercontent.com/31YSDUvKDVaNAodv1jk6DTOHI2RMHWYlpX_SPMOcIC_Y0z--9xcDVeH5cOla9QTEn1KZ6KOyODb_TSCS0IkB",
+      "app_url": "https://play.google.com/store/apps/details?id=com.tracerofficial",
+      "idea_summary": "건강 목표 달성 시 금전적 보상을 받는 헬스케어 리워드 앱",
+      "analysis": {
+        "problem": "건강 목표를 꾸준히 유지하기 어려운 동기 부여 문제, 헬스케어 앱의 낮은 지속 사용률 [추론]",
+        "solution": "운동, 걸음 수, 건강 목표 완수 시 금전적 보상(포인트/캐시)을 제공하여 행동 변화 유도 [확인]",
+        "target_user": "건강 관리에 관심은 있으나 꾸준히 실천이 어려운 20~40대 성인, 리워드 앱 선호 사용자 [추론]",
+        "unique_point": "헬스케어와 금전적 인센티브를 결합한 행동경제학 기반 동기부여 시스템 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Sweatcoin",
+          "Achievement",
+          "Evidation",
+          "StepBet"
+        ],
+        "timing_reason": "디지털 헬스케어 시장 성장과 리워드 기반 행동 변화 앱의 검증된 모델 확산 시점 [추론]",
+        "growth_potential": "건강 보험사·기업 웰니스 프로그램과의 B2B 연계로 수익 다각화 가능성 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익, 헬스케어 파트너십, 보험사/기업 B2B 웰니스 계약 추정 [추론]",
+        "pricing_suggestion": "사용자 무료, B2B 기업 웰니스 계약으로 수익화하는 양면 시장 모델 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~6개월 [추론]",
+        "estimated_cost": "400~800만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Fit API",
+          "Health Connect",
+          "Firebase",
+          "결제 SDK"
+        ],
+        "key_features": [
+          "걸음 수 및 운동 추적",
+          "목표 설정 및 달성 인증",
+          "리워드 포인트 시스템",
+          "소셜 챌린지",
+          "보상 출금"
+        ],
+        "clone_tip": "Google Fit/Health Connect API로 운동 데이터 수집, 보상 체계는 초기엔 광고 리워드로 비용 최소화, GPS 조작 등 사기 방지 로직이 서비스 신뢰성의 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#헬스케어",
+        "#리워드"
+      ],
+      "verdict": "헬스케어+리워드 조합은 검증된 모델, 보상 재원 확보와 사기 방지가 지속 가능성 핵심",
+      "country": "us"
+    },
+    {
+      "rank": 4,
+      "source_id": "936e2259f7eb10414f7fc3e4",
+      "name": "GoWish - Your Digital Wishlist",
+      "developer": "Ønskeskyen ApS",
+      "category": "Shopping",
+      "icon": "https://play-lh.googleusercontent.com/svf9YSJNLEa7vHsPmA26miTYJNGJdJzwZasTKYVkIM1zqa9ME6PANpUAbFy6AOSF9JHcwDDTgK-87UtaMUvdmjg",
+      "app_url": "https://play.google.com/store/apps/details?id=com.gowish.app",
+      "idea_summary": "생일·명절 선물을 위한 디지털 위시리스트 공유 앱",
+      "analysis": {
+        "problem": "생일, 명절, 기념일에 선물을 주고받을 때 받는 사람의 선호를 모르거나 중복 선물을 받는 문제 [추론]",
+        "solution": "원하는 선물 목록을 디지털로 만들어 가족·친구와 공유하고 중복 없이 조율할 수 있는 위시리스트 플랫폼 [확인]",
+        "target_user": "가족·친구 간 선물 교환 문화가 있는 북유럽·유럽 사용자, 선물 계획에 어려움을 겪는 20~50대 [추론]",
+        "unique_point": "덴마크 스타트업으로 북유럽 선물 문화에 최적화된 UX, 그룹 선물 공동 구매 기능 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Amazon Wishlist",
+          "Elfster",
+          "Giftster",
+          "Wish"
+        ],
+        "timing_reason": "디지털 선물 교환 문화 확산과 소셜 쇼핑 트렌드 성장 [추론]",
+        "growth_potential": "한국 명절(추석, 설날) 및 생일 선물 문화에 맞게 현지화하면 국내 시장 기회 존재 [추론]"
+      },
+      "business": {
+        "monetization": "제휴 커머스 수수료, 프리미엄 기능 구독, 제품 추천 광고 추정 [추론]",
+        "pricing_suggestion": "기본 무료, 프리미엄 기능(무제한 위시리스트, 가격 추적) 월 $2.99~$4.99 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "250~500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Jetpack",
+          "Firebase",
+          "Affiliate API",
+          "공유 딥링크"
+        ],
+        "key_features": [
+          "위시리스트 생성 및 아이템 추가",
+          "URL 링크 스크래핑으로 상품 자동 추가",
+          "친구/가족과 공유",
+          "예약 선물 중복 방지",
+          "가격 변동 알림"
+        ],
+        "clone_tip": "URL 메타데이터 스크래핑으로 상품 정보 자동 추출이 핵심 UX, 쿠팡/네이버쇼핑 파트너스 API 연동으로 한국 시장 특화 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#선물",
+        "#소셜쇼핑"
+      ],
+      "verdict": "선물 문화 보편성으로 꾸준한 니즈, 한국 명절 시즌 마케팅 전략으로 집중 공략 가능",
+      "country": "us"
+    },
+    {
+      "rank": 5,
+      "source_id": "a0a4dc5f01ae43b65e71bc2b",
+      "name": "YayTalk: 영어 말하기 & 학습",
+      "developer": "IdeaLabs.",
+      "category": "Education",
+      "icon": "https://play-lh.googleusercontent.com/dC52k5KzZqpjeBmvlj2N82B9PmvUbCaPDb8-iF97G5_inOqlsjDj9k5zn9WZDgALId4UmkA4zALi3XoKmLW1-w",
+      "app_url": "https://play.google.com/store/apps/details?id=com.ai.language.learning.tutor",
+      "idea_summary": "AI 대화 파트너로 영어 말하기를 실전 반복 연습하는 앱",
+      "analysis": {
+        "problem": "영어 말하기 연습 기회 부족, 원어민과 대화할 기회가 없는 비영어권 학습자의 speaking 역량 개발 한계 [추론]",
+        "solution": "AI 기반 대화 시뮬레이션으로 실제 대화 상황을 연습하고 발음·문법 피드백을 실시간 제공 [확인]",
+        "target_user": "영어 말하기에 자신 없는 비영어권 학습자, 취업·시험을 준비하는 20~30대 [추론]",
+        "unique_point": "AI 튜터와의 실시간 대화 연습으로 심리적 부담 없이 무제한 반복 연습 가능한 환경 제공 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Duolingo",
+          "ELSA Speak",
+          "Speak",
+          "HelloTalk",
+          "Cambly"
+        ],
+        "timing_reason": "AI 음성 인식 및 대화 기술 발전으로 원어민 수준의 AI 튜터링이 가능해진 시점 [추론]",
+        "growth_potential": "글로벌 영어 교육 시장 규모 대비 AI 튜터 보급률이 아직 낮아 성장 여지 충분 [추론]"
+      },
+      "business": {
+        "monetization": "월 구독 기반 프리미엄 대화 세션 무제한 제공 방식 추정 [추론]",
+        "pricing_suggestion": "월 $5.99~$9.99 구독 또는 세션 팩 IAP, Duolingo Plus 대비 저렴한 가격 포지셔닝 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "AI 연동 포함 3~6개월 [추론]",
+        "estimated_cost": "500~900만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Jetpack",
+          "OpenAI Whisper API",
+          "GPT-4 API",
+          "Firebase",
+          "STT/TTS SDK"
+        ],
+        "key_features": [
+          "실시간 AI 영어 대화",
+          "발음 분석 피드백",
+          "문법 교정",
+          "상황별 대화 시나리오",
+          "학습 진도 추적"
+        ],
+        "clone_tip": "OpenAI Whisper(STT) + GPT-4(대화 생성) + TTS 파이프라인으로 MVP 구현 가능, 한국어 모국어 화자 특화 발음 오류 패턴 데이터가 경쟁 차별화의 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 5,
+        "scalability": 5,
+        "overall": 8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#AI교육",
+        "#영어학습"
+      ],
+      "verdict": "대형 교육 시장+AI 타이밍 최적, 발음 특화 등 니치 포지셔닝으로 차별화가 필수",
+      "country": "kr"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "2026년 12월 현재, AI를 접목한 생산성·교육·창작 자동화 도구가 iOS·Android 양 플랫폼에서 주류를 형성하고 있으며, 하이퍼로컬 커뮤니티와 리워드 기반 행동 변화 앱이 사용자 참여 측면에서 꾸준한 강세를 보이고 있다. 인디 개발자에게는 AI API 비용 하락으로 버티컬 특화 AI 앱이 가장 현실적인 기회 영역으로 부상 중이다.",
+    "trend_details": [
+      "AI TTS/STT 품질 향상으로 문서 리더·언어 학습 앱의 사용자 경험이 급격히 개선되는 추세 [추론]",
+      "자동 영상 편집(브이로그, 숏폼) 수요가 AI 기반 앱으로 빠르게 이동 중 [추론]",
+      "리워드+헬스케어 결합 모델이 행동경제학 기반으로 꾸준한 성장세 유지 [추론]",
+      "하이퍼로컬 마켓플레이스가 한국을 넘어 글로벌 복제 모델로 주목받는 시기 [추론]",
+      "도메인 특화 AI 챗봇(국가별, 직종별)이 범용 AI 앱 대비 사용자 충성도가 높은 경향 [추론]"
+    ],
+    "hot_categories": [
+      "AI 도구",
+      "영어 교육",
+      "건강 리워드",
+      "자동 영상 편집",
+      "하이퍼로컬 커뮤니티"
+    ],
+    "opportunity": "AI API 비용이 충분히 낮아진 지금, 법률·의료·교육 등 특정 도메인에 특화된 버티컬 AI 앱이나 AI 기반 콘텐츠 자동화 도구가 인디 개발자에게 가장 현실적인 기회 영역",
+    "action_item": "오늘의 액션: AI TTS 또는 AI 대화 기반의 특정 언어·도메인 특화 학습 앱 MVP를 Whisper+GPT-4 API 조합으로 1~2주 내 프로토타입 제작 후 타겟 사용자 인터뷰 5건 진행하여 실제 니즈 검증"
+  },
+  "data_status": {}
+}
