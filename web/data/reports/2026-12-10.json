@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-10",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "0839d82df4e0c69597c1430e",
+      "name": "StudyWrist",
+      "developer": "Nathan Pawlik",
+      "category": "Education",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/75/b1/8675b1e8-0d66-a6c4-c562-546245b24616/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/studywrist/id6762534169",
+      "idea_summary": "Apple Watch 손목에서 플래시카드로 짬 학습 가능",
+      "analysis": {
+        "problem": "폰 꺼내기 어려운 상황에서도 짬짬이 학습하고 싶은 니즈 존재 [추론]",
+        "solution": "Apple Watch 전용 플래시카드 및 학습 콘텐츠를 손목에서 바로 제공 [확인]",
+        "target_user": "Apple Watch 보유 학생, 자격증 준비생, 언어 학습자 [추론]",
+        "unique_point": "Apple Watch를 학습 디바이스로 활용하는 독특한 마이크로 러닝 접근 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Anki",
+          "Quizlet",
+          "Duolingo"
+        ],
+        "timing_reason": "Apple Watch 보급률 지속 증가, 마이크로 러닝 트렌드 확산 [추론]",
+        "growth_potential": "웨어러블 학습 시장은 아직 초기 단계, 선점 기회 존재 [추측]"
+      },
+      "business": {
+        "monetization": "구독 또는 프리미엄 콘텐츠 팩 인앱 결제 [추론]",
+        "pricing_suggestion": "월 $1.99~$2.99 구독으로 접근 장벽 최소화 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "1~2개월 [추론]",
+        "estimated_cost": "150~300만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "WatchKit",
+          "SwiftUI",
+          "CloudKit"
+        ],
+        "key_features": [
+          "Watch 플래시카드 뷰어",
+          "학습 진도 추적",
+          "iPhone 콘텐츠 동기화",
+          "알림 리마인더"
+        ],
+        "clone_tip": "WatchKit + SwiftUI로 간단한 플래시카드 UI 구현 후 CloudKit 동기화 추가가 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#AppleWatch",
+        "#교육",
+        "#마이크로러닝",
+        "#B2C"
+      ],
+      "verdict": "Watch 전용 학습 앱 틈새 명확, 1인 개발자 최적 아이템",
+      "country": "us",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "18e2ae3b0e893b67211c2942",
+      "name": "Universal Ruler — Off-Grid Kit",
+      "developer": "Geoform LLC",
+      "category": "Utilities",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/f2/6f/90f26f93-1416-9d27-db44-1079c7edb562/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/universal-ruler-off-grid-kit/id6822944259",
+      "idea_summary": "인터넷 없이 현장에서 쓰는 다목적 측정 도구 모음",
+      "analysis": {
+        "problem": "현장·야외에서 인터넷 없이 정확한 측정이 필요한 상황 빈번 [추론]",
+        "solution": "완전 오프라인 작동하는 범용 측정 도구 키트를 단일 앱으로 제공 [확인]",
+        "target_user": "건설 현장 작업자, 아웃도어 활동가, DIY 애호가 [추론]",
+        "unique_point": "인터넷 불필요, 단일 앱에 다종 측정 기능 집약한 오프그리드 콘셉트 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Apple Measure",
+          "Ruler App",
+          "Smart Measure Pro"
+        ],
+        "timing_reason": "오프라인 기능에 대한 프리미엄 가치 인식 증가, 오프그리드 라이프스타일 트렌드 [추론]",
+        "growth_potential": "현장직 종사자 및 캠핑·DIY 인구 증가에 따른 꾸준한 수요 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 유료 앱 또는 프리미엄 도구 인앱 결제 [추론]",
+        "pricing_suggestion": "일회성 구매 $2.99~$4.99로 프리미엄 포지셔닝 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "300~500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "ARKit",
+          "CoreMotion",
+          "AVFoundation"
+        ],
+        "key_features": [
+          "오프라인 거리 측정",
+          "각도 측정기",
+          "디지털 수평계",
+          "면적 계산"
+        ],
+        "clone_tip": "ARKit 거리 측정 + CoreMotion 수평계 조합으로 MVP 구현, 오프라인 완전 동작이 핵심 차별화 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 3,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#오프라인",
+        "#현장작업자",
+        "#유틸리티",
+        "#B2C"
+      ],
+      "verdict": "오프라인 측정 도구 니치 명확, 클론 난이도 낮아 빠른 출시 가능",
+      "country": "us"
+    },
+    {
+      "rank": 3,
+      "source_id": "7091376c8b4c601bb3f9498a",
+      "name": "原稿プランナー",
+      "developer": "TAKASA WORKS",
+      "category": "Lifestyle",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/d2/dd/b5d2dd57-1f48-64b1-eafd-5dee669f67e5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/%E5%8E%9F%E7%A8%BF%E3%83%97%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC/id6759912958",
+      "idea_summary": "소설·만화 작가 전용 원고 의뢰 및 진행 관리 플래너",
+      "analysis": {
+        "problem": "프리랜서 창작자가 여러 원고 의뢰·납기·진행 상황을 한 곳에서 관리하기 어려움 [추론]",
+        "solution": "원고 의뢰 접수부터 납기 관리까지 창작자 맞춤형 프로젝트 플래너 제공 [확인]",
+        "target_user": "프리랜서 일러스트레이터, 만화가, 웹소설 작가 [추론]",
+        "unique_point": "일반 프로젝트 관리 툴이 아닌 창작 작가 워크플로우에 완전 특화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Scrivener",
+          "Notion",
+          "Trello"
+        ],
+        "timing_reason": "1인 창작 경제 성장, 개인 IP 콘텐츠 붐 지속 [추론]",
+        "growth_potential": "일본 중심이나 글로벌 창작자 커뮤니티로 확장 가능 [추측]"
+      },
+      "business": {
+        "monetization": "유료 앱 또는 프리미엄 기능 구독 [추론]",
+        "pricing_suggestion": "일회성 구매 $4.99 또는 연간 구독 $9.99 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "300~600만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "SwiftUI",
+          "CoreData",
+          "CloudKit"
+        ],
+        "key_features": [
+          "원고 의뢰 등록 관리",
+          "납기 캘린더",
+          "진행률 시각화",
+          "메모 및 첨부 기능"
+        ],
+        "clone_tip": "창작자 특화 UX에 집중하면 범용 프로젝트 툴과 명확히 차별화 가능, 디자인이 경쟁력 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 2,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#창작자툴",
+        "#니치마켓",
+        "#프리랜서",
+        "#B2C"
+      ],
+      "verdict": "창작 작가 니치 명확, 일본 시작 후 글로벌 크리에이터 확장 가능",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "source_id": "1c30a292226e20aaa547a258",
+      "name": "Sidefill: Safari用 横幅いっぱい表示",
+      "developer": "Trappist",
+      "category": "Utilities",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/6d/3e/7d6d3e8d-f8de-b65b-ccdb-a91d0942bbff/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/sidefill-safari%E7%94%A8-%E6%A8%AA%E5%B9%85%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E8%A1%A8%E7%A4%BA/id6830004679",
+      "idea_summary": "Safari 웹페이지를 전체 화면 폭으로 강제 확장하는 확장앱",
+      "analysis": {
+        "problem": "iPad Safari에서 웹사이트가 양쪽 여백으로 콘텐츠 영역이 좁아 가독성 저하 [추론]",
+        "solution": "Safari 확장으로 웹페이지를 전체 화면 폭에 맞게 CSS 주입으로 조정 [확인]",
+        "target_user": "iPad를 주 브라우징 기기로 사용하는 파워 유저, 콘텐츠 소비 집중형 사용자 [추론]",
+        "unique_point": "단일 목적에 집중한 미니멀 Safari 확장앱, 즉각적 UX 개선 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "다른 Safari 콘텐츠 확장앱",
+          "Firefox iOS",
+          "Edge iOS"
+        ],
+        "timing_reason": "iPad Pro 사용 증가 및 Apple Safari 확장 생태계 성장 [추론]",
+        "growth_potential": "iPad 사용자 증가에 따른 꾸준한 수요, 규모 한정적 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 소액 유료 판매 [추론]",
+        "pricing_suggestion": "$0.99~$1.99 일회성 구매로 충동 구매 유도 [추론]",
+        "revenue_potential": "하"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4주 [추론]",
+        "estimated_cost": "50~150만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Safari App Extension",
+          "JavaScript",
+          "CSS"
+        ],
+        "key_features": [
+          "전체 너비 표시 토글",
+          "사이트별 설정 저장",
+          "빠른 활성화 버튼"
+        ],
+        "clone_tip": "Safari App Extension + JavaScript CSS max-width 오버라이드로 1주일 내 MVP 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 5,
+        "market_size": 2,
+        "competition": 3,
+        "profitability": 2,
+        "scalability": 2,
+        "overall": 5.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#Safari확장",
+        "#iPad",
+        "#초단기개발",
+        "#B2C"
+      ],
+      "verdict": "2~4주 초단기 개발 가능, iPad 파워유저 니치 소액 수익 목적",
+      "country": "jp"
+    },
+    {
+      "rank": 5,
+      "source_id": "7804bbfc64b05b9effbf2dae",
+      "name": "YoungPhoto - Aesthetic Camera",
+      "developer": "Seungyun Kim",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/0c/d7/d50cd7e9-d343-27f7-36ab-aab94c52de07/Ophoto-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/youngphoto-aesthetic-camera/id6763737180",
+      "idea_summary": "청춘 감성 필터로 SNS용 사진을 즉시 완성하는 카메라",
+      "analysis": {
+        "problem": "SNS에 올릴 감성 있는 사진을 복잡한 편집 없이 쉽게 찍고 싶은 니즈 [추론]",
+        "solution": "청춘·빈티지 감성 필터와 카메라 효과를 원터치로 적용하는 카메라 앱 제공 [추론]",
+        "target_user": "10~20대 SNS 활성 사용자, 사진 감성에 민감한 Z세대 [추론]",
+        "unique_point": "한국 개발자의 감성 필터 특화 카메라, 아시아 Z세대 미적 감각 반영 [추측]"
+      },
+      "market": {
+        "competitors": [
+          "VSCO",
+          "Lightroom Mobile",
+          "Snow",
+          "Ulike"
+        ],
+        "timing_reason": "Z세대 필름 감성 복고 트렌드 지속, 인스타그램·틱톡 연동 콘텐츠 수요 [추론]",
+        "growth_potential": "글로벌 Z세대 대상 SNS 사진 편집 시장은 대형 플레이어 경쟁 치열 [추론]"
+      },
+      "business": {
+        "monetization": "구독 또는 필터 팩 인앱 결제 [추론]",
+        "pricing_suggestion": "월 $2.99 구독 또는 필터팩 $1.99 개별 판매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Core Image",
+          "Metal",
+          "AVFoundation"
+        ],
+        "key_features": [
+          "감성 필터 실시간 카메라",
+          "빈티지 효과 적용",
+          "즉시 SNS 공유",
+          "필터 미리보기"
+        ],
+        "clone_tip": "Core Image 커스텀 필터 + Metal 셰이더로 독특한 감성 구현이 핵심 차별화 포인트 [추론]"
+      },
+      "scores": {
+        "novelty": 2,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 1,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 5.5
+      },
+      "tags": [
+        "#Z세대",
+        "#사진편집",
+        "#SNS",
+        "#경쟁치열",
+        "#B2C"
+      ],
+      "verdict": "시장 크지만 경쟁 극심, 독보적 감성 필터 차별화 없으면 생존 어려움",
+      "country": "us"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "9081b15c0482bf7fd5888ffc",
+      "name": "Plotta: Chat in Comics",
+      "developer": "Dayfold HK Limited",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/n8oyvBXTf95k9Qf0mWH13uliodtdPp-ek6u91-BQeTpjD6Bp8cii4PMttpzF_Yyz5X1iZp1Utmemu0vYB1LxjXI",
+      "app_url": "https://play.google.com/store/apps/details?id=com.plotta.app",
+      "idea_summary": "대화를 만화 패널로 변환하는 비주얼 소통 플랫폼",
+      "analysis": {
+        "problem": "텍스트 대화가 단조롭고, 비주얼 스토리텔링 방식으로 소통하고 싶은 니즈 [추론]",
+        "solution": "채팅 내용을 만화 형식의 비주얼 스토리 패널로 변환하여 공유 가능 [확인]",
+        "target_user": "만화·애니메이션 팬, 비주얼 소통을 즐기는 10~30대 [추론]",
+        "unique_point": "텍스트 채팅과 만화 창작을 결합한 하이브리드 소셜 커뮤니케이션 포맷 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Webtoon",
+          "LINE Manga",
+          "일반 메신저 앱"
+        ],
+        "timing_reason": "AI 이미지 생성 기술 성숙과 웹툰 글로벌 인기로 비주얼 콘텐츠 수요 급증 [추론]",
+        "growth_potential": "만화·애니메이션 팬덤 글로벌 시장 공략 가능성 높음, AI 연동 시 폭발적 성장 기대 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 캐릭터·배경 인앱 결제, 월정액 구독 [추론]",
+        "pricing_suggestion": "월 $3.99 구독 또는 캐릭터팩 $1.99~$4.99 개별 판매 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4~6개월 [추론]",
+        "estimated_cost": "700~1500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Jetpack Compose",
+          "Firebase",
+          "AI 이미지 생성 API"
+        ],
+        "key_features": [
+          "대화 만화 패널 변환",
+          "캐릭터 커스터마이즈",
+          "패널 레이아웃 선택",
+          "SNS 공유"
+        ],
+        "clone_tip": "AI 이미지 생성 API + 커스텀 패널 레이아웃 엔진 조합, 캐릭터 에셋 퀄리티가 핵심 경쟁력 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 3,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 4,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8
+      },
+      "tags": [
+        "#만화팬",
+        "#비주얼소통",
+        "#AI활용",
+        "#글로벌",
+        "#B2C"
+      ],
+      "verdict": "만화 소통 포맷 혁신적, AI 연동 확대 시 폭발적 성장 잠재력 보유",
+      "country": "us",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "5ffaa7eb4a67787e7dd4707f",
+      "name": "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+      "developer": "MoDooDoc Inc.",
+      "category": "Education",
+      "icon": "https://play-lh.googleusercontent.com/hHpF_ygJ3RsAtoT7IdqCeV80nsldfTed4uC0W5-U4EU8xky-EzwDQNTywChWBgjG34oLWUOe5bMkvp1PZ7O52g",
+      "app_url": "https://play.google.com/store/apps/details?id=com.mdd_rn",
+      "idea_summary": "AI로 강의 녹음→자동 요약→퀴즈 생성까지 학습 사이클 자동화",
+      "analysis": {
+        "problem": "대학생들이 긴 강의를 효율적으로 복습하고 시험 준비를 하기 어려움 [추론]",
+        "solution": "강의 녹음 자동 AI 전사·요약 + PDF 분석 + 맞춤형 퀴즈 자동 생성 [확인]",
+        "target_user": "대학생, 대학원생, 자격증 준비생 [추론]",
+        "unique_point": "강의 녹음부터 퀴즈까지 학습 사이클 전체를 단일 앱에서 처리하는 올인원 구조 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Notion AI",
+          "Otter.ai",
+          "Quizlet",
+          "ChatGPT"
+        ],
+        "timing_reason": "AI 텍스트·음성 처리 기술 성숙, 대학생 AI 도구 채택 급증 [추론]",
+        "growth_potential": "글로벌 대학생 시장 타겟, 한국 EdTech의 글로벌 수출 가능성 [추론]"
+      },
+      "business": {
+        "monetization": "월정액 구독 (무료 티어 + 프리미엄 제한 해제) [추론]",
+        "pricing_suggestion": "월 $4.99~$9.99 학생 구독, 연간 결제 할인 제공 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4~6개월 [추론]",
+        "estimated_cost": "800~1500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "OpenAI Whisper API",
+          "GPT-4o API",
+          "Firebase",
+          "Room DB"
+        ],
+        "key_features": [
+          "강의 실시간 녹음·전사",
+          "AI 자동 요약 생성",
+          "PDF 업로드 분석",
+          "맞춤형 퀴즈 자동 생성",
+          "학습 진도 추적"
+        ],
+        "clone_tip": "Whisper + GPT API 조합으로 녹음→퀴즈 파이프라인 구축, UI보다 프롬프트 품질이 실제 경쟁력 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8
+      },
+      "tags": [
+        "#대학생",
+        "#AI교육",
+        "#EdTech",
+        "#구독모델",
+        "#글로벌",
+        "#B2C"
+      ],
+      "verdict": "대학생 필수 AI 학습 도구, 글로벌 확장성 뛰어나고 클론 진입 장벽 낮음",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "5d3cb4e648e46d9fcb595b19",
+      "name": "AHEALTH: Get Healthy Get Paid",
+      "developer": "Gravity Ltd",
+      "category": "Health and Fitness",
+      "icon": "https://play-lh.googleusercontent.com/31YSDUvKDVaNAodv1jk6DTOHI2RMHWYlpX_SPMOcIC_Y0z--9xcDVeH5cOla9QTEn1KZ6KOyODb_TSCS0IkB",
+      "app_url": "https://play.google.com/store/apps/details?id=com.tracerofficial",
+      "idea_summary": "건강 활동을 하면 실제 금전적 보상을 받는 헬스케어 리워드 앱",
+      "analysis": {
+        "problem": "건강 관리 앱의 낮은 지속 사용률, 운동 동기 부여 부족 [추론]",
+        "solution": "걷기·운동 등 건강 활동에 실제 금전적 보상 제공으로 지속 동기 부여 [확인]",
+        "target_user": "운동 동기 부족한 20~40대, 건강 관리와 부수입을 동시에 원하는 사용자 [추론]",
+        "unique_point": "건강 활동을 금전 보상으로 직접 연결하는 Pay-to-be-healthy 비즈니스 모델 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Sweatcoin",
+          "StepBet",
+          "Evidation",
+          "HealthyWage"
+        ],
+        "timing_reason": "디지털 헬스케어 성장, 보험사 및 기업 웰니스 프로그램 수요 증가 [추론]",
+        "growth_potential": "B2B2C 모델로 기업 복지 프로그램 연계 시 급성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "기업 웰니스 파트너십, 광고주 스폰서, 프리미엄 챌린지 판매 [추론]",
+        "pricing_suggestion": "사용자 무료 + 기업 B2B 구독 모델, 보험사·기업 복지 파트너십 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4~6개월 [추론]",
+        "estimated_cost": "800~1500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Fit API",
+          "Health Connect",
+          "Firebase",
+          "결제 SDK"
+        ],
+        "key_features": [
+          "건강 활동 자동 추적",
+          "포인트 적립 시스템",
+          "리워드 교환 마켓",
+          "팀 챌린지",
+          "기업 파트너 연동"
+        ],
+        "clone_tip": "Google Fit + Health Connect로 활동 데이터 수집, 보상 시스템 설계와 파트너십 확보가 기술보다 중요 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 7.5
+      },
+      "tags": [
+        "#헬스케어",
+        "#리워드",
+        "#B2B2C",
+        "#웰니스",
+        "#구독모델"
+      ],
+      "verdict": "기업 웰니스 B2B 연계 시 높은 수익성, 파트너십 확보가 성패 결정",
+      "country": "us"
+    },
+    {
+      "rank": 4,
+      "source_id": "239e0301e72736f0d615561d",
+      "name": "Bump: 마지막 소셜 네트워크",
+      "developer": "amoamoamo",
+      "category": "Social Networking",
+      "icon": "https://play-lh.googleusercontent.com/gm8PPTHUZDnBaRxAaBGrCmHs9LFn1S7XZaBD_yxGIASMDq4rwpua1MEdeMK36Jbd4imGBN7xkkUK9uPXeQp-Qw",
+      "app_url": "https://play.google.com/store/apps/details?id=co.amo.android.location",
+      "idea_summary": "알고리즘 없는 미니멀 소셜 네트워크, 진짜 오프라인 연결 유도",
+      "analysis": {
+        "problem": "기존 소셜 미디어의 알고리즘·광고·중독성에 피로감을 느끼는 사용자 급증 [추론]",
+        "solution": "불필요한 기능 제거, 자발적 오프라인 미팅을 유도하는 미니멀 소셜 앱 [추론]",
+        "target_user": "소셜 미디어 번아웃 경험한 20~30대, 의미있는 연결을 원하는 사용자 [추론]",
+        "unique_point": "반알고리즘 포지셔닝, '마지막 소셜 네트워크'라는 선언적 콘셉트로 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "BeReal",
+          "Instagram",
+          "Mastodon",
+          "Threads"
+        ],
+        "timing_reason": "소셜 미디어 디톡스 트렌드 확산, 반알고리즘 플랫폼 수요 증가 [추론]",
+        "growth_potential": "틈새 충성 커뮤니티로 성장 가능하나 메인스트림 진입은 불확실 [추측]"
+      },
+      "business": {
+        "monetization": "프리미엄 기능 구독, 소규모 커뮤니티 운영 도구 B2B [추론]",
+        "pricing_suggestion": "기본 무료 + 프리미엄 월 $2.99, 커뮤니티 플랜 별도 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Firebase Realtime DB",
+          "Google Maps API",
+          "WebSocket"
+        ],
+        "key_features": [
+          "미니멀 프로필",
+          "근거리 사용자 연결",
+          "알고리즘 없는 역시간 피드",
+          "오프라인 만남 약속 기능"
+        ],
+        "clone_tip": "알고리즘 없는 순수 역시간 피드 + 위치 기반 Bump 기능 조합, 의도적인 기능 미구현이 차별화 전략 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 2,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#반알고리즘",
+        "#소셜",
+        "#미니멀",
+        "#디톡스",
+        "#B2C"
+      ],
+      "verdict": "소셜 미디어 피로감 타겟, 니치 충성 커뮤니티 형성 가능",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "edbf4134c8d86d0a7c261171",
+      "name": "로밍도깨비 eSIM – 데이터가 필요한 순간",
+      "developer": "Uangel Rokebi",
+      "category": "Travel",
+      "icon": "https://play-lh.googleusercontent.com/JkjIcWnJ4QsXER5K8CK0afnb6EMQJFRqjRxgOUA7jYZg-hte2EczrsungXr9Qe0KtsLcPAvetJ81swMu0d13M0E",
+      "app_url": "https://play.google.com/store/apps/details?id=com.rokebiesim",
+      "idea_summary": "해외 여행 시 필요할 때만 즉시 구매하는 eSIM 데이터 서비스",
+      "analysis": {
+        "problem": "해외 여행 시 로밍 요금 비싸고 현지 유심 구매가 번거로운 불편함 [추론]",
+        "solution": "목적지별 eSIM 데이터 플랜을 앱 내에서 즉시 구매·활성화 제공 [확인]",
+        "target_user": "해외 여행 잦은 한국 직장인, 디지털 노마드, 여행 유튜버 [추론]",
+        "unique_point": "한국 브랜드 도깨비 캐릭터 활용, 친근한 UX로 eSIM 접근성 향상 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Airalo",
+          "Ubigi",
+          "SKT T로밍",
+          "KT 로밍"
+        ],
+        "timing_reason": "eSIM 지원 기기 급증, 여행 회복세 지속, 통신사 로밍 고가 불만 지속 [추론]",
+        "growth_potential": "eSIM 채택 가속화로 시장 급성장, 글로벌 eSIM 플랫폼과 경쟁 필요 [추론]"
+      },
+      "business": {
+        "monetization": "eSIM 데이터 플랜 판매 마진, 파트너 통신사 수익 공유 [추론]",
+        "pricing_suggestion": "경쟁사 Airalo 대비 10~20% 저가 포지셔닝 + 번들 혜택 제공 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "6~12개월 [추론]",
+        "estimated_cost": "2000~5000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "eSIM GSMA API",
+          "통신사 파트너 API",
+          "Firebase",
+          "결제 SDK"
+        ],
+        "key_features": [
+          "국가별 eSIM 플랜 검색·비교",
+          "즉시 구매 및 QR 설치",
+          "데이터 사용량 모니터링",
+          "자동 갱신 설정"
+        ],
+        "clone_tip": "통신사 파트너십 확보가 진입 장벽, 기술보다 비즈니스 협상 역량이 성공 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 2,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#여행",
+        "#eSIM",
+        "#한국앱",
+        "#통신",
+        "#B2C"
+      ],
+      "verdict": "eSIM 시장 급성장 타이밍 절호, 통신사 파트너십 확보가 핵심 과제",
+      "country": "kr"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "오늘은 AI 기반 교육 자동화와 비주얼 소통 혁신 앱이 두드러진다. 사용자의 실질적 이익(학습 효율 극대화, 금전적 보상)을 직접 연결하는 앱이 강세를 보이고 있다.",
+    "trend_details": [
+      "AI 강의 자동화: Whisper + GPT 조합으로 강의 녹음에서 퀴즈까지 학습 사이클 전체를 자동화하는 EdTech 트렌드 확산 [추론]",
+      "비주얼 소통 혁신: 텍스트 채팅을 만화·비주얼 패널 포맷으로 변환하는 창의적 소통 방식 등장 [추론]",
+      "반알고리즘 소셜: 소셜 미디어 피로감을 타겟으로 미니멀·진정성 소통 플랫폼 수요 증가 [추론]",
+      "헬스케어 리워드화: 건강 활동을 금전적 보상으로 연결하는 Pay-to-be-healthy 모델 B2B2C로 확산 [추론]",
+      "eSIM 편의성 경쟁: 여행 로밍 불편 해소를 위한 즉시 구매형 eSIM 서비스 경쟁 가속화 [추론]"
+    ],
+    "hot_categories": [
+      "AI Education",
+      "Visual Communication",
+      "Health & Fitness Rewards",
+      "Travel Tech",
+      "Anti-Algorithm Social"
+    ],
+    "opportunity": "대학생 AI 학습 도구(Univ AI 형태)가 가장 즉시 클론 가능한 기회 영역. Whisper + GPT 파이프라인은 2주 내 프로토타입 가능하며 한국 대학생 커뮤니티에서 빠른 검증이 가능하다.",
+    "action_item": "Whisper API + GPT-4o 조합으로 '강의 녹음 → 자동 요약 → 오늘의 퀴즈 3문제' MVP를 2주 내 프로토타입 제작. 에브리타임·카카오 오픈채팅 대학교 그룹에서 베타 테스터 50명 모집하여 초기 피드백 확보 후 구독 모델 검증."
+  },
+  "data_status": {}
+}

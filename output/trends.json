@@ -1,25 +1,40 @@
 {
-  "generatedAt": "2026-12-08T15:15:03.697Z",
+  "generatedAt": "2026-12-09T15:12:27.576Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
   },
   "risingCategories": [
     {
-      "category": "Social Networking",
-      "currentCount": 6,
-      "previousCount": 2,
+      "category": "Productivity",
+      "currentCount": 9,
+      "previousCount": 3,
       "changePercent": 200,
       "changeDirection": "up",
       "apps": [
-        "status - sims but social media",
-        "foo ふー",
-        "setlog",
-        "Вкусняшка: гуляем вместе",
-        "Bump: 마지막 소셜 네트워크",
-        "Piik"
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "언제했지 - 마지막으로 한 날",
+        "노그미: AI 녹음 노트",
+        "ScreenCommand: 외부 모니터 브라우저",
+        "피클: 나만의 AI 에이전트",
+        "키링(Keyring)",
+        "Audoc: 문서·PDF 읽어주기",
+        "Sakana AI App",
+        "Knowledge Horizon"
       ],
-      "avgScore": 7.3
+      "avgScore": 7.633333333333334
+    },
+    {
+      "category": "Sports",
+      "currentCount": 2,
+      "previousCount": 1,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "ランバイクタイマー",
+        "TifoLive: Football Scores"
+      ],
+      "avgScore": 5.5
     },
     {
       "category": "Game Creation",
@@ -76,6 +91,18 @@
         "うさポ by クラシル - 歩数・移動・散歩でポイ活"
       ],
       "avgScore": 7
+    },
+    {
+      "category": "Health & Fitness",
+      "currentCount": 2,
+      "previousCount": 1,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "FitToCal - 운동 캘린더 동기화",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
+      ],
+      "avgScore": 7.55
     },
     {
       "category": "Music and Audio",
@@ -171,65 +198,68 @@
       "avgScore": 7.08
     },
     {
-      "category": "Productivity",
-      "currentCount": 8,
-      "previousCount": 6,
-      "changePercent": 33,
-      "changeDirection": "up",
-      "apps": [
-        "언제했지 - 마지막으로 한 날",
-        "노그미: AI 녹음 노트",
-        "ScreenCommand: 외부 모니터 브라우저",
-        "피클: 나만의 AI 에이전트",
-        "키링(Keyring)",
-        "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App",
-        "Knowledge Horizon"
-      ],
-      "avgScore": 7.65
-    },
-    {
-      "category": "Shopping",
+      "category": "Education",
       "currentCount": 5,
       "previousCount": 4,
       "changePercent": 25,
       "changeDirection": "up",
       "apps": [
-        "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "GoWish - Your Digital Wishlist",
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "GovAuctions.com - Shop Surplus"
-      ],
-      "avgScore": 7.3
-    }
-  ],
-  "decliningCategories": [
-    {
-      "category": "Education",
-      "currentCount": 3,
-      "previousCount": 4,
-      "changePercent": -25,
-      "changeDirection": "down",
-      "apps": [
+        "深視力チェッカー - 二種・大型の免許更新の練習",
+        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
         "複線図トレーニング｜第二種電気工事士",
         "YayTalk: 영어 말하기 & 학습",
         "G検定 対策 問題集 500問・解説・用語集"
       ],
-      "avgScore": 7.166666666666667
+      "avgScore": 6.8
     },
     {
-      "category": "Music",
-      "currentCount": 3,
-      "previousCount": 4,
-      "changePercent": -25,
+      "category": "Entertainment",
+      "currentCount": 9,
+      "previousCount": 8,
+      "changePercent": 13,
+      "changeDirection": "up",
+      "apps": [
+        "Emochi: Chat With Character",
+        "zeta（ゼタ） - AIストーリーチャット",
+        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
+        "everies",
+        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "zeta（ゼタ） - AIストーリーチャット"
+      ],
+      "avgScore": 7.188888888888887
+    }
+  ],
+  "decliningCategories": [
+    {
+      "category": "Social Networking",
+      "currentCount": 4,
+      "previousCount": 5,
+      "changePercent": -20,
       "changeDirection": "down",
       "apps": [
-        "Mai Drum Studio",
-        "M8 Music Tracker",
-        "Able2Control"
+        "Scoopz: Real Life, Real Videos",
+        "status - sims but social media",
+        "foo ふー",
+        "setlog"
       ],
-      "avgScore": 7.3
+      "avgScore": 7.325
+    },
+    {
+      "category": "Shopping",
+      "currentCount": 4,
+      "previousCount": 5,
+      "changePercent": -20,
+      "changeDirection": "down",
+      "apps": [
+        "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
+        "당근 - 당신 근처의 지역 생활 커뮤니티",
+        "GoWish - Your Digital Wishlist",
+        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립"
+      ],
+      "avgScore": 7.375
     },
     {
       "category": "Utilities",
@@ -238,28 +268,14 @@
       "changePercent": -33,
       "changeDirection": "down",
       "apps": [
+        "FoldTick: Fold Counter",
         "TimeBand: Watch Day Timeline",
         "Wingboard｜Duo対応 片手・左右キーボード",
         "Sumline: 테이프 계산기",
         "Trila",
-        "Screen Mirroring・Cast Smart TV",
-        "WakeBox"
+        "Screen Mirroring・Cast Smart TV"
       ],
-      "avgScore": 6.366666666666667
-    },
-    {
-      "category": "Photo & Video",
-      "currentCount": 4,
-      "previousCount": 7,
-      "changePercent": -43,
-      "changeDirection": "down",
-      "apps": [
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "gyeop - 포즈가이드",
-        "IIWII: Film Simulation Camera"
-      ],
-      "avgScore": 7.4
+      "avgScore": 6.283333333333334
     },
     {
       "category": "Finance",
@@ -272,6 +288,31 @@
         "レシチャレ by クラシル レシートがお金に変わる節約アプリ"
       ],
       "avgScore": 7.25
+    },
+    {
+      "category": "Photo & Video",
+      "currentCount": 3,
+      "previousCount": 7,
+      "changePercent": -57,
+      "changeDirection": "down",
+      "apps": [
+        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
+        "뭉게 - 텍스트로 스토리 꾸미기",
+        "gyeop - 포즈가이드"
+      ],
+      "avgScore": 7.533333333333334
+    },
+    {
+      "category": "Music",
+      "currentCount": 2,
+      "previousCount": 6,
+      "changePercent": -67,
+      "changeDirection": "down",
+      "apps": [
+        "Suno 수노 - AI 음악 & 노래",
+        "Mai Drum Studio"
+      ],
+      "avgScore": 7.5
     }
   ],
   "stableCategories": [
@@ -287,24 +328,6 @@
       "avgScore": 7.8
     },
     {
-      "category": "Entertainment",
-      "currentCount": 8,
-      "previousCount": 8,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-        "everies",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "아임미리 - AI 사주·타로·멘탈 코칭",
-        "ReelShort - Stream Drama & TV",
-        "mikke LIVE ミッケライブ-ライブ配信・生配信",
-        "zeta（ゼタ） - AIストーリーチャット",
-        "Drink the Ocean!"
-      ],
-      "avgScore": 7.1125
-    },
-    {
       "category": "Personalization",
       "currentCount": 1,
       "previousCount": 1,
@@ -316,18 +339,6 @@
       "avgScore": 5.8
     },
     {
-      "category": "Health & Fitness",
-      "currentCount": 2,
-      "previousCount": 2,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "FitToCal - 운동 캘린더 동기화",
-        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
-      ],
-      "avgScore": 7.55
-    },
-    {
       "category": "Medical",
       "currentCount": 1,
       "previousCount": 1,
@@ -337,25 +348,23 @@
         "M3デジカルスマート診察券"
       ],
       "avgScore": 7
-    },
-    {
-      "category": "News",
-      "currentCount": 1,
-      "previousCount": 1,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "현지뉴스"
-      ],
-      "avgScore": 7
     }
   ],
   "hotKeywords": [
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 58,
+      "count": 63,
       "apps": [
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "深視力チェッカー - 二種・大型の免許更新の練習",
+        "FoldTick: Fold Counter",
+        "ランバイクタイマー",
+        "Suno 수노 - AI 음악 & 노래",
+        "Emochi: Chat With Character",
+        "zeta（ゼタ） - AIストーリーチャット",
+        "Scoopz: Real Life, Real Videos",
+        "TifoLive: Football Scores",
         "승무원PTSD알람",
         "언제했지 - 마지막으로 한 날",
         "노그미: AI 녹음 노트",
@@ -398,7 +407,6 @@
         "Subwhere AR",
         "日とと記",
         "Screen Mirroring・Cast Smart TV",
-        "zeta（ゼタ） - AIストーリーチャット",
         "CrimeRadar by TownTalk",
         "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
         "M3デジカルスマート診察券",
@@ -409,11 +417,7 @@
         "Knowledge Horizon",
         "Too Good To Go:おいしい選択をはじめよう",
         "Artmate: Drawing Together",
-        "setlog",
-        "IIWII: Film Simulation Camera",
-        "Able2Control",
-        "Вкусняшка: гуляем вместе",
-        "Piik"
+        "setlog"
       ]
     },
     {
@@ -421,6 +425,11 @@
       "category": "tag",
       "count": 35,
       "apps": [
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "深視力チェッカー - 二種・大型の免許更新の練習",
+        "FoldTick: Fold Counter",
+        "ランバイクタイマー",
+        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
         "승무원PTSD알람",
         "언제했지 - 마지막으로 한 날",
         "ScreenCommand: 외부 모니터 브라우저",
@@ -450,19 +459,18 @@
         "G検定 対策 問題集 500問・解説・用語集",
         "Tots Weather",
         "Berry eReader",
-        "setlog",
-        "IIWII: Film Simulation Camera",
-        "Able2Control",
-        "Drink the Ocean!",
-        "현지뉴스",
-        "WakeBox"
+        "setlog"
       ]
     },
     {
       "keyword": "AI",
       "category": "ai",
-      "count": 20,
+      "count": 27,
       "apps": [
+        "Suno 수노 - AI 음악 & 노래",
+        "Emochi: Chat With Character",
+        "zeta（ゼタ） - AIストーリーチャット",
+        "Scoopz: Real Life, Real Videos",
         "노그미: AI 녹음 노트",
         "Tapit - AIでゲーム作り＆プレイ",
         "詐欺対策 by NTTタウンページ",
@@ -478,7 +486,6 @@
         "YayTalk: 영어 말하기 & 학습",
         "아임미리 - AI 사주·타로·멘탈 코칭",
         "G検定 対策 問題集 500問・解説・用語集",
-        "zeta（ゼタ） - AIストーリーチャット",
         "AltoPaint: Oil & Watercolor"
       ]
     },
@@ -487,6 +494,7 @@
       "category": "creator",
       "count": 11,
       "apps": [
+        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
         "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
         "everies",
         "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
@@ -496,37 +504,23 @@
         "gyeop - 포즈가이드",
         "아임미리 - AI 사주·타로·멘탈 코칭",
         "ReelShort - Stream Drama & TV",
-        "Screen Mirroring・Cast Smart TV",
-        "현지뉴스"
+        "Screen Mirroring・Cast Smart TV"
       ]
     },
     {
-      "keyword": "커뮤니티",
-      "category": "social",
+      "keyword": "AR",
+      "category": "ar_vr",
       "count": 10,
       "apps": [
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "Emochi: Chat With Character",
+        "everies",
+        "DIY Status Bar: Emoji Battery",
+        "Wingboard｜Duo対応 片手・左右キーボード",
+        "Mai Drum Studio",
+        "Subwhere AR",
+        "Screen Mirroring・Cast Smart TV",
         "CrimeRadar by TownTalk",
-        "M8 Music Tracker",
-        "Вкусняшка: гуляем вместе",
-        "현지뉴스",
-        "Piik"
-      ]
-    },
-    {
-      "keyword": "생산성",
-      "category": "productivity",
-      "count": 9,
-      "apps": [
-        "노그미: AI 녹음 노트",
-        "TimeBand: Watch Day Timeline",
-        "피클: 나만의 AI 에이전트",
-        "키링(Keyring)",
-        "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App",
-        "FitToCal - 운동 캘린더 동기화",
-        "WakeBox"
+        "Artmate: Drawing Together"
       ]
     },
     {
@@ -548,44 +542,55 @@
     {
       "keyword": "소셜",
       "category": "social",
-      "count": 9,
+      "count": 8,
       "apps": [
+        "Scoopz: Real Life, Real Videos",
         "status - sims but social media",
         "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
         "foo ふー",
         "Artmate: Drawing Together",
-        "setlog",
-        "Вкусняшка: гуляем вместе",
-        "Bump: 마지막 소셜 네트워크",
-        "Piik"
+        "setlog"
       ]
     },
     {
-      "keyword": "AR",
-      "category": "ar_vr",
-      "count": 9,
+      "keyword": "생산성",
+      "category": "productivity",
+      "count": 8,
       "apps": [
-        "everies",
-        "DIY Status Bar: Emoji Battery",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "Mai Drum Studio",
-        "Subwhere AR",
-        "Screen Mirroring・Cast Smart TV",
-        "CrimeRadar by TownTalk",
-        "Artmate: Drawing Together"
+        "노그미: AI 녹음 노트",
+        "TimeBand: Watch Day Timeline",
+        "피클: 나만의 AI 에이전트",
+        "키링(Keyring)",
+        "Audoc: 문서·PDF 읽어주기",
+        "Sakana AI App",
+        "FitToCal - 운동 캘린더 동기화"
       ]
     },
     {
-      "keyword": "프로",
-      "category": "subscription",
-      "count": 6,
+      "keyword": "커뮤니티",
+      "category": "social",
+      "count": 7,
       "apps": [
-        "ScreenCommand: 외부 모니터 브라우저",
-        "DIY Status Bar: Emoji Battery",
-        "Sumline: 테이프 계산기",
-        "Drink the Ocean!",
-        "Piik",
-        "WakeBox"
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "ランバイクタイマー",
+        "TifoLive: Football Scores",
+        "당근 - 당신 근처의 지역 생활 커뮤니티",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "CrimeRadar by TownTalk"
+      ]
+    },
+    {
+      "keyword": "구독모델",
+      "category": "tag",
+      "count": 7,
+      "apps": [
+        "Suno 수노 - AI 음악 & 노래",
+        "Emochi: Chat With Character",
+        "노그미: AI 녹음 노트",
+        "피클: 나만의 AI 에이전트",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "zeta（ゼタ） - AIストーリーチャット"
       ]
     },
     {
@@ -593,12 +598,25 @@
       "category": "tag",
       "count": 6,
       "apps": [
+        "FoldTick: Fold Counter",
         "ScreenCommand: 외부 모니터 브라우저",
         "Wingboard｜Duo対応 片手・左右キーボード",
         "Sumline: 테이프 계산기",
         "Trila",
-        "Screen Mirroring・Cast Smart TV",
-        "WakeBox"
+        "Screen Mirroring・Cast Smart TV"
+      ]
+    },
+    {
+      "keyword": "엔터테인먼트",
+      "category": "tag",
+      "count": 6,
+      "apps": [
+        "Emochi: Chat With Character",
+        "zeta（ゼタ） - AIストーリーチャット",
+        "everies",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信"
       ]
     },
     {
@@ -612,15 +630,15 @@
       ]
     },
     {
-      "keyword": "구독모델",
-      "category": "tag",
+      "keyword": "프로",
+      "category": "subscription",
       "count": 5,
       "apps": [
-        "노그미: AI 녹음 노트",
-        "피클: 나만의 AI 에이전트",
-        "아임미리 - AI 사주·타로·멘탈 코칭",
-        "ReelShort - Stream Drama & TV",
-        "zeta（ゼタ） - AIストーリーチャット"
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "FoldTick: Fold Counter",
+        "ScreenCommand: 외부 모니터 브라우저",
+        "DIY Status Bar: Emoji Battery",
+        "Sumline: 테이프 계산기"
       ]
     },
     {
@@ -628,21 +646,10 @@
       "category": "tag",
       "count": 4,
       "apps": [
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
         "승무원PTSD알람",
         "複線図トレーニング｜第二種電気工事士",
-        "Tots Weather",
-        "M8 Music Tracker"
-      ]
-    },
-    {
-      "keyword": "엔터테인먼트",
-      "category": "tag",
-      "count": 4,
-      "apps": [
-        "everies",
-        "아임미리 - AI 사주·타로·멘탈 코칭",
-        "ReelShort - Stream Drama & TV",
-        "mikke LIVE ミッケライブ-ライブ配信・生配信"
+        "Tots Weather"
       ]
     },
     {
@@ -657,83 +664,81 @@
       ]
     },
     {
-      "keyword": "마켓플레이스",
-      "category": "tag",
-      "count": 4,
+      "keyword": "영상",
+      "category": "creator",
+      "count": 3,
       "apps": [
+        "Scoopz: Real Life, Real Videos",
+        "For Reel 포릴 - 알아서 만드는 Vlog 영상"
+      ]
+    },
+    {
+      "keyword": "하이퍼로컬",
+      "category": "tag",
+      "count": 3,
+      "apps": [
+        "Scoopz: Real Life, Real Videos",
         "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "Too Good To Go:おいしい選択をはじめよう",
-        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
-        "GovAuctions.com - Shop Surplus"
+        "CrimeRadar by TownTalk"
       ]
     },
     {
-      "keyword": "소셜앱",
-      "category": "tag",
+      "keyword": "일정",
+      "category": "productivity",
       "count": 3,
       "apps": [
-        "status - sims but social media",
-        "foo ふー",
-        "setlog"
+        "TifoLive: Football Scores",
+        "TimeBand: Watch Day Timeline",
+        "FitToCal - 운동 캘린더 동기화"
       ]
     },
     {
-      "keyword": "Z세대",
+      "keyword": "글로벌",
       "category": "tag",
       "count": 3,
       "apps": [
-        "status - sims but social media",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "Bump: 마지막 소셜 네트워크"
-      ]
-    },
-    {
-      "keyword": "핀테크",
-      "category": "tag",
-      "count": 3,
-      "apps": [
-        "K패스 모두의카드, 기후동행 교통비 가이드",
-        "차곡차곡 - 자산",
-        "レシチャレ by クラシル レシートがお金に変わる節約アプリ"
+        "TifoLive: Football Scores",
+        "ReelShort - Stream Drama & TV",
+        "Subwhere AR"
       ]
     }
   ],
   "pricingTrends": {
     "distribution": {
       "free": {
-        "count": 39,
-        "percent": 56,
+        "count": 40,
+        "percent": 57,
         "examples": [
-          "언제했지 - 마지막으로 한 날",
-          "詐欺対策 by NTTタウンページ",
-          "K패스 모두의카드, 기후동행 교통비 가이드"
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "FoldTick: Fold Counter",
+          "ランバイクタイマー"
         ]
       },
       "freemium": {
-        "count": 54,
-        "percent": 77,
+        "count": 53,
+        "percent": 76,
         "examples": [
-          "승무원PTSD알람",
-          "언제했지 - 마지막으로 한 날",
-          "ScreenCommand: 외부 모니터 브라우저"
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "FoldTick: Fold Counter",
+          "ランバイクタイマー"
         ]
       },
       "subscription": {
-        "count": 50,
-        "percent": 71,
+        "count": 49,
+        "percent": 70,
         "examples": [
-          "승무원PTSD알람",
-          "언제했지 - 마지막으로 한 날",
-          "노그미: AI 녹음 노트"
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Suno 수노 - AI 음악 & 노래"
         ]
       },
       "onetime": {
-        "count": 25,
-        "percent": 36,
+        "count": 26,
+        "percent": 37,
         "examples": [
-          "승무원PTSD알람",
-          "언제했지 - 마지막으로 한 날",
-          "ScreenCommand: 외부 모니터 브라우저"
+          "深視力チェッカー - 二種・大型の免許更新の練習",
+          "FoldTick: Fold Counter",
+          "ランバイクタイマー"
         ]
       },
       "unknown": {
@@ -744,12 +749,12 @@
     },
     "dominant": {
       "model": "freemium",
-      "count": 54,
-      "percent": 77,
+      "count": 53,
+      "percent": 76,
       "examples": [
-        "승무원PTSD알람",
-        "언제했지 - 마지막으로 한 날",
-        "ScreenCommand: 외부 모니터 브라우저"
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "FoldTick: Fold Counter",
+        "ランバイクタイマー"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -758,74 +763,74 @@
     "trends": [
       {
         "tech": "ai",
-        "count": 20,
-        "percent": 29,
+        "count": 24,
+        "percent": 34,
         "apps": [
-          "노그미: AI 녹음 노트",
-          "Tapit - AIでゲーム作り＆プレイ",
-          "詐欺対策 by NTTタウンページ",
-          "Auday - All-Day Watch Recorder",
-          "everies"
-        ]
-      },
-      {
-        "tech": "social",
-        "count": 13,
-        "percent": 19,
-        "apps": [
-          "status - sims but social media",
-          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-          "당근 - 당신 근처의 지역 생활 커뮤니티",
-          "mikke LIVE ミッケライブ-ライブ配信・生配信",
-          "foo ふー"
+          "Suno 수노 - AI 음악 & 노래",
+          "Emochi: Chat With Character",
+          "zeta（ゼタ） - AIストーリーチャット",
+          "Scoopz: Real Life, Real Videos",
+          "노그미: AI 녹음 노트"
         ]
       },
       {
         "tech": "ar_vr",
-        "count": 10,
-        "percent": 14,
+        "count": 11,
+        "percent": 16,
         "apps": [
+          "深視力チェッカー - 二種・大型の免許更新の練習",
+          "Emochi: Chat With Character",
           "everies",
           "DIY Status Bar: Emoji Battery",
-          "Wingboard｜Duo対応 片手・左右キーボード",
-          "Mai Drum Studio",
-          "차곡차곡 - 자산"
+          "Wingboard｜Duo対応 片手・左右キーボード"
         ]
       },
       {
-        "tech": "subscription",
-        "count": 7,
-        "percent": 10,
+        "tech": "social",
+        "count": 11,
+        "percent": 16,
         "apps": [
-          "ScreenCommand: 외부 모니터 브라우저",
-          "캐치테이블",
-          "DIY Status Bar: Emoji Battery",
-          "Sumline: 테이프 계산기",
-          "Drink the Ocean!"
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "ランバイクタイマー",
+          "Scoopz: Real Life, Real Videos",
+          "status - sims but social media",
+          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
         ]
       },
       {
         "tech": "creator",
-        "count": 6,
-        "percent": 9,
+        "count": 8,
+        "percent": 11,
         "apps": [
+          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Scoopz: Real Life, Real Videos",
           "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
           "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-          "뭉게 - 텍스트로 스토리 꾸미기",
-          "아임미리 - AI 사주·타로·멘탈 코칭",
-          "ReelShort - Stream Drama & TV"
+          "뭉게 - 텍스트로 스토리 꾸미기"
         ]
       },
       {
         "tech": "productivity",
-        "count": 5,
-        "percent": 7,
+        "count": 6,
+        "percent": 9,
         "apps": [
+          "TifoLive: Football Scores",
           "노그미: AI 녹음 노트",
           "TimeBand: Watch Day Timeline",
           "Audoc: 문서·PDF 읽어주기",
-          "FitToCal - 운동 캘린더 동기화",
-          "Artmate: Drawing Together"
+          "FitToCal - 운동 캘린더 동기화"
+        ]
+      },
+      {
+        "tech": "subscription",
+        "count": 5,
+        "percent": 7,
+        "apps": [
+          "FoldTick: Fold Counter",
+          "ScreenCommand: 외부 모니터 브라우저",
+          "캐치테이블",
+          "DIY Status Bar: Emoji Battery",
+          "Sumline: 테이프 계산기"
         ]
       },
       {
@@ -837,72 +842,75 @@
           "M3デジカルスマート診察券",
           "모두닥 - 안과/치과 최저가, 인증된 리뷰"
         ]
+      },
+      {
+        "tech": "fintech",
+        "count": 1,
+        "percent": 1,
+        "apps": [
+          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース"
+        ]
       }
     ],
     "dominant": {
       "tech": "ai",
-      "count": 20,
-      "percent": 29,
+      "count": 24,
+      "percent": 34,
       "apps": [
-        "노그미: AI 녹음 노트",
-        "Tapit - AIでゲーム作り＆プレイ",
-        "詐欺対策 by NTTタウンページ",
-        "Auday - All-Day Watch Recorder",
-        "everies"
+        "Suno 수노 - AI 음악 & 노래",
+        "Emochi: Chat With Character",
+        "zeta（ゼタ） - AIストーリーチャット",
+        "Scoopz: Real Life, Real Videos",
+        "노그미: AI 녹음 노트"
       ]
     },
     "emerging": [
       {
-        "tech": "ai",
-        "count": 20,
-        "percent": 29,
+        "tech": "ar_vr",
+        "count": 11,
+        "percent": 16,
         "apps": [
-          "노그미: AI 녹음 노트",
-          "Tapit - AIでゲーム作り＆プレイ",
-          "詐欺対策 by NTTタウンページ",
-          "Auday - All-Day Watch Recorder",
-          "everies"
+          "深視力チェッカー - 二種・大型の免許更新の練習",
+          "Emochi: Chat With Character",
+          "everies",
+          "DIY Status Bar: Emoji Battery",
+          "Wingboard｜Duo対応 片手・左右キーボード"
         ]
       },
       {
         "tech": "social",
-        "count": 13,
-        "percent": 19,
+        "count": 11,
+        "percent": 16,
         "apps": [
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "ランバイクタイマー",
+          "Scoopz: Real Life, Real Videos",
           "status - sims but social media",
+          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
+        ]
+      },
+      {
+        "tech": "creator",
+        "count": 8,
+        "percent": 11,
+        "apps": [
+          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Scoopz: Real Life, Real Videos",
           "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-          "당근 - 당신 근처의 지역 생활 커뮤니티",
-          "mikke LIVE ミッケライブ-ライブ配信・生配信",
-          "foo ふー"
-        ]
-      },
-      {
-        "tech": "ar_vr",
-        "count": 10,
-        "percent": 14,
-        "apps": [
-          "everies",
-          "DIY Status Bar: Emoji Battery",
-          "Wingboard｜Duo対応 片手・左右キーボード",
-          "Mai Drum Studio",
-          "차곡차곡 - 자산"
-        ]
-      },
-      {
-        "tech": "subscription",
-        "count": 7,
-        "percent": 10,
-        "apps": [
-          "ScreenCommand: 외부 모니터 브라우저",
-          "캐치테이블",
-          "DIY Status Bar: Emoji Battery",
-          "Sumline: 테이프 계산기",
-          "Drink the Ocean!"
+          "For Reel 포릴 - 알아서 만드는 Vlog 영상",
+          "뭉게 - 텍스트로 스토리 꾸미기"
         ]
       }
     ]
   },
   "opportunities": [
+    {
+      "type": "rising_category",
+      "title": "Sports 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Sports"
+    },
     {
       "type": "rising_category",
       "title": "Game Creation 카테고리 급부상",
@@ -937,6 +945,13 @@
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
       "category": "Health and Fitness"
+    },
+    {
+      "type": "rising_category",
+      "title": "Health & Fitness 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Health & Fitness"
     },
     {
       "type": "rising_category",
@@ -990,26 +1005,26 @@
     {
       "type": "tech_trend",
       "title": "AI 기능 통합 트렌드",
-      "description": "29%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "description": "34%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
       "confidence": "high",
       "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "소셜 네트워킹이 200% 급등하며 커뮤니티·콘텐츠 중심의 앱 수요가 폭발적으로 증가하고 있습니다. AI 기능은 이미 29%의 앱에 탑재되어 기본 사양이 되는 추세이며, Freemium과 구독 모델이 각각 77%, 71%로 수익화의 주류를 형성하고 있습니다. 1인개발가능 태그가 35회로 높은 관심을 받아 소규모 팀의 진입 여지가 여전히 크다는 점이 주목됩니다.",
+    "trend_summary": "Productivity 카테고리가 200% 급성장하며 AI 기능(34%)과 결합한 생산성 앱이 시장을 주도하고 있습니다. '1인개발가능' 태그가 35회로 높은 관심을 받으며 인디 개발자 친화적 시장이 형성되고 있고, Freemium(76%)·구독 모델(70%)이 수익화의 표준으로 자리잡았습니다.",
     "trend_details": [
-      "소셜 네트워킹 카테고리가 전주 대비 200% 급증하며 커뮤니티·소셜 기능이 앱의 핵심 차별화 요소로 부상",
-      "AI 기능 탑재가 사실상 표준화되는 가운데, AR/VR 기술도 14%로 빠르게 확산 중",
-      "Game Creation, Safety, Food & Dining 등 니치 카테고리에서 100% 성장세를 보이지만 경쟁 앱 수가 적어 선점 기회 존재"
+      "AI 통합 앱이 전체의 34%를 차지하며 주류로 편입, 미적용 카테고리에서 AI 차별화 여지 큼",
+      "Sports·Game Creation·Safety 등 소규모 카테고리가 100% 성장했지만 경쟁 앱 수가 적어 선점 기회 열려 있음",
+      "Freemium + 구독 모델 조합이 수익화 공식으로 굳어지며 무료 진입 후 구독 전환 전략이 필수화"
     ],
     "hot_categories": [
-      "Social Networking",
+      "Productivity",
+      "Sports",
       "Game Creation",
-      "Food and Dining",
       "Safety"
     ],
-    "opportunity": "AI 기능을 접목한 소셜·커뮤니티 앱을 Freemium 모델로 출시하되, 경쟁이 적은 Game Creation 또는 Food & Dining 니치 카테고리를 타겟팅하면 빠른 초기 견인력을 확보할 수 있습니다.",
-    "action_item": "1인 개발자라면 이번 주 안에 AI 기능(간단한 추천 또는 생성 기능)을 포함한 소셜 요소가 있는 MVP를 Freemium 가격 모델로 설계하고, 일본 시장(일본시장 태그 9회)을 첫 번째 타겟 시장으로 설정해 초기 가설을 검증하세요.",
-    "weekly_theme": "AI 소셜 커뮤니티"
+    "opportunity": "Sports 또는 Game Creation 카테고리에서 AI 기능을 접목한 Freemium 앱을 출시하면 경쟁이 적고 성장하는 시장에서 빠른 선점이 가능하다.",
+    "action_item": "AI API(예: 코칭 피드백, 자동 콘텐츠 생성)를 활용해 Sports 또는 Game Creation 니치를 겨냥한 MVP를 Freemium 모델로 2주 내 출시해보세요.",
+    "weekly_theme": "AI 생산성 선점"
   }
 }
