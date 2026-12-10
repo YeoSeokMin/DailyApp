@@ -1,15 +1,28 @@
 {
-  "generatedAt": "2026-12-09T15:12:27.576Z",
+  "generatedAt": "2026-12-10T15:12:56.127Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
   },
   "risingCategories": [
     {
-      "category": "Productivity",
-      "currentCount": 9,
-      "previousCount": 3,
+      "category": "Health and Fitness",
+      "currentCount": 3,
+      "previousCount": 1,
       "changePercent": 200,
+      "changeDirection": "up",
+      "apps": [
+        "AHEALTH: Get Healthy Get Paid",
+        "AHEALTH: Get Healthy Get Paid",
+        "うさポ by クラシル - 歩数・移動・散歩でポイ活"
+      ],
+      "avgScore": 7.166666666666667
+    },
+    {
+      "category": "Productivity",
+      "currentCount": 8,
+      "previousCount": 3,
+      "changePercent": 167,
       "changeDirection": "up",
       "apps": [
         "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
@@ -19,10 +32,21 @@
         "피클: 나만의 AI 에이전트",
         "키링(Keyring)",
         "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App",
-        "Knowledge Horizon"
+        "Sakana AI App"
       ],
-      "avgScore": 7.633333333333334
+      "avgScore": 7.7125
+    },
+    {
+      "category": "Travel",
+      "currentCount": 2,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "로밍도깨비 eSIM – 데이터가 필요한 순간",
+        "Subwhere AR"
+      ],
+      "avgScore": 7.25
     },
     {
       "category": "Sports",
@@ -81,28 +105,15 @@
       "avgScore": 7.5
     },
     {
-      "category": "Health and Fitness",
-      "currentCount": 2,
-      "previousCount": 1,
+      "category": "Navigation",
+      "currentCount": 1,
+      "previousCount": 0,
       "changePercent": 100,
       "changeDirection": "up",
       "apps": [
-        "AHEALTH: Get Healthy Get Paid",
-        "うさポ by クラシル - 歩数・移動・散歩でポイ活"
+        "QiMAP: Iraq Maps & Navigation"
       ],
-      "avgScore": 7
-    },
-    {
-      "category": "Health & Fitness",
-      "currentCount": 2,
-      "previousCount": 1,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "FitToCal - 운동 캘린더 동기화",
-        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
-      ],
-      "avgScore": 7.55
+      "avgScore": 7.8
     },
     {
       "category": "Music and Audio",
@@ -116,17 +127,6 @@
       "avgScore": 6
     },
     {
-      "category": "Travel",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "Subwhere AR"
-      ],
-      "avgScore": 7.5
-    },
-    {
       "category": "News and Safety",
       "currentCount": 1,
       "previousCount": 0,
@@ -138,49 +138,21 @@
       "avgScore": 7.5
     },
     {
-      "category": "Graphics & Design",
-      "currentCount": 2,
-      "previousCount": 0,
-      "changePercent": 100,
+      "category": "Education",
+      "currentCount": 7,
+      "previousCount": 4,
+      "changePercent": 75,
       "changeDirection": "up",
       "apps": [
-        "AltoPaint: Oil & Watercolor",
-        "Artmate: Drawing Together"
+        "StudyWrist",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "深視力チェッカー - 二種・大型の免許更新の練習",
+        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+        "複線図トレーニング｜第二種電気工事士",
+        "YayTalk: 영어 말하기 & 학습",
+        "G検定 対策 問題集 500問・解説・用語集"
       ],
-      "avgScore": 7.1
-    },
-    {
-      "category": "Books",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "Berry eReader"
-      ],
-      "avgScore": 5.8
-    },
-    {
-      "category": "Food & Drink",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "Too Good To Go:おいしい選択をはじめよう"
-      ],
-      "avgScore": 8.5
-    },
-    {
-      "category": "Business",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ"
-      ],
-      "avgScore": 8.5
+      "avgScore": 7
     },
     {
       "category": "Lifestyle",
@@ -189,36 +161,36 @@
       "changePercent": 67,
       "changeDirection": "up",
       "apps": [
+        "原稿プランナー",
         "승무원PTSD알람",
         "Auday - All-Day Watch Recorder",
         "日とと記",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "Tots Weather"
+        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
       ],
-      "avgScore": 7.08
+      "avgScore": 6.88
     },
     {
-      "category": "Education",
-      "currentCount": 5,
-      "previousCount": 4,
-      "changePercent": 25,
+      "category": "Shopping",
+      "currentCount": 4,
+      "previousCount": 3,
+      "changePercent": 33,
       "changeDirection": "up",
       "apps": [
-        "深視力チェッカー - 二種・大型の免許更新の練習",
-        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
-        "複線図トレーニング｜第二種電気工事士",
-        "YayTalk: 영어 말하기 & 학습",
-        "G検定 対策 問題集 500問・解説・用語集"
+        "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
+        "당근 - 당신 근처의 지역 생활 커뮤니티",
+        "GoWish - Your Digital Wishlist",
+        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립"
       ],
-      "avgScore": 6.8
+      "avgScore": 7.375
     },
     {
       "category": "Entertainment",
-      "currentCount": 9,
+      "currentCount": 10,
       "previousCount": 8,
-      "changePercent": 13,
+      "changePercent": 25,
       "changeDirection": "up",
       "apps": [
+        "Plotta: Chat in Comics",
         "Emochi: Chat With Character",
         "zeta（ゼタ） - AIストーリーチャット",
         "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
@@ -229,53 +201,34 @@
         "mikke LIVE ミッケライブ-ライブ配信・生配信",
         "zeta（ゼタ） - AIストーリーチャット"
       ],
-      "avgScore": 7.188888888888887
+      "avgScore": 7.269999999999999
     }
   ],
   "decliningCategories": [
     {
-      "category": "Social Networking",
+      "category": "Photo & Video",
       "currentCount": 4,
       "previousCount": 5,
       "changePercent": -20,
       "changeDirection": "down",
       "apps": [
-        "Scoopz: Real Life, Real Videos",
-        "status - sims but social media",
-        "foo ふー",
-        "setlog"
+        "YoungPhoto - Aesthetic Camera",
+        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
+        "뭉게 - 텍스트로 스토리 꾸미기",
+        "gyeop - 포즈가이드"
       ],
-      "avgScore": 7.325
+      "avgScore": 7.025
     },
     {
-      "category": "Shopping",
-      "currentCount": 4,
-      "previousCount": 5,
-      "changePercent": -20,
+      "category": "Health & Fitness",
+      "currentCount": 1,
+      "previousCount": 2,
+      "changePercent": -50,
       "changeDirection": "down",
       "apps": [
-        "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "GoWish - Your Digital Wishlist",
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립"
+        "FitToCal - 운동 캘린더 동기화"
       ],
-      "avgScore": 7.375
-    },
-    {
-      "category": "Utilities",
-      "currentCount": 6,
-      "previousCount": 9,
-      "changePercent": -33,
-      "changeDirection": "down",
-      "apps": [
-        "FoldTick: Fold Counter",
-        "TimeBand: Watch Day Timeline",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "Sumline: 테이프 계산기",
-        "Trila",
-        "Screen Mirroring・Cast Smart TV"
-      ],
-      "avgScore": 6.283333333333334
+      "avgScore": 7.3
     },
     {
       "category": "Finance",
@@ -290,17 +243,17 @@
       "avgScore": 7.25
     },
     {
-      "category": "Photo & Video",
+      "category": "Social Networking",
       "currentCount": 3,
       "previousCount": 7,
       "changePercent": -57,
       "changeDirection": "down",
       "apps": [
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "gyeop - 포즈가이드"
+        "Bump: 마지막 소셜 네트워크",
+        "Scoopz: Real Life, Real Videos",
+        "status - sims but social media"
       ],
-      "avgScore": 7.533333333333334
+      "avgScore": 7.166666666666667
     },
     {
       "category": "Music",
@@ -317,15 +270,22 @@
   ],
   "stableCategories": [
     {
-      "category": "Navigation",
-      "currentCount": 1,
-      "previousCount": 1,
+      "category": "Utilities",
+      "currentCount": 8,
+      "previousCount": 8,
       "changePercent": 0,
       "changeDirection": "stable",
       "apps": [
-        "QiMAP: Iraq Maps & Navigation"
+        "Universal Ruler — Off-Grid Kit",
+        "Sidefill: Safari用 横幅いっぱい表示",
+        "FoldTick: Fold Counter",
+        "TimeBand: Watch Day Timeline",
+        "Wingboard｜Duo対応 片手・左右キーボード",
+        "Sumline: 테이프 계산기",
+        "Trila",
+        "Screen Mirroring・Cast Smart TV"
       ],
-      "avgScore": 7.8
+      "avgScore": 6.2125
     },
     {
       "category": "Personalization",
@@ -354,8 +314,17 @@
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 63,
+      "count": 64,
       "apps": [
+        "StudyWrist",
+        "Universal Ruler — Off-Grid Kit",
+        "原稿プランナー",
+        "Sidefill: Safari用 横幅いっぱい表示",
+        "YoungPhoto - Aesthetic Camera",
+        "Plotta: Chat in Comics",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "Bump: 마지막 소셜 네트워크",
+        "로밍도깨비 eSIM – 데이터가 필요한 순간",
         "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
         "深視力チェッカー - 二種・大型の免許更新の練習",
         "FoldTick: Fold Counter",
@@ -409,22 +378,18 @@
         "Screen Mirroring・Cast Smart TV",
         "CrimeRadar by TownTalk",
         "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "M3デジカルスマート診察券",
-        "Tots Weather",
-        "foo ふー",
-        "AltoPaint: Oil & Watercolor",
-        "Berry eReader",
-        "Knowledge Horizon",
-        "Too Good To Go:おいしい選択をはじめよう",
-        "Artmate: Drawing Together",
-        "setlog"
+        "M3デジカルスマート診察券"
       ]
     },
     {
       "keyword": "1인개발가능",
       "category": "tag",
-      "count": 35,
+      "count": 36,
       "apps": [
+        "StudyWrist",
+        "Universal Ruler — Off-Grid Kit",
+        "原稿プランナー",
+        "Sidefill: Safari用 横幅いっぱい表示",
         "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
         "深視力チェッカー - 二種・大型の免許更新の練習",
         "FoldTick: Fold Counter",
@@ -456,17 +421,17 @@
         "Subwhere AR",
         "日とと記",
         "Trila",
-        "G検定 対策 問題集 500問・解説・用語集",
-        "Tots Weather",
-        "Berry eReader",
-        "setlog"
+        "G検定 対策 問題集 500問・解説・用語集"
       ]
     },
     {
       "keyword": "AI",
       "category": "ai",
-      "count": 27,
+      "count": 29,
       "apps": [
+        "Plotta: Chat in Comics",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "AHEALTH: Get Healthy Get Paid",
         "Suno 수노 - AI 음악 & 노래",
         "Emochi: Chat With Character",
         "zeta（ゼタ） - AIストーリーチャット",
@@ -482,18 +447,18 @@
         "Mai Drum Studio",
         "Audoc: 문서·PDF 읽어주기",
         "Sakana AI App",
-        "AHEALTH: Get Healthy Get Paid",
         "YayTalk: 영어 말하기 & 학습",
         "아임미리 - AI 사주·타로·멘탈 코칭",
-        "G検定 対策 問題集 500問・解説・用語集",
-        "AltoPaint: Oil & Watercolor"
+        "G検定 対策 問題集 500問・解説・用語集"
       ]
     },
     {
       "keyword": "콘텐츠",
       "category": "creator",
-      "count": 11,
+      "count": 13,
       "apps": [
+        "StudyWrist",
+        "Sidefill: Safari用 横幅いっぱい表示",
         "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
         "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
         "everies",
@@ -512,6 +477,7 @@
       "category": "ar_vr",
       "count": 10,
       "apps": [
+        "Sidefill: Safari用 横幅いっぱい表示",
         "Emochi: Chat With Character",
         "everies",
         "DIY Status Bar: Emoji Battery",
@@ -519,8 +485,23 @@
         "Mai Drum Studio",
         "Subwhere AR",
         "Screen Mirroring・Cast Smart TV",
-        "CrimeRadar by TownTalk",
-        "Artmate: Drawing Together"
+        "CrimeRadar by TownTalk"
+      ]
+    },
+    {
+      "keyword": "구독모델",
+      "category": "tag",
+      "count": 9,
+      "apps": [
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "AHEALTH: Get Healthy Get Paid",
+        "Suno 수노 - AI 음악 & 노래",
+        "Emochi: Chat With Character",
+        "노그미: AI 녹음 노트",
+        "피클: 나만의 AI 에이전트",
+        "아임미리 - AI 사주·타로·멘탈 코칭",
+        "ReelShort - Stream Drama & TV",
+        "zeta（ゼタ） - AIストーリーチャット"
       ]
     },
     {
@@ -544,12 +525,25 @@
       "category": "social",
       "count": 8,
       "apps": [
+        "Plotta: Chat in Comics",
+        "Bump: 마지막 소셜 네트워크",
         "Scoopz: Real Life, Real Videos",
         "status - sims but social media",
-        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-        "foo ふー",
-        "Artmate: Drawing Together",
-        "setlog"
+        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
+      ]
+    },
+    {
+      "keyword": "커뮤니티",
+      "category": "social",
+      "count": 8,
+      "apps": [
+        "Bump: 마지막 소셜 네트워크",
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "ランバイクタイマー",
+        "TifoLive: Football Scores",
+        "당근 - 당신 근처의 지역 생활 커뮤니티",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信",
+        "CrimeRadar by TownTalk"
       ]
     },
     {
@@ -567,43 +561,39 @@
       ]
     },
     {
-      "keyword": "커뮤니티",
-      "category": "social",
-      "count": 7,
-      "apps": [
-        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-        "ランバイクタイマー",
-        "TifoLive: Football Scores",
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "mikke LIVE ミッケライブ-ライブ配信・生配信",
-        "CrimeRadar by TownTalk"
-      ]
-    },
-    {
-      "keyword": "구독모델",
-      "category": "tag",
-      "count": 7,
-      "apps": [
-        "Suno 수노 - AI 음악 & 노래",
-        "Emochi: Chat With Character",
-        "노그미: AI 녹음 노트",
-        "피클: 나만의 AI 에이전트",
-        "아임미리 - AI 사주·타로·멘탈 코칭",
-        "ReelShort - Stream Drama & TV",
-        "zeta（ゼタ） - AIストーリーチャット"
-      ]
-    },
-    {
       "keyword": "유틸리티",
       "category": "tag",
-      "count": 6,
+      "count": 7,
       "apps": [
+        "Universal Ruler — Off-Grid Kit",
         "FoldTick: Fold Counter",
         "ScreenCommand: 외부 모니터 브라우저",
         "Wingboard｜Duo対応 片手・左右キーボード",
         "Sumline: 테이프 계산기",
         "Trila",
         "Screen Mirroring・Cast Smart TV"
+      ]
+    },
+    {
+      "keyword": "프로",
+      "category": "subscription",
+      "count": 6,
+      "apps": [
+        "原稿プランナー",
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "FoldTick: Fold Counter",
+        "ScreenCommand: 외부 모니터 브라우저",
+        "DIY Status Bar: Emoji Battery",
+        "Sumline: 테이프 계산기"
+      ]
+    },
+    {
+      "keyword": "헬스케어",
+      "category": "health",
+      "count": 6,
+      "apps": [
+        "AHEALTH: Get Healthy Get Paid",
+        "M3デジカルスマート診察券"
       ]
     },
     {
@@ -620,25 +610,15 @@
       ]
     },
     {
-      "keyword": "헬스케어",
-      "category": "health",
-      "count": 6,
-      "apps": [
-        "AHEALTH: Get Healthy Get Paid",
-        "M3デジカルスマート診察券",
-        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
-      ]
-    },
-    {
-      "keyword": "프로",
-      "category": "subscription",
+      "keyword": "글로벌",
+      "category": "tag",
       "count": 5,
       "apps": [
-        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-        "FoldTick: Fold Counter",
-        "ScreenCommand: 외부 모니터 브라우저",
-        "DIY Status Bar: Emoji Battery",
-        "Sumline: 테이프 계산기"
+        "Plotta: Chat in Comics",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "TifoLive: Football Scores",
+        "ReelShort - Stream Drama & TV",
+        "Subwhere AR"
       ]
     },
     {
@@ -646,115 +626,104 @@
       "category": "tag",
       "count": 4,
       "apps": [
+        "原稿プランナー",
         "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
         "승무원PTSD알람",
-        "複線図トレーニング｜第二種電気工事士",
-        "Tots Weather"
+        "複線図トレーニング｜第二種電気工事士"
       ]
     },
     {
-      "keyword": "한국시장",
+      "keyword": "리워드",
       "category": "tag",
       "count": 4,
       "apps": [
-        "키링(Keyring)",
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
+        "AHEALTH: Get Healthy Get Paid",
+        "レシチャレ by クラシル レシートがお金に変わる節約アプリ",
+        "うさポ by クラシル - 歩数・移動・散歩でポイ活"
       ]
     },
     {
-      "keyword": "영상",
-      "category": "creator",
-      "count": 3,
-      "apps": [
-        "Scoopz: Real Life, Real Videos",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상"
-      ]
-    },
-    {
-      "keyword": "하이퍼로컬",
+      "keyword": "AppleWatch",
       "category": "tag",
       "count": 3,
       "apps": [
-        "Scoopz: Real Life, Real Videos",
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "CrimeRadar by TownTalk"
+        "StudyWrist",
+        "TimeBand: Watch Day Timeline",
+        "Auday - All-Day Watch Recorder"
       ]
     },
     {
-      "keyword": "일정",
+      "keyword": "워크플로우",
       "category": "productivity",
       "count": 3,
       "apps": [
-        "TifoLive: Football Scores",
-        "TimeBand: Watch Day Timeline",
-        "FitToCal - 운동 캘린더 동기화"
+        "原稿プランナー",
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "M3デジカルスマート診察券"
       ]
     },
     {
-      "keyword": "글로벌",
-      "category": "tag",
+      "keyword": "크리에이터",
+      "category": "creator",
       "count": 3,
       "apps": [
-        "TifoLive: Football Scores",
-        "ReelShort - Stream Drama & TV",
-        "Subwhere AR"
+        "原稿プランナー",
+        "mikke LIVE ミッケライブ-ライブ配信・生配信"
       ]
     }
   ],
   "pricingTrends": {
     "distribution": {
       "free": {
-        "count": 40,
-        "percent": 57,
+        "count": 39,
+        "percent": 56,
         "examples": [
-          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-          "FoldTick: Fold Counter",
-          "ランバイクタイマー"
+          "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+          "AHEALTH: Get Healthy Get Paid",
+          "Bump: 마지막 소셜 네트워크"
         ]
       },
       "freemium": {
-        "count": 53,
-        "percent": 76,
+        "count": 51,
+        "percent": 73,
         "examples": [
-          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-          "FoldTick: Fold Counter",
-          "ランバイクタイマー"
+          "StudyWrist",
+          "Universal Ruler — Off-Grid Kit",
+          "原稿プランナー"
         ]
       },
       "subscription": {
-        "count": 49,
-        "percent": 70,
+        "count": 48,
+        "percent": 69,
         "examples": [
-          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
-          "Suno 수노 - AI 음악 & 노래"
+          "StudyWrist",
+          "原稿プランナー",
+          "YoungPhoto - Aesthetic Camera"
         ]
       },
       "onetime": {
-        "count": 26,
-        "percent": 37,
+        "count": 24,
+        "percent": 34,
         "examples": [
-          "深視力チェッカー - 二種・大型の免許更新の練習",
-          "FoldTick: Fold Counter",
-          "ランバイクタイマー"
+          "Universal Ruler — Off-Grid Kit",
+          "原稿プランナー",
+          "Sidefill: Safari用 横幅いっぱい表示"
         ]
       },
       "unknown": {
-        "count": 0,
-        "percent": 0,
+        "count": 1,
+        "percent": 1,
         "examples": []
       }
     },
     "dominant": {
       "model": "freemium",
-      "count": 53,
-      "percent": 76,
+      "count": 51,
+      "percent": 73,
       "examples": [
-        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-        "FoldTick: Fold Counter",
-        "ランバイクタイマー"
+        "StudyWrist",
+        "Universal Ruler — Off-Grid Kit",
+        "原稿プランナー"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -763,50 +732,50 @@
     "trends": [
       {
         "tech": "ai",
-        "count": 24,
-        "percent": 34,
+        "count": 26,
+        "percent": 37,
         "apps": [
+          "Plotta: Chat in Comics",
+          "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+          "AHEALTH: Get Healthy Get Paid",
           "Suno 수노 - AI 음악 & 노래",
-          "Emochi: Chat With Character",
-          "zeta（ゼタ） - AIストーリーチャット",
-          "Scoopz: Real Life, Real Videos",
-          "노그미: AI 녹음 노트"
+          "Emochi: Chat With Character"
         ]
       },
       {
         "tech": "ar_vr",
-        "count": 11,
-        "percent": 16,
+        "count": 12,
+        "percent": 17,
         "apps": [
+          "Universal Ruler — Off-Grid Kit",
+          "Sidefill: Safari用 横幅いっぱい表示",
           "深視力チェッカー - 二種・大型の免許更新の練習",
           "Emochi: Chat With Character",
-          "everies",
-          "DIY Status Bar: Emoji Battery",
-          "Wingboard｜Duo対応 片手・左右キーボード"
-        ]
-      },
-      {
-        "tech": "social",
-        "count": 11,
-        "percent": 16,
-        "apps": [
-          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-          "ランバイクタイマー",
-          "Scoopz: Real Life, Real Videos",
-          "status - sims but social media",
-          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
+          "everies"
         ]
       },
       {
         "tech": "creator",
+        "count": 10,
+        "percent": 14,
+        "apps": [
+          "StudyWrist",
+          "原稿プランナー",
+          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Scoopz: Real Life, Real Videos",
+          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
+        ]
+      },
+      {
+        "tech": "social",
         "count": 8,
         "percent": 11,
         "apps": [
-          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Bump: 마지막 소셜 네트워크",
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "ランバイクタイマー",
           "Scoopz: Real Life, Real Videos",
-          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-          "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-          "뭉게 - 텍스트로 스토리 꾸미기"
+          "status - sims but social media"
         ]
       },
       {
@@ -814,23 +783,23 @@
         "count": 6,
         "percent": 9,
         "apps": [
+          "모두닥 - 안과/치과 최저가, 인증된 리뷰",
           "TifoLive: Football Scores",
           "노그미: AI 녹음 노트",
           "TimeBand: Watch Day Timeline",
-          "Audoc: 문서·PDF 읽어주기",
-          "FitToCal - 운동 캘린더 동기화"
+          "Audoc: 문서·PDF 읽어주기"
         ]
       },
       {
         "tech": "subscription",
-        "count": 5,
-        "percent": 7,
+        "count": 6,
+        "percent": 9,
         "apps": [
+          "原稿プランナー",
           "FoldTick: Fold Counter",
           "ScreenCommand: 외부 모니터 브라우저",
           "캐치테이블",
-          "DIY Status Bar: Emoji Battery",
-          "Sumline: 테이프 계산기"
+          "DIY Status Bar: Emoji Battery"
         ]
       },
       {
@@ -839,8 +808,8 @@
         "percent": 4,
         "apps": [
           "AHEALTH: Get Healthy Get Paid",
-          "M3デジカルスマート診察券",
-          "모두닥 - 안과/치과 최저가, 인증된 리뷰"
+          "AHEALTH: Get Healthy Get Paid",
+          "M3デジカルスマート診察券"
         ]
       },
       {
@@ -854,56 +823,70 @@
     ],
     "dominant": {
       "tech": "ai",
-      "count": 24,
-      "percent": 34,
+      "count": 26,
+      "percent": 37,
       "apps": [
+        "Plotta: Chat in Comics",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "AHEALTH: Get Healthy Get Paid",
         "Suno 수노 - AI 음악 & 노래",
-        "Emochi: Chat With Character",
-        "zeta（ゼタ） - AIストーリーチャット",
-        "Scoopz: Real Life, Real Videos",
-        "노그미: AI 녹음 노트"
+        "Emochi: Chat With Character"
       ]
     },
     "emerging": [
       {
         "tech": "ar_vr",
-        "count": 11,
-        "percent": 16,
+        "count": 12,
+        "percent": 17,
         "apps": [
+          "Universal Ruler — Off-Grid Kit",
+          "Sidefill: Safari用 横幅いっぱい表示",
           "深視力チェッカー - 二種・大型の免許更新の練習",
           "Emochi: Chat With Character",
-          "everies",
-          "DIY Status Bar: Emoji Battery",
-          "Wingboard｜Duo対応 片手・左右キーボード"
-        ]
-      },
-      {
-        "tech": "social",
-        "count": 11,
-        "percent": 16,
-        "apps": [
-          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-          "ランバイクタイマー",
-          "Scoopz: Real Life, Real Videos",
-          "status - sims but social media",
-          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
+          "everies"
         ]
       },
       {
         "tech": "creator",
+        "count": 10,
+        "percent": 14,
+        "apps": [
+          "StudyWrist",
+          "原稿プランナー",
+          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Scoopz: Real Life, Real Videos",
+          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ"
+        ]
+      },
+      {
+        "tech": "social",
         "count": 8,
         "percent": 11,
         "apps": [
-          "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+          "Bump: 마지막 소셜 네트워크",
+          "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+          "ランバイクタイマー",
           "Scoopz: Real Life, Real Videos",
-          "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-          "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-          "뭉게 - 텍스트로 스토리 꾸미기"
+          "status - sims but social media"
         ]
       }
     ]
   },
   "opportunities": [
+    {
+      "type": "rising_category",
+      "title": "Health and Fitness 카테고리 급부상",
+      "description": "200% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Health and Fitness"
+    },
+    {
+      "type": "rising_category",
+      "title": "Travel 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Travel"
+    },
     {
       "type": "rising_category",
       "title": "Sports 카테고리 급부상",
@@ -941,17 +924,10 @@
     },
     {
       "type": "rising_category",
-      "title": "Health and Fitness 카테고리 급부상",
+      "title": "Navigation 카테고리 급부상",
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
-      "category": "Health and Fitness"
-    },
-    {
-      "type": "rising_category",
-      "title": "Health & Fitness 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Health & Fitness"
+      "category": "Navigation"
     },
     {
       "type": "rising_category",
@@ -962,13 +938,6 @@
     },
     {
       "type": "rising_category",
-      "title": "Travel 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Travel"
-    },
-    {
-      "type": "rising_category",
       "title": "News and Safety 카테고리 급부상",
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
@@ -976,55 +945,34 @@
     },
     {
       "type": "rising_category",
-      "title": "Graphics & Design 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "title": "Shopping 카테고리 급부상",
+      "description": "33% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
-      "category": "Graphics & Design"
-    },
-    {
-      "type": "rising_category",
-      "title": "Books 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Books"
-    },
-    {
-      "type": "rising_category",
-      "title": "Food & Drink 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Food & Drink"
-    },
-    {
-      "type": "rising_category",
-      "title": "Business 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Business"
+      "category": "Shopping"
     },
     {
       "type": "tech_trend",
       "title": "AI 기능 통합 트렌드",
-      "description": "34%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "description": "37%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
       "confidence": "high",
       "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "Productivity 카테고리가 200% 급성장하며 AI 기능(34%)과 결합한 생산성 앱이 시장을 주도하고 있습니다. '1인개발가능' 태그가 35회로 높은 관심을 받으며 인디 개발자 친화적 시장이 형성되고 있고, Freemium(76%)·구독 모델(70%)이 수익화의 표준으로 자리잡았습니다.",
+    "trend_summary": "Health & Fitness와 Productivity 카테고리가 각각 200%, 167% 급등하며 웰니스와 생산성 앱 수요가 폭발적으로 증가하고 있습니다. 전체 앱의 37%가 AI 기능을 탑재하고 있으며, freemium과 구독 모델이 시장을 주도하고 있습니다. 1인 개발 가능 태그가 36회로 높은 관심을 받아 인디 개발자에게 유리한 시장 환경이 형성되고 있습니다.",
     "trend_details": [
-      "AI 통합 앱이 전체의 34%를 차지하며 주류로 편입, 미적용 카테고리에서 AI 차별화 여지 큼",
-      "Sports·Game Creation·Safety 등 소규모 카테고리가 100% 성장했지만 경쟁 앱 수가 적어 선점 기회 열려 있음",
-      "Freemium + 구독 모델 조합이 수익화 공식으로 굳어지며 무료 진입 후 구독 전환 전략이 필수화"
+      "Health & Fitness 카테고리 200% 급등: 앱 수가 3개로 적어 진입 장벽이 낮고 선점 효과 기대 가능",
+      "AI 통합이 대세로 자리잡았지만 63%의 앱은 아직 AI 미적용 — 비AI 카테고리에 AI 접목 시 강력한 차별화 무기",
+      "구독 모델(69%)과 freemium(73%) 조합이 수익화 표준으로 정착, 무료 진입 후 프리미엄 전환 전략이 효과적"
     ],
     "hot_categories": [
+      "Health and Fitness",
       "Productivity",
-      "Sports",
-      "Game Creation",
-      "Safety"
+      "Travel",
+      "Sports"
     ],
-    "opportunity": "Sports 또는 Game Creation 카테고리에서 AI 기능을 접목한 Freemium 앱을 출시하면 경쟁이 적고 성장하는 시장에서 빠른 선점이 가능하다.",
-    "action_item": "AI API(예: 코칭 피드백, 자동 콘텐츠 생성)를 활용해 Sports 또는 Game Creation 니치를 겨냥한 MVP를 Freemium 모델로 2주 내 출시해보세요.",
-    "weekly_theme": "AI 생산성 선점"
+    "opportunity": "AI 기능을 접목한 Health & Fitness 앱은 경쟁 앱 수가 적고 카테고리 성장률이 200%로 가장 높아 인디 개발자가 단기간 내 시장 점유율을 확보할 수 있는 최고의 진입 기회입니다.",
+    "action_item": "건강 습관 추적 또는 운동 루틴 앱에 AI 코칭 기능을 더한 freemium 앱을 기획하고, 일본 시장(태그 9회)을 첫 타깃으로 설정해 현지화된 MVP를 2주 내 출시 준비하세요.",
+    "weekly_theme": "AI 헬스케어 선점"
   }
 }
