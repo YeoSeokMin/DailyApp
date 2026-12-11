@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-12",
+  "ios": [
+    {
+      "rank": 1,
+      "name": "tomatolayer - 레퍼런스 구도 카메라",
+      "developer": "Wonwoo Jun",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/07/1d/6b071d38-f7d4-0f60-043e-70f8368e5cc2/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/tomatolayer-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4-%EA%B5%AC%EB%8F%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6831056897",
+      "source_id": "26e6b17713bd8fd2f8a86fe9",
+      "idea_summary": "참고 이미지를 카메라 위 반투명 레이어로 겹쳐 구도 재현",
+      "analysis": {
+        "problem": "원하는 구도를 직접 눈으로 확인하며 사진을 찍기 어렵다 [추론]",
+        "solution": "레퍼런스 이미지를 카메라 뷰파인더 위에 반투명 레이어로 오버레이해 구도를 정확히 재현 [확인]",
+        "target_user": "구도 연구 중인 아마추어·전문 사진작가, SNS 콘텐츠 크리에이터 [추론]",
+        "unique_point": "단순 필터 앱이 아닌 레퍼런스 구도 비교 특화 카메라라는 명확한 니치 포지션 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Halide Mark II",
+          "ProCamera",
+          "VSCO"
+        ],
+        "timing_reason": "SNS 콘텐츠 품질 경쟁 심화로 아마추어도 전문적 구도를 원하는 수요 급증 [추론]",
+        "growth_potential": "사진 교육 시장과 연계한 프리미엄 구도 가이드 콘텐츠 판매로 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 또는 일회성 유료 앱 판매 [추론]",
+        "pricing_suggestion": "월 2,900원 구독 또는 9,900원 일회성 구매 이중 옵션 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "500~1,000 [추론]",
+        "tech_stack": [
+          "Swift",
+          "AVFoundation",
+          "Core Image",
+          "UIKit"
+        ],
+        "key_features": [
+          "카메라 라이브 뷰 위 이미지 오버레이",
+          "투명도 조절 슬라이더",
+          "레퍼런스 이미지 갤러리 연동",
+          "격자/수평 가이드"
+        ],
+        "clone_tip": "AVCaptureSession + UIImageView 오버레이 조합으로 핵심 기능 구현 가능. 초기 MVP는 단일 이미지 오버레이만으로 충분 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 4,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.4
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#사진앱",
+        "#니치마켓"
+      ],
+      "verdict": "명확한 니치로 사진 커뮤니티 바이럴 가능성 높은 도구형 앱",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "name": "Glucose Relay",
+      "developer": "Bruce Elgort",
+      "category": "Health & Fitness",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/8f/90/758f90ce-9a54-b1c6-6e1f-09325b2af60e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/glucose-relay/id6830945020",
+      "source_id": "978fe08074b663d91f248da8",
+      "idea_summary": "당뇨 환자 혈당 데이터를 가족·보호자에게 실시간 중계",
+      "analysis": {
+        "problem": "당뇨 환자의 연속혈당측정(CGM) 데이터를 가족이나 보호자가 실시간으로 받아보기 어렵다 [추론]",
+        "solution": "CGM 장치 데이터를 중계해 보호자 기기에 실시간 혈당 상태 알림 전송 [추론]",
+        "target_user": "1형 당뇨 환자 및 그 가족, 노인 당뇨 환자를 돌보는 보호자 [추론]",
+        "unique_point": "환자 모니터링이 아닌 '가족 연결' 관점의 혈당 데이터 중계에 집중 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Dexcom Share",
+          "LibreLink",
+          "Sugarmate"
+        ],
+        "timing_reason": "CGM 기기 보급 확대와 디지털 헬스케어 보험 적용 확대로 당뇨 관리 앱 수요 증가 [추론]",
+        "growth_potential": "당뇨 환자 글로벌 증가 추세로 장기 성장 가능성 높음, B2B 병원/보험사 연계 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "월 구독 (가족 계정 추가 과금) [추론]",
+        "pricing_suggestion": "기본 무료 + 가족 연결 2인 초과 시 월 4,900원 과금 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "1,000~2,000 [추론]",
+        "tech_stack": [
+          "Swift",
+          "HealthKit",
+          "Firebase",
+          "Push Notification",
+          "Dexcom API"
+        ],
+        "key_features": [
+          "CGM 데이터 연동",
+          "실시간 가족 공유",
+          "혈당 임계값 알림",
+          "히스토리 차트"
+        ],
+        "clone_tip": "Dexcom/Abbott 공개 API로 데이터 수신 후 Firebase Realtime DB로 가족 기기에 중계하는 구조가 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7.8
+      },
+      "tags": [
+        "#헬스케어",
+        "#B2C",
+        "#구독모델",
+        "#가족연결"
+      ],
+      "verdict": "명확한 페인포인트와 성장하는 CGM 시장으로 수익 잠재력 높음",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "name": "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
+      "developer": "underduck",
+      "category": "Shopping",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/20/7b/c7207b10-3bdc-fb0b-a88c-0fe8e1e958a3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/dips-%E3%83%87%E3%82%A3%E3%83%83%E3%83%97%E3%82%B9-%E5%80%A4%E4%B8%8B%E3%81%92%E9%80%9A%E7%9F%A5-%E4%BE%A1%E6%A0%BC%E3%83%89%E3%83%AD%E3%83%83%E3%83%97%E8%BF%BD%E8%B7%A1/id6760353020",
+      "source_id": "ee2e67bc8bbbae42ecdc6b4a",
+      "idea_summary": "일본 쇼핑몰 가격 하락 시 자동 알림 추적 앱",
+      "analysis": {
+        "problem": "원하는 상품이 언제 할인될지 매일 직접 확인하는 것은 번거롭다 [추론]",
+        "solution": "일본 주요 쇼핑몰 상품 URL 등록 후 가격 하락 시 푸시 알림 발송 [추론]",
+        "target_user": "절약 지향 일본 쇼핑객, 가전·의류 타이밍 구매자 [추론]",
+        "unique_point": "일본 현지 e커머스(Amazon JP, 楽天 등) 특화 가격 추적 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Keepa",
+          "CamelCamelCamel",
+          "Price Spy"
+        ],
+        "timing_reason": "엔화 약세 지속으로 일본 소비자 가격 민감도 상승, 절약 앱 수요 증가 [추론]",
+        "growth_potential": "일본에서 한국·동아시아 쇼핑몰 확장으로 범아시아 가격 추적 플랫폼화 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독(추적 상품 수 제한 해제) + 제휴 링크 수수료 [추론]",
+        "pricing_suggestion": "무료 5개 상품 추적 + 월 490엔 무제한 플랜 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "500~1,500 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Python 백엔드",
+          "웹 스크래핑",
+          "Firebase",
+          "Cron Job"
+        ],
+        "key_features": [
+          "URL 기반 상품 등록",
+          "주기적 가격 크롤링",
+          "가격 하락 푸시 알림",
+          "가격 히스토리 그래프"
+        ],
+        "clone_tip": "서버사이드 크롤러(Python+BeautifulSoup)로 가격 수집, Firebase로 알림 발송하는 구조. 한국 쿠팡/네이버쇼핑 버전으로 로컬라이징하면 즉시 활용 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#쇼핑",
+        "#가격추적"
+      ],
+      "verdict": "검증된 모델이지만 현지화로 경쟁 우위 확보 가능한 클론 적합 앱",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "name": "Earlet - All-Day Watch Agent",
+      "developer": "佳文 石",
+      "category": "Lifestyle",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/3d/7c/3b3d7c50-2537-21f7-c56f-0ccc24bff3f0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/earlet-all-day-watch-agent/id6822574853",
+      "source_id": "5af8ec28e5e0f3d88b46bfe6",
+      "idea_summary": "Apple Watch에서 하루 종일 작동하는 AI 에이전트 비서",
+      "analysis": {
+        "problem": "Apple Watch 앱들은 단순 알림 수신 위주로 능동적 하루 관리를 해주지 않는다 [추론]",
+        "solution": "Watch에서 하루 종일 상시 동작하며 일정·건강·알림을 능동적으로 관리하는 에이전트 [추론]",
+        "target_user": "Apple Watch 보유 직장인, 생산성 최적화에 관심 있는 테크 얼리어답터 [추론]",
+        "unique_point": "Watch를 단순 알림 디바이스가 아닌 독립 AI 에이전트 플랫폼으로 재정의 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Siri",
+          "Actions for Shortcuts",
+          "Wristband AI"
+        ],
+        "timing_reason": "Apple Watch 시리즈 10 출시 및 watchOS AI 기능 강화로 에이전트 앱 생태계 성숙기 진입 [추론]",
+        "growth_potential": "웨어러블 AI 에이전트 카테고리 선점 시 플랫폼 효과로 강력한 해자 형성 가능 [추론]"
+      },
+      "business": {
+        "monetization": "월/연 구독 (고급 에이전트 기능 잠금 해제) [추론]",
+        "pricing_suggestion": "월 3.99달러 / 연 29.99달러 구독 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4~6개월 [추론]",
+        "estimated_cost": "1,500~3,000 [추론]",
+        "tech_stack": [
+          "Swift",
+          "WatchKit",
+          "Core ML",
+          "HealthKit",
+          "EventKit",
+          "LLM API"
+        ],
+        "key_features": [
+          "Watch 상시 실행 에이전트",
+          "건강 데이터 기반 제안",
+          "일정 능동 관리",
+          "자연어 Watch 명령"
+        ],
+        "clone_tip": "WatchKit의 extended runtime session으로 백그라운드 유지, HealthKit+EventKit 데이터를 LLM API 컨텍스트로 전달하는 파이프라인이 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 3,
+        "competition": 4,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 8
+      },
+      "tags": [
+        "#웨어러블",
+        "#AI에이전트",
+        "#구독모델",
+        "#얼리어답터"
+      ],
+      "verdict": "웨어러블 AI 에이전트 카테고리 개척자로 타이밍과 참신성 모두 우수",
+      "country": "us"
+    },
+    {
+      "rank": 5,
+      "name": "IMAGON",
+      "developer": "Ryo Nagara",
+      "category": "Graphics & Design",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/36/8f/bc368f7d-c955-03f9-5e99-5c2b9670bd0c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/imagon/id6843238929",
+      "source_id": "cccbefc8f60b837572f00883",
+      "idea_summary": "iPad/iPhone 최적화 이미지 합성·편집 그래픽 디자인 도구",
+      "analysis": {
+        "problem": "모바일에서 고품질 이미지 합성·편집은 복잡한 도구 없이는 한계가 있다 [추론]",
+        "solution": "iPad/iPhone 최적화된 직관적 이미지 편집 및 합성 디자인 도구 제공 [추론]",
+        "target_user": "일본 그래픽 디자이너, 아마추어 디자인 제작자, SNS 콘텐츠 크리에이터 [추측]",
+        "unique_point": "일본 인디 개발자 감성 UI로 차별화된 모바일 퍼스트 디자인 경험 제공 [추측]"
+      },
+      "market": {
+        "competitors": [
+          "Canva",
+          "Procreate",
+          "Affinity Designer for iPad"
+        ],
+        "timing_reason": "iPad Pro M 시리즈 성능 향상으로 모바일 디자인 작업의 전문성 한계가 사라지는 시점 [추론]",
+        "growth_potential": "틈새 고품질 디자인 도구로 충성 사용자 기반 구축 후 구독 전환 가능 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 유료 앱 또는 인앱 고급 기능 구매 [추측]",
+        "pricing_suggestion": "기본 무료 + 고급 기능 980엔 일회성 구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "4~8개월 [추론]",
+        "estimated_cost": "1,000~2,500 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Metal",
+          "Core Image",
+          "PencilKit",
+          "UIKit"
+        ],
+        "key_features": [
+          "레이어 기반 이미지 편집",
+          "블렌딩 모드",
+          "Apple Pencil 지원",
+          "벡터/래스터 혼합"
+        ],
+        "clone_tip": "Metal 셰이더 기반 블렌딩보다 Core Image 필터 체인으로 MVP 먼저 구현 후 성능 최적화 접근 권장 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#그래픽디자인",
+        "#iPad최적화",
+        "#크리에이티브도구"
+      ],
+      "verdict": "강력한 경쟁자 많지만 일본 감성 UI 틈새 시장에서 충성 유저 확보 가능",
+      "country": "jp"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "name": "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
+      "developer": "GameBit Apps",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/r6-pagXw5c_HA4sYn8QofaAIW5t7qmw_6VlDhDTV-LQcCCtjZxYKCiwkEPzmJpKx8m7Yye7oos9MOf1l6hssbw",
+      "app_url": "https://play.google.com/store/apps/details?id=net.fidgetpop.malang",
+      "source_id": "f7ceba0943d54b5523ff64b0",
+      "idea_summary": "잠금화면에서 말랑이·키캡을 꾹꾹 눌러 도파민 충전",
+      "analysis": {
+        "problem": "스마트폰 사용 중 순간적인 스트레스 해소와 도파민 자극 욕구를 충족시킬 콘텐츠가 부족하다 [추론]",
+        "solution": "잠금화면에서 직접 말랑한 오브젝트를 누르고 짜는 ASMR 피젯 인터랙션 제공 [추론]",
+        "target_user": "10~20대 한국 사용자, 피젯 토이·ASMR 콘텐츠 소비자 [추론]",
+        "unique_point": "앱 실행 없이 잠금화면에서 즉시 사용 가능한 도파민 충전 메커니즘 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Antistress - Relaxation Toys",
+          "Fidget Cube 3D",
+          "ASMR Slime Simulator"
+        ],
+        "timing_reason": "숏폼 도파민 콘텐츠 소비 트렌드와 잠금화면 커스터마이징 열풍의 교차점 [추론]",
+        "growth_potential": "시즌별 캐릭터 콜라보, IP 라이선스 연계로 수익 다각화 가능 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익 + 프리미엄 캐릭터·스킨 인앱 구매 [추론]",
+        "pricing_suggestion": "무료 기본 캐릭터 + 프리미엄 콜라보 캐릭터 1,900~3,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "300~800 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Live Wallpaper API",
+          "Lottie",
+          "Unity(선택)"
+        ],
+        "key_features": [
+          "잠금화면 위젯 통합",
+          "물리 기반 말랑 애니메이션",
+          "ASMR 사운드 연동",
+          "캐릭터 스킨 상점"
+        ],
+        "clone_tip": "Android Live Wallpaper + KeyguardManager로 잠금화면 접근. 물리 연산은 Box2D 또는 간단한 스프링 알고리즘으로 구현 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 5,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#엔터테인먼트",
+        "#도파민"
+      ],
+      "verdict": "Z세대 도파민 소비 트렌드 정확히 겨냥한 잠금화면 특화 피젯 앱",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "name": "FreeReels -인기 단편/한일 드라마, 역전극",
+      "developer": "SKYWORK AI PTE.LTD.",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/1ybMEp7xw4kTY-K7ocih3vcbTEyCEqaxerVB6tDT8WcE3k5zCRR-jhKwS6Ct0UXIorczCIat3wTV0QLiuoLPdbY",
+      "app_url": "https://play.google.com/store/apps/details?id=com.freereels.app",
+      "source_id": "8816d91caf8d24ad33d6e0ae",
+      "idea_summary": "한국·일본 단편 역전극 드라마 무료 세로형 스트리밍",
+      "analysis": {
+        "problem": "짧은 이동 시간에 완결감 있는 드라마 콘텐츠를 무료로 즐길 수단이 부족하다 [추론]",
+        "solution": "세로형 1~5분 단편 한일 드라마를 광고 기반 무료로 스트리밍 [추론]",
+        "target_user": "한국·일본 드라마 팬, 출퇴근 중 짧은 엔터테인먼트를 원하는 20~40대 [추론]",
+        "unique_point": "한일 드라마 콘텐츠 특화 무료 세로형 단편 플랫폼 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "ReelShort",
+          "DramaBox",
+          "Viki Rakuten"
+        ],
+        "timing_reason": "숏폼 콘텐츠 소비 습관 정착과 한류 콘텐츠 글로벌 수요 증가가 동시 발생 [추론]",
+        "growth_potential": "AI 기반 콘텐츠 제작 비용 절감으로 에피소드 수 빠르게 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익 + 코인 구매로 광고 제거 또는 선공개 [추론]",
+        "pricing_suggestion": "광고 무료 시청 기본 + 월 5,900원 프리미엄 광고 제거 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "5~8개월 [추론]",
+        "estimated_cost": "2,000~5,000 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "ExoPlayer",
+          "Firebase",
+          "AWS CloudFront CDN",
+          "콘텐츠 제작 파트너십"
+        ],
+        "key_features": [
+          "세로형 비디오 플레이어",
+          "에피소드 시리즈 구조",
+          "오프라인 다운로드",
+          "자막 다국어 지원"
+        ],
+        "clone_tip": "콘텐츠 수급이 핵심 장벽. 초기 MVP는 1~2개 오리지널 시리즈로 시작, ExoPlayer + 세로형 UI로 기술 허들은 낮음 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 7.6
+      },
+      "tags": [
+        "#콘텐츠플랫폼",
+        "#B2C",
+        "#한류",
+        "#숏폼드라마"
+      ],
+      "verdict": "숏폼 드라마 급성장 카테고리, 콘텐츠 수급이 성패를 가르는 플랫폼 비즈니스",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "name": "DramaBox - 미니시리즈 스트리밍 플레이어",
+      "developer": "STORYMATRIX",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/GGi0g65ySR86svFuxny2J2FgfkTZuFlJcftmeAZ_bZ7sM86XfwUNL1h9omSyoRKha1c1-_BoFkUbyJz2VSXI",
+      "app_url": "https://play.google.com/store/apps/details?id=com.storymatrix.drama",
+      "source_id": "1736cf85524c1f3189519b71",
+      "idea_summary": "모바일 최적화 미니시리즈 세로형 코인 잠금 해제 플랫폼",
+      "analysis": {
+        "problem": "기존 OTT는 가로형 긴 콘텐츠 중심으로 모바일 짧은 시청에 최적화되지 않았다 [추론]",
+        "solution": "1~3분짜리 에피소드 미니시리즈를 세로형으로 연속 스트리밍하는 모바일 퍼스트 OTT [추론]",
+        "target_user": "30~50대 여성, 막장·역전 드라마 선호 모바일 헤비 사용자 [추론]",
+        "unique_point": "코인 소비 기반 에피소드 잠금 해제 + 완결성 높은 미니 드라마 시리즈 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "ReelShort",
+          "FreeReels",
+          "GoodShort"
+        ],
+        "timing_reason": "글로벌 숏폼 드라마 시장 2025년 100억 달러 돌파 추정으로 황금기 진입 [추측]",
+        "growth_potential": "글로벌 확장 여지 크며 AI 더빙으로 다국어 콘텐츠 비용 절감 가능 [추론]"
+      },
+      "business": {
+        "monetization": "코인 인앱 구매로 에피소드 잠금 해제 (부분 유료화) [추론]",
+        "pricing_suggestion": "첫 3화 무료 + 이후 에피소드당 100~300원 코인 소비 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "6~10개월 [추론]",
+        "estimated_cost": "3,000~8,000 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "ExoPlayer",
+          "Firebase",
+          "결제 SDK",
+          "CDN"
+        ],
+        "key_features": [
+          "세로형 비디오 플레이어",
+          "코인 시스템",
+          "에피소드 연속 재생",
+          "오프라인 저장"
+        ],
+        "clone_tip": "콘텐츠 제작 비용이 최대 장벽. 기술은 ExoPlayer + 코인 결제 시스템으로 비교적 간단. 초기 IP 확보 전략이 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 5,
+        "scalability": 5,
+        "overall": 7.8
+      },
+      "tags": [
+        "#콘텐츠플랫폼",
+        "#B2C",
+        "#IAP",
+        "#숏폼드라마"
+      ],
+      "verdict": "폭발적 성장 카테고리 선두권, 콘텐츠 IP 확보가 모든 것을 결정",
+      "country": "kr"
+    },
+    {
+      "rank": 4,
+      "name": "스피커 청소, 볼륨 부스터",
+      "developer": "Sky Technology Labs",
+      "category": "Utilities",
+      "icon": "https://play-lh.googleusercontent.com/FMZ8HWkTLMH6MfKD0M3EEupiih-gjNd0Rv1w36L8XQvS6DCPhPhmZIzP6ufeNbzkx7I_F2OVM-OfivzifKUkmQ",
+      "app_url": "https://play.google.com/store/apps/details?id=speakercleaner.watereject.dustremover",
+      "source_id": "2d652f37b7730aecd0c7595b",
+      "idea_summary": "주파수 진동으로 스피커 먼지·물 제거 + 볼륨 부스터 결합",
+      "analysis": {
+        "problem": "스마트폰 스피커에 먼지나 물이 들어가 소리가 작아지거나 먹먹해지는 문제가 있다 [추론]",
+        "solution": "특정 주파수 사운드를 재생해 스피커 그릴의 먼지와 물기를 진동으로 제거 [추론]",
+        "target_user": "스피커 소리 품질에 민감한 Android 사용자, 방수 테스트 후 물 제거가 필요한 사용자 [추론]",
+        "unique_point": "스피커 청소와 볼륨 부스터를 하나의 앱에 결합한 유틸리티 번들 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Speaker Cleaner - Remove Water",
+          "Sonic Speaker Cleaner",
+          "Volume Booster GOODEV"
+        ],
+        "timing_reason": "방수 스마트폰 보급 확대로 물 침투 후 스피커 복구 니즈 증가 [추론]",
+        "growth_potential": "광고 최적화 및 프리미엄 버전 전환으로 안정적 수익 가능하나 스케일 한계 존재 [추론]"
+      },
+      "business": {
+        "monetization": "광고 기반 무료 + 프리미엄 광고 제거 버전 [추론]",
+        "pricing_suggestion": "무료 광고 버전 + 2,500원 광고 제거 일회성 구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "1~2개월 [추론]",
+        "estimated_cost": "200~500 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android AudioTrack API",
+          "AudioManager"
+        ],
+        "key_features": [
+          "주파수별 청소 모드",
+          "볼륨 부스터",
+          "물 제거 모드",
+          "스피커 테스트"
+        ],
+        "clone_tip": "Android AudioTrack API로 165~200Hz 사인파 생성이 핵심. 가장 빠르게 구현 가능한 1인 개발 유틸리티 중 하나 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 5,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 2,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#유틸리티",
+        "#광고수익",
+        "#빠른개발"
+      ],
+      "verdict": "1~2개월 개발로 즉시 배포 가능한 광고 수익 유틸리티 앱의 교과서",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "name": "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크",
+      "developer": "(주) 핫셀러",
+      "category": "Lifestyle",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYFlxyPy_q9wPRPHfEUMvUCioBXrnySFLh1CmaDYtyP75U6xOmhD_HVT6Pgav90HCuSMXaDmrBZkh8A_9tlfEJQWHJbvUs",
+      "app_url": "https://play.google.com/store/apps/details?id=kr.co.hotseller.cashcharge",
+      "source_id": "fc5fac5c5275ccf5668342d6",
+      "idea_summary": "폰 충전 중 방치만 해도 리워드 적립되는 앱테크",
+      "analysis": {
+        "problem": "스마트폰 충전 중 화면이 꺼져있는 시간에 아무런 가치 창출이 되지 않는다 [추론]",
+        "solution": "충전 중 화면에 광고를 노출하고 사용자에게 현금성 리워드를 제공하는 방치형 앱테크 [추론]",
+        "target_user": "소액 추가 수입을 원하는 한국 직장인·주부, 앱테크 관심 20~50대 [추론]",
+        "unique_point": "충전이라는 반드시 발생하는 행동을 수익 창출 트리거로 연결 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "캐시슬라이드",
+          "리워드콘",
+          "캐시워크"
+        ],
+        "timing_reason": "고물가 시대 소액 앱테크 수요 증가, 방치형 광고 모델 고도화 [추론]",
+        "growth_potential": "광고주 네트워크 확장 및 B2B 광고 플랫폼화로 성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "충전 중 광고 노출 수익 + 미션형 광고 참여 수수료 [추론]",
+        "pricing_suggestion": "사용자 무료(광고주 과금 모델), 사용자에게 적립금 환급 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "500~1,500 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "BroadcastReceiver(충전 감지)",
+          "AdMob SDK",
+          "Firebase"
+        ],
+        "key_features": [
+          "충전 상태 감지 자동 실행",
+          "방치형 광고 노출",
+          "포인트 적립 시스템",
+          "현금 출금 연동"
+        ],
+        "clone_tip": "BroadcastReceiver로 ACTION_POWER_CONNECTED 감지 후 오버레이 광고 실행이 핵심. 광고 SDK 연동과 포인트 DB 관리가 주요 개발 항목 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.6
+      },
+      "tags": [
+        "#리워드앱",
+        "#방치형",
+        "#광고수익",
+        "#앱테크"
+      ],
+      "verdict": "고물가 앱테크 수요 타겟, 광고주 네트워크 구축이 성장의 핵심 변수",
+      "country": "kr"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "오늘 선정 앱들은 'AI 에이전트의 하드웨어 확장'과 '방치형·수동적 가치 창출' 두 축으로 수렴한다. 웨어러블 AI 에이전트(Earlet)부터 충전 중 리워드(캐시충전)까지, 사용자의 비활성 시간을 가치로 전환하는 패러다임이 부상하고 있다.",
+    "trend_details": [
+      "웨어러블 디바이스(Apple Watch)를 단순 알림 수신기에서 독립 AI 에이전트 플랫폼으로 재정의하는 흐름 가속화 [추론]",
+      "숏폼 드라마 플랫폼(FreeReels, DramaBox)이 한국·일본 시장에서 주류 모바일 엔터테인먼트로 자리잡는 중 [추론]",
+      "도파민 미시 충전(말랑꾹) 등 초단시간 쾌락 콘텐츠의 잠금화면 침투 가속화 [추론]",
+      "CGM(연속혈당측정) 보급 확산으로 헬스케어 데이터 공유·중계 앱(Glucose Relay) 수요 증가 [추론]",
+      "일본 인디 개발자들의 가격 추적(dips) 등 생활 밀착형 유틸리티 앱 품질 고도화 [추론]"
+    ],
+    "hot_categories": [
+      "웨어러블 AI 에이전트",
+      "숏폼 드라마",
+      "헬스케어 데이터 공유",
+      "잠금화면 엔터테인먼트",
+      "생활 유틸리티"
+    ],
+    "opportunity": "CGM 등 헬스 디바이스 데이터를 가족·보호자와 공유하는 케어 릴레이 앱 카테고리는 아직 한국 시장에서 미개척 상태. 국내 당뇨 인구 600만 명 대상 한국어 특화 Glucose Relay 클론이 유망하다 [추론]",
+    "action_item": "숏폼 드라마 트렌드 편승: 직접 콘텐츠 제작 대신 AI 더빙·자막 도구로 기존 웹소설 IP를 세로형 드라마로 자동 변환하는 B2B SaaS 개발 검토 [추론]"
+  },
+  "data_status": {}
+}
