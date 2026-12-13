@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-14",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "7649a44dd90a3d58f7488d41",
+      "name": "Anatomy Recall: 3D 인체 해부학",
+      "developer": "Ruben Reut",
+      "category": "Medical",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/51/f5/e851f50a-526d-d978-8657-036c113a41c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/anatomy-recall-3d-%EC%9D%B8%EC%B2%B4-%ED%95%B4%EB%B6%80%ED%95%99/id6804860511",
+      "idea_summary": "3D 인체 모델로 해부학을 인터랙티브하게 암기 학습",
+      "analysis": {
+        "problem": "의대생·의료 종사자들이 복잡한 해부학 구조를 평면 교재만으로 학습하는 데 한계가 있음 [추론]",
+        "solution": "3D 인터랙티브 인체 모델을 모바일에서 직접 조작하며 Recall 방식으로 반복 암기 가능 [확인]",
+        "target_user": "의대생, 간호학과 학생, 의료 종사자, 해부학에 관심 있는 일반인 [추론]",
+        "unique_point": "리콜(암기) 기반 학습법과 3D 모바일 모델을 결합한 의학 교육 특화 접근 방식 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Complete Anatomy",
+          "Human Anatomy Atlas",
+          "BioDigital Human"
+        ],
+        "timing_reason": "의료 교육의 디지털 전환 가속 및 RealityKit·ARKit 성숙으로 모바일 3D 구현 비용 급감 [추론]",
+        "growth_potential": "글로벌 의대생 수 지속 증가, 원격 의학 교육 수요 확대로 중장기 성장 기대 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 또는 일회성 유료 콘텐츠 언락 방식 [추론]",
+        "pricing_suggestion": "월 $4.99~$9.99 구독 또는 $14.99 평생 구매 전략이 적합 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "6~12개월 (3D 모델 제작 포함) [추론]",
+        "estimated_cost": "2000~5000만원 [추론]",
+        "tech_stack": [
+          "Swift/SwiftUI",
+          "SceneKit/RealityKit",
+          "ARKit",
+          "Core Data"
+        ],
+        "key_features": [
+          "3D 해부학 모델 회전·확대 조작",
+          "부위별 명칭 퀴즈/리콜 연습",
+          "레이어별 구조 분리 뷰",
+          "오프라인 지원"
+        ],
+        "clone_tip": "BodyParts3D 등 무료 오픈소스 해부학 3D 데이터셋을 SceneKit에 임포트하면 모델링 비용 없이 MVP 구축 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7.8
+      },
+      "tags": [
+        "#에듀테크",
+        "#의료",
+        "#3D",
+        "#B2C",
+        "#구독모델"
+      ],
+      "verdict": "의학 교육 니즈와 3D 기술을 결합한 틈새시장 공략, 수익성 높음",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "94fb61d97eb5127bb2425e58",
+      "name": "play_music_theory",
+      "developer": "TALA RAE SCHLOSSBERG",
+      "category": "Music",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/df/f1/badff19d-f2e2-507a-1e94-3c7245da29ea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/play-music-theory/id6800616114",
+      "idea_summary": "인터랙티브 연습으로 음악 이론을 게임처럼 학습",
+      "analysis": {
+        "problem": "음악 이론은 중요하지만 기존 교재 학습은 지루하고 실습과 연결이 어렵다는 페인포인트가 있음 [추론]",
+        "solution": "인터랙티브 레슨과 연습 문제를 통해 음악 이론 개념을 직접 적용하며 반복 학습 [확인]",
+        "target_user": "악기를 배우는 초중급 학습자, 음악 취미 성인, 음악 입시생 [추론]",
+        "unique_point": "이론 설명과 즉각적인 실습 연습을 하나의 흐름으로 연결하는 인터랙티브 구조 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "musictheory.net App",
+          "Teoria",
+          "Simply Piano Theory Module"
+        ],
+        "timing_reason": "자기주도 음악 학습 시장 성장 및 EdTech 게이미피케이션 트렌드 가속 [추론]",
+        "growth_potential": "글로벌 음악 교육 앱 시장 꾸준한 성장세, 다국어 지원 시 확장 용이 [추론]"
+      },
+      "business": {
+        "monetization": "월 구독 또는 일회성 프리미엄 콘텐츠 언락 방식 [추론]",
+        "pricing_suggestion": "월 $3.99~$5.99 구독 또는 $9.99 평생 구매 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~6개월 [추론]",
+        "estimated_cost": "1000~2500만원 [추론]",
+        "tech_stack": [
+          "Swift/SwiftUI",
+          "AVFoundation",
+          "Core Data",
+          "In-App Purchase"
+        ],
+        "key_features": [
+          "음정·화음·리듬 인터랙티브 레슨",
+          "즉각 피드백 연습 문제",
+          "학습 진도 시각화",
+          "MIDI 키보드 입력 지원"
+        ],
+        "clone_tip": "AVFoundation으로 음원 재생과 음정 감지를 구현하고, 콘텐츠는 오픈 음악 이론 커리큘럼 기반 JSON 데이터로 관리하면 콘텐츠 추가 비용 최소화 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#에듀테크",
+        "#음악교육",
+        "#B2C",
+        "#구독모델"
+      ],
+      "verdict": "게이미피케이션 음악 이론 학습, 꾸준한 니즈 있는 에듀테크 클론 적합 앱",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "a78fda2d5b2905500c4fffbe",
+      "name": "Miniature Studio",
+      "developer": "Jake Ellis",
+      "category": "Graphics & Design",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/94/8f/57948fbf-a528-87b6-9b09-8efb3e78a068/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/miniature-studio/id6821610088",
+      "idea_summary": "사진을 미니어처 틸트시프트 스타일로 단번에 변환",
+      "analysis": {
+        "problem": "일반 사용자가 포토샵 없이 미니어처 효과 사진을 쉽고 빠르게 만들기 어려움 [추론]",
+        "solution": "틸트시프트 블러, 색감 보정, 미니어처 씬 효과를 직관적 UI로 모바일에서 즉시 적용 [확인]",
+        "target_user": "SNS 콘텐츠 제작자, 사진 취미 사용자, 비주얼 크리에이터 [추론]",
+        "unique_point": "미니어처 효과에 특화된 단일 목적 스튜디오 형태로 범용 편집 앱 대비 사용성 집중 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Focos",
+          "AfterFocus",
+          "TiltShift Generator"
+        ],
+        "timing_reason": "숏폼 SNS 콘텐츠 붐과 독창적 시각 효과에 대한 지속적 수요 증가 [추론]",
+        "growth_potential": "SNS 콘텐츠 차별화 니즈가 유지되는 한 꾸준한 사용자 유입 가능 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 유료 구매 또는 프리미엄 효과 팩 인앱구매 방식 [추론]",
+        "pricing_suggestion": "기본 무료 + 프리미엄 팩 $2.99~$4.99 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "500~1500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Core Image",
+          "Metal",
+          "Photos Framework"
+        ],
+        "key_features": [
+          "틸트시프트 블러 마스크 편집",
+          "색온도·채도 미세 조절",
+          "미니어처 씬 프리셋 모음",
+          "고해상도 PNG/HEIC 내보내기"
+        ],
+        "clone_tip": "Core Image의 CIDepthOfField 필터와 사용자 정의 Metal 셰이더를 조합하면 틸트시프트 효과를 단기간에 구현 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#사진편집",
+        "#SNS",
+        "#B2C",
+        "#크리에이터툴"
+      ],
+      "verdict": "미니어처 효과 특화 단일 목적 앱, 단기 클론 제작에 최적",
+      "country": "us"
+    },
+    {
+      "rank": 4,
+      "source_id": "43175e2c38e812a8ef09cbb7",
+      "name": "Flipcorder: 레트로 캠코더",
+      "developer": "Lotus Apps, LLC",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/2f/f5/842ff51a-60a9-124d-59fe-8cd425d294fc/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/flipcorder-%EB%A0%88%ED%8A%B8%EB%A1%9C-%EC%BA%A0%EC%BD%94%EB%8D%94/id6818168418",
+      "idea_summary": "레트로 캠코더 UI와 감성 필터로 추억 영상 촬영",
+      "analysis": {
+        "problem": "현대 스마트폰 영상은 너무 선명하고 무미건조하여 감성적 레트로 느낌 연출이 어려움 [추론]",
+        "solution": "90~2000년대 캠코더 특유의 화면 비율, 타임코드, VHS 노이즈 효과를 실시간으로 적용 [확인]",
+        "target_user": "Z세대~밀레니얼 세대 중 레트로 감성 콘텐츠를 선호하는 SNS 사용자 [추론]",
+        "unique_point": "플립형 캠코더 UI 모방 UX와 실감나는 레트로 필터를 결합한 몰입형 경험 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "VHS Camcorder",
+          "Dazz Cam",
+          "One-Day Tape"
+        ],
+        "timing_reason": "Y2K 레트로 미학 트렌드 지속 및 숏폼 플랫폼에서의 감성 영상 차별화 수요 증가 [추론]",
+        "growth_potential": "레트로 트렌드 주기적 귀환 특성상 중장기적 사용자 유입 기대 가능 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 유료 구매 또는 구독 기반 프리미엄 필터 팩 제공 [추론]",
+        "pricing_suggestion": "앱 $2.99~$4.99 유료 판매 또는 무료+인앱구매 프리미엄 팩 $1.99 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "500~1000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "AVFoundation",
+          "Metal/Core Image",
+          "UIKit"
+        ],
+        "key_features": [
+          "실시간 레트로 필터 적용",
+          "타임코드·날짜 오버레이",
+          "VHS 노이즈·스캔라인 효과",
+          "다양한 캠코더 모드 전환"
+        ],
+        "clone_tip": "Metal 셰이더로 VHS 스캔라인·노이즈 효과를 구현하고 AVCaptureSession으로 실시간 합성하면 핵심 기능 2개월 내 완성 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 5,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#레트로",
+        "#카메라앱",
+        "#Z세대",
+        "#SNS"
+      ],
+      "verdict": "레트로 감성 트렌드와 맞물린 캠코더 앱, 단기 클론에 가장 적합한 구조",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "8c7bfaa5a6fc1fe62fa63e2e",
+      "name": "Untraced: Find the Suspect",
+      "developer": "XUAN TUNG NGO",
+      "category": "Entertainment",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/8a/90/258a9046-c903-57bf-27c7-0b89cc693b0e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+      "idea_summary": "탐정이 되어 단서를 모아 용의자를 추적하는 미스터리 게임",
+      "analysis": {
+        "problem": "기존 추리 게임은 복잡하거나 텍스트 중심이어서 가볍게 즐기기 어렵다는 불편함 존재 [추론]",
+        "solution": "직관적 단서 수집과 용의자 추적 메커니즘으로 캐주얼하게 즐길 수 있는 미스터리 경험 제공 [확인]",
+        "target_user": "추리·미스터리 장르를 좋아하는 10~30대 모바일 캐주얼 게이머 [추론]",
+        "unique_point": "수사 절차를 단순화한 모바일 최적화 추리 메커니즘으로 접근성과 몰입감 동시 확보 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Criminal Case",
+          "June's Journey",
+          "Mystery Manor"
+        ],
+        "timing_reason": "넷플릭스 범죄 다큐 등으로 미스터리·범죄 콘텐츠의 대중적 인기 지속 [추론]",
+        "growth_potential": "케이스 콘텐츠 주기적 업데이트로 장기 리텐션 가능, 글로벌 캐주얼 게임 시장 규모 큼 [추론]"
+      },
+      "business": {
+        "monetization": "광고 기반 무료 또는 힌트 아이템·케이스 팩 인앱구매 방식 [추론]",
+        "pricing_suggestion": "무료+힌트 팩 $0.99~$2.99 또는 시즌 패스 $4.99 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "1000~2000만원 [추론]",
+        "tech_stack": [
+          "Swift/Unity 2D",
+          "Firebase Firestore",
+          "In-App Purchase",
+          "AdMob"
+        ],
+        "key_features": [
+          "단서 수집 인터랙션 시스템",
+          "용의자 프로파일 및 심문 UI",
+          "스토리 분기형 수사 진행",
+          "난이도별 케이스 라인업"
+        ],
+        "clone_tip": "케이스별 스토리·단서 데이터를 JSON으로 관리하면 콘텐츠 추가 비용이 낮아지고, 커뮤니티 케이스 제출 기능 추가 시 UGC로 확장 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 6.9
+      },
+      "tags": [
+        "#1인개발가능",
+        "#게임",
+        "#미스터리",
+        "#캐주얼",
+        "#B2C"
+      ],
+      "verdict": "추리 장르 팬 대상 캐주얼 미스터리, 스토리 콘텐츠 확장성이 핵심 강점",
+      "country": "us"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "49bce0f3dd63347d59375ac0",
+      "name": "커버링 -  쓰레기 걱정 끝, 생활 쓰레기 수거 서비스",
+      "developer": "Covering Co., Ltd",
+      "category": "Waste Collection",
+      "icon": "https://play-lh.googleusercontent.com/KhiTZB5AgN20HTPRwOJo-NB9u17r-RC29A96rC-MuXI0qXWt6WkicvxMz5czTStDU4oYhqKK9vmUfhgR8AVDAw",
+      "app_url": "https://play.google.com/store/apps/details?id=com.covering.recle",
+      "idea_summary": "가정 쓰레기를 앱으로 신청하면 직접 수거해주는 O2O",
+      "analysis": {
+        "problem": "바쁜 현대인이 분리수거·폐기물 처리 규정을 지키며 처리하기 어렵고 번거로움 [추론]",
+        "solution": "앱으로 수거 신청하면 전문 수거 파트너가 집 앞까지 방문해 처리해주는 온디맨드 서비스 [확인]",
+        "target_user": "도시 거주 직장인, 1~2인 가구, 대용량 폐기물 처리가 필요한 가정 [추론]",
+        "unique_point": "쓰레기 수거 O2O 서비스를 앱 플랫폼화하여 오프라인 불편을 디지털로 완전 해결 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "지자체 폐기물 신고 앱",
+          "일반 폐기물 수거 업체 전화 예약",
+          "당근마켓 폐기물 카테고리"
+        ],
+        "timing_reason": "도시 집중화·1인 가구 증가, ESG 경영 트렌드, 환경 규제 강화로 편리한 처리 수요 급증 [추론]",
+        "growth_potential": "도시화가 계속되는 한 O2O 생활편의 서비스 수요는 중장기 지속 성장 [추론]"
+      },
+      "business": {
+        "monetization": "건별 수거 서비스 수수료 또는 월정액 구독 플랜 혼합 운용 [추론]",
+        "pricing_suggestion": "건당 ₩3,000~₩10,000 수수료 또는 월 ₩9,900 정기 구독 전략 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4~8개월 (오퍼레이션 연동 포함) [추론]",
+        "estimated_cost": "2000~4000만원 [추론]",
+        "tech_stack": [
+          "Kotlin/Android",
+          "Firebase Realtime DB",
+          "Google Maps API",
+          "토스페이먼츠 API"
+        ],
+        "key_features": [
+          "수거 품목 선택 및 일정 예약",
+          "실시간 수거 기사 위치 추적",
+          "폐기물 종류별 분류 가이드",
+          "결제 및 영수증 자동 발행"
+        ],
+        "clone_tip": "수거 파트너 네트워크 구축이 핵심 진입 장벽이므로 특정 아파트 단지·행정구역 단위 파일럿으로 시작해 오퍼레이션 모델 검증 후 확장 권장 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 4,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8.5
+      },
+      "tags": [
+        "#O2O",
+        "#생활편의",
+        "#환경",
+        "#B2C",
+        "#지역기반서비스"
+      ],
+      "verdict": "생활 불편을 디지털로 해결하는 온디맨드 쓰레기 수거, 확장성 최상위",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "df5662bec0fbbf1fc3dda789",
+      "name": "CrimeRadar by TownTalk",
+      "developer": "TownTalk Labs LLC",
+      "category": "Safety",
+      "icon": "https://play-lh.googleusercontent.com/3b7_a7m50wFj68Afd6q0bhq2HPTWQlgeViv9B9tEbhChS3h4nVTo-HotZF4OmShKwT2_zhNAr3alwYRWBjiC_g",
+      "app_url": "https://play.google.com/store/apps/details?id=com.newsbreak.crimeradar",
+      "idea_summary": "내 주변 범죄 현황을 실시간 레이더 지도로 확인",
+      "analysis": {
+        "problem": "주거지나 이동 경로 주변의 치안 현황을 쉽게 파악할 방법이 없어 불안감이 높음 [추론]",
+        "solution": "지역 공공 범죄 데이터를 집계·시각화하여 사용자 위치 기반 치안 정보를 직관적으로 제공 [확인]",
+        "target_user": "이사를 고려하는 사람, 야간 보행자, 자녀 안전을 걱정하는 부모, 미국 거주자 [추론]",
+        "unique_point": "공공 범죄 데이터를 레이더 형식의 지도 UI로 시각화하여 직관적 치안 정보 접근성 제공 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Citizen",
+          "SpotCrime",
+          "NeighborhoodScout"
+        ],
+        "timing_reason": "도시 치안 불안 심화, 공공 데이터 개방 확대로 범죄 데이터 접근성 향상 [추론]",
+        "growth_potential": "안전 앱 카테고리는 사건 발생 시 급격한 다운로드 증가 가능성 존재 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독(상세 알림·광역 조회 제공) 및 광고 기반 무료 플랜 병행 [추론]",
+        "pricing_suggestion": "무료 기본 + 월 $2.99~$4.99 프리미엄 구독 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "800~2000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Maps SDK",
+          "Firebase",
+          "공공 범죄 데이터 REST API"
+        ],
+        "key_features": [
+          "위치 기반 범죄 맵 시각화",
+          "범죄 유형별 필터링",
+          "알림 반경 커스텀 설정",
+          "지역 치안 점수 대시보드"
+        ],
+        "clone_tip": "미국은 FBI UCR·시별 Crime Data Portal API, 한국은 경찰청 공공데이터포털 API를 활용하면 데이터 비용 없이 MVP 구축 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#안전",
+        "#지역기반",
+        "#공공데이터활용",
+        "#B2C"
+      ],
+      "verdict": "치안 불안 심리를 데이터로 해소하는 명확한 가치 제안의 안전 정보 앱",
+      "country": "us"
+    },
+    {
+      "rank": 3,
+      "source_id": "6d80267839b9d3fbcbf505b2",
+      "name": "Easy Homescreen",
+      "developer": "Homescreen Apps",
+      "category": "Accessibility",
+      "icon": "https://play-lh.googleusercontent.com/hmQoUQolIwD8zpuOSJqphdcoOWob65kcRdGGz0uGOi-vBAU8YBHyYe-XkLq414QuUh4EJWInpAoXugjGwTn4",
+      "app_url": "https://play.google.com/store/apps/details?id=easy.launcher",
+      "idea_summary": "노인·디지털 취약계층을 위한 단순화 홈스크린 런처",
+      "analysis": {
+        "problem": "고령층·디지털 취약 계층이 복잡한 스마트폰 UI를 이해하고 사용하기 어려워 소외감을 느낌 [추론]",
+        "solution": "대형 아이콘, 단순 레이아웃, 직관적 내비게이션으로 접근성을 극대화한 대체 홈스크린 제공 [확인]",
+        "target_user": "60대 이상 고령층, 디지털 기기에 익숙하지 않은 사용자, 그 가족·간병인 [추론]",
+        "unique_point": "단순함 자체를 핵심 가치로 삼아 접근성을 최우선 설계한 런처 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Simple Launcher",
+          "Olauncher",
+          "Big Launcher",
+          "Doro Experience"
+        ],
+        "timing_reason": "전 세계적 고령화 가속 및 디지털 포용(디지털 격차 해소) 정책 확산 [추론]",
+        "growth_potential": "고령 인구 증가 추세가 지속되어 접근성 앱 수요가 꾸준히 늘어날 것으로 예상 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 유료 구매 또는 무료+광고 제거 인앱구매 방식 [추론]",
+        "pricing_suggestion": "$1.99~$3.99 유료 또는 무료+광고 제거 $1.99 선택지 제공 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "1~3개월 [추론]",
+        "estimated_cost": "300~800만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Launcher API",
+          "Accessibility Service",
+          "SharedPreferences"
+        ],
+        "key_features": [
+          "대형 아이콘 그리드 홈스크린",
+          "즐겨찾기 앱 고정 패널",
+          "긴급 연락처 원터치 접근",
+          "글꼴 크기·명암 조절"
+        ],
+        "clone_tip": "Android Launcher API와 Accessibility Service 조합으로 1~2인 개발자가 1~2개월 내 MVP 구현 가능, 가족 원격 설정 기능 추가 시 차별화 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 5,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 2,
+        "scalability": 3,
+        "overall": 7.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#접근성",
+        "#노인",
+        "#디지털포용",
+        "#B2C"
+      ],
+      "verdict": "고령화 사회 필수 앱, 개발 난이도 가장 낮고 사회적 가치와 수요 명확",
+      "country": "us"
+    },
+    {
+      "rank": 4,
+      "source_id": "5b1a5997576b297b8767b6e5",
+      "name": "WakeBox",
+      "developer": "BLYTHEWOOD NY LLC",
+      "category": "Lifestyle",
+      "icon": "https://play-lh.googleusercontent.com/yMHZppNDXIR5pYy_6uZN55QkE8aOhgAhc624wiIgXMwvXIVZ4Wh3NzHh6o11hETTPfe5PYwTCRvU8AwFD69ey_8",
+      "app_url": "https://play.google.com/store/apps/details?id=com.wake.box.ryan",
+      "idea_summary": "커스터마이즈 가능한 미션 기반 스마트 기상 도구",
+      "analysis": {
+        "problem": "기존 알람 앱은 단순 소리 알림에 그쳐 실제 기상 습관 형성이나 아침 루틴 구축에 도움이 되지 않음 [추론]",
+        "solution": "미션 완료형 기상, 맞춤 루틴 체크리스트, 수면 패턴 추적 등 다양한 커스터마이즈 옵션을 통합 제공 [확인]",
+        "target_user": "기상 습관 개선을 원하는 직장인, 아침 루틴을 만들고 싶은 20~40대 [추론]",
+        "unique_point": "단순 알람을 넘어 아침 루틴 형성 도구로서 포지셔닝한 웰니스 앱 개념 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Alarmy",
+          "Sleep Cycle",
+          "I Can't Wake Up!",
+          "Rocket Alarm"
+        ],
+        "timing_reason": "자기계발·생산성 트렌드 지속 및 웰니스 앱 시장 성장 [추론]",
+        "growth_potential": "기상·루틴 카테고리는 반복 사용률이 높아 구독 모델 안정성 확보에 유리 [추론]"
+      },
+      "business": {
+        "monetization": "월 구독 또는 프리미엄 기능 인앱구매 방식 [추론]",
+        "pricing_suggestion": "무료+월 $1.99~$2.99 구독 플랜 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "500~1500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "AlarmManager",
+          "WorkManager",
+          "Firebase",
+          "Room DB"
+        ],
+        "key_features": [
+          "미션 완료형 알람(수학 문제·QR 스캔 등)",
+          "수면 스케줄 관리",
+          "커스텀 알람음 설정",
+          "기상 루틴 체크리스트"
+        ],
+        "clone_tip": "Android AlarmManager와 WorkManager 조합으로 신뢰성 높은 알람 구현 가능, 미션 종류 다양화(QR 스캔, 특정 장소 이동 등)로 Alarmy 대비 차별화 용이 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#생산성",
+        "#웰니스",
+        "#아침루틴",
+        "#B2C"
+      ],
+      "verdict": "경쟁 치열하지만 미션 기상 차별화로 틈새 공략 가능한 생산성 앱",
+      "country": "us"
+    },
+    {
+      "rank": 5,
+      "source_id": "c7e2eefbb50d8c2bbad49827",
+      "name": "Hand Tracking: Magic Effects",
+      "developer": "Doly Studio",
+      "category": "Augmented Reality",
+      "icon": "https://play-lh.googleusercontent.com/fQalhFS6Iw5b86iPeV9P_8PH7Xk5U8QZsxovcWg3v78enZxlJr7jVdpMV1JVzITfsphAwyg5tSNzBq9QGieCjw",
+      "app_url": "https://play.google.com/store/apps/details?id=com.camera.filter.finger.handtracking",
+      "idea_summary": "손 동작으로 마법 같은 AR 시각 효과를 실시간 발동",
+      "analysis": {
+        "problem": "일반 카메라 필터는 정적이며, 사용자 동작에 실시간으로 반응하는 인터랙티브 AR 효과가 부족함 [추론]",
+        "solution": "손 추적 기술로 손 동작을 인식해 화려한 AR 시각 효과를 실시간으로 발동시키는 인터랙티브 카메라 제공 [확인]",
+        "target_user": "숏폼 콘텐츠 제작자, AR 효과에 흥미 있는 10~20대 SNS 사용자 [추론]",
+        "unique_point": "핸드 트래킹 기반 인터랙티브 AR 효과로 기존 정적 필터 앱과 명확히 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Snap Camera",
+          "TikTok AR Effects",
+          "YouCam Fun"
+        ],
+        "timing_reason": "MediaPipe 등 오픈소스 핸드 트래킹 라이브러리 보급으로 개발 장벽이 크게 낮아짐 [추론]",
+        "growth_potential": "숏폼 플랫폼 성장에 따른 독특한 AR 효과 수요 지속 증가 예상 [추론]"
+      },
+      "business": {
+        "monetization": "광고 기반 무료 또는 프리미엄 효과 팩 인앱구매 방식 [추론]",
+        "pricing_suggestion": "무료+광고 또는 효과 팩 $0.99~$2.99 전략 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "700~2000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "MediaPipe Hands",
+          "OpenGL ES",
+          "CameraX",
+          "AdMob"
+        ],
+        "key_features": [
+          "실시간 핸드 트래킹 감지",
+          "손 동작별 AR 이펙트 발동",
+          "다양한 테마 효과 팩",
+          "영상 녹화 및 SNS 공유"
+        ],
+        "clone_tip": "Google MediaPipe Hands 라이브러리로 핸드 트래킹을 무료 구현, 효과 아트는 Lottie 애니메이션 파일로 추가하면 콘텐츠 확장 용이 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 3,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#AR",
+        "#카메라앱",
+        "#숏폼",
+        "#Z세대",
+        "#SNS콘텐츠"
+      ],
+      "verdict": "핸드 트래킹 AR로 SNS 창작자를 공략, 오픈소스 활용으로 개발 비용 최소화 가능",
+      "country": "us"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "오늘의 앱들은 생활 불편 해소(온디맨드 쓰레기 수거)와 접근성(노인용 런처), 그리고 SNS 콘텐츠 창작 도구(레트로 캠코더, AR 핸드 트래킹) 트렌드가 두드러진다. 의료 교육과 치안 정보 등 공공·전문 데이터를 활용한 버티컬 앱의 성장 가능성도 함께 주목된다.",
+    "trend_details": [
+      "온디맨드 O2O 생활 서비스의 미개척 버티컬(쓰레기·폐기물 수거) 공략 본격화",
+      "고령화 사회 대응 디지털 접근성 앱 수요 급증 및 정책적 지원 확대",
+      "레트로/Y2K 미학 활용 카메라·영상 앱의 Z세대 중심 지속적 인기",
+      "MediaPipe·RealityKit 등 오픈소스 AI 도구 보급으로 인터랙티브 AR 앱 진입 장벽 급감",
+      "공공 범죄·안전 데이터 활용 로컬 정보 앱의 신흥 성장 카테고리 부상"
+    ],
+    "hot_categories": [
+      "생활편의/O2O",
+      "디지털접근성",
+      "카메라/AR콘텐츠",
+      "의료교육",
+      "안전/치안정보"
+    ],
+    "opportunity": "디지털 취약계층(노인·장애인) 대상 접근성 앱과 공공 데이터를 활용한 지역 기반 안전·생활편의 앱이 블루오션으로 부상 중이며, 특히 가족이 대신 설치·관리해주는 B2F(Business to Family) 모델도 함께 고려할 만한 미개척 접근법이다.",
+    "action_item": "공공데이터포털(data.go.kr)에서 경찰청 범죄 발생 통계 API를 탐색하고, 한국형 CrimeRadar MVP를 Google Maps SDK 기반으로 2개월 내 구축하는 계획을 수립할 것"
+  },
+  "data_status": {}
+}
