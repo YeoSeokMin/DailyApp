@@ -1,15 +1,87 @@
 {
-  "generatedAt": "2026-12-13T15:13:27.257Z",
+  "generatedAt": "2026-12-14T15:22:36.909Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
   },
   "risingCategories": [
     {
+      "category": "Waste Collection",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "커버링 -  쓰레기 걱정 끝, 생활 쓰레기 수거 서비스"
+      ],
+      "avgScore": 8.5
+    },
+    {
+      "category": "Safety",
+      "currentCount": 2,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "CrimeRadar by TownTalk",
+        "詐欺対策 by NTTタウンページ"
+      ],
+      "avgScore": 7.65
+    },
+    {
+      "category": "Accessibility",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "Easy Homescreen"
+      ],
+      "avgScore": 7.2
+    },
+    {
+      "category": "Lifestyle",
+      "currentCount": 6,
+      "previousCount": 3,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "WakeBox",
+        "Earlet - All-Day Watch Agent",
+        "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크",
+        "原稿プランナー",
+        "승무원PTSD알람",
+        "Auday - All-Day Watch Recorder"
+      ],
+      "avgScore": 7.05
+    },
+    {
+      "category": "Augmented Reality",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "Hand Tracking: Magic Effects"
+      ],
+      "avgScore": 7.5
+    },
+    {
+      "category": "Artificial Intelligence",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "CoinScope: AI Identifier"
+      ],
+      "avgScore": 6.5
+    },
+    {
       "category": "Productivity",
-      "currentCount": 8,
-      "previousCount": 2,
-      "changePercent": 300,
+      "currentCount": 6,
+      "previousCount": 3,
+      "changePercent": 100,
       "changeDirection": "up",
       "apps": [
         "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
@@ -17,39 +89,9 @@
         "노그미: AI 녹음 노트",
         "ScreenCommand: 외부 모니터 브라우저",
         "피클: 나만의 AI 에이전트",
-        "키링(Keyring)",
-        "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App"
+        "키링(Keyring)"
       ],
-      "avgScore": 7.7125
-    },
-    {
-      "category": "Health and Fitness",
-      "currentCount": 3,
-      "previousCount": 1,
-      "changePercent": 200,
-      "changeDirection": "up",
-      "apps": [
-        "Health100",
-        "AHEALTH: Get Healthy Get Paid",
-        "AHEALTH: Get Healthy Get Paid"
-      ],
-      "avgScore": 6.833333333333333
-    },
-    {
-      "category": "Shopping",
-      "currentCount": 5,
-      "previousCount": 2,
-      "changePercent": 150,
-      "changeDirection": "up",
-      "apps": [
-        "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
-        "Koupon: Real Deals & Codes",
-        "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "GoWish - Your Digital Wishlist"
-      ],
-      "avgScore": 7.040000000000001
+      "avgScore": 7.866666666666667
     },
     {
       "category": "Sports",
@@ -73,17 +115,6 @@
         "Tapit - AIでゲーム作り＆プレイ"
       ],
       "avgScore": 8.5
-    },
-    {
-      "category": "Safety",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "詐欺対策 by NTTタウンページ"
-      ],
-      "avgScore": 7.5
     },
     {
       "category": "Transportation",
@@ -120,9 +151,9 @@
     },
     {
       "category": "Education",
-      "currentCount": 7,
+      "currentCount": 6,
       "previousCount": 4,
-      "changePercent": 75,
+      "changePercent": 50,
       "changeDirection": "up",
       "apps": [
         "BlankStudy: 빈칸 암기 공부",
@@ -130,33 +161,44 @@
         "모두닥 - 안과/치과 최저가, 인증된 리뷰",
         "深視力チェッカー - 二種・大型の免許更新の練習",
         "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
-        "複線図トレーニング｜第二種電気工事士",
-        "YayTalk: 영어 말하기 & 학습"
+        "複線図トレーニング｜第二種電気工事士"
       ],
-      "avgScore": 7.142857142857143
-    },
-    {
-      "category": "Photo & Video",
-      "currentCount": 5,
-      "previousCount": 3,
-      "changePercent": 67,
-      "changeDirection": "up",
-      "apps": [
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-        "YoungPhoto - Aesthetic Camera",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "뭉게 - 텍스트로 스토리 꾸미기"
-      ],
-      "avgScore": 6.9799999999999995
+      "avgScore": 7
     }
   ],
   "decliningCategories": [
     {
+      "category": "Photo & Video",
+      "currentCount": 4,
+      "previousCount": 5,
+      "changePercent": -20,
+      "changeDirection": "down",
+      "apps": [
+        "Flipcorder: 레트로 캠코더",
+        "tomatolayer - 레퍼런스 구도 카메라",
+        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
+        "YoungPhoto - Aesthetic Camera"
+      ],
+      "avgScore": 6.725
+    },
+    {
+      "category": "Shopping",
+      "currentCount": 3,
+      "previousCount": 4,
+      "changePercent": -25,
+      "changeDirection": "down",
+      "apps": [
+        "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
+        "Koupon: Real Deals & Codes",
+        "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜"
+      ],
+      "avgScore": 6.8
+    },
+    {
       "category": "Utilities",
-      "currentCount": 7,
+      "currentCount": 6,
       "previousCount": 8,
-      "changePercent": -12,
+      "changePercent": -25,
       "changeDirection": "down",
       "apps": [
         "스피커 청소, 볼륨 부스터",
@@ -164,34 +206,31 @@
         "Universal Ruler — Off-Grid Kit",
         "Sidefill: Safari用 横幅いっぱい表示",
         "FoldTick: Fold Counter",
-        "TimeBand: Watch Day Timeline",
-        "Wingboard｜Duo対応 片手・左右キーボード"
+        "TimeBand: Watch Day Timeline"
       ],
-      "avgScore": 6.457142857142857
+      "avgScore": 6.333333333333333
     },
     {
-      "category": "Music",
-      "currentCount": 3,
-      "previousCount": 4,
-      "changePercent": -25,
-      "changeDirection": "down",
-      "apps": [
-        "GigClick: Metronome, Setlist",
-        "Suno 수노 - AI 음악 & 노래",
-        "Mai Drum Studio"
-      ],
-      "avgScore": 7.333333333333333
-    },
-    {
-      "category": "Graphics & Design",
+      "category": "Medical",
       "currentCount": 1,
       "previousCount": 2,
       "changePercent": -50,
       "changeDirection": "down",
       "apps": [
-        "IMAGON"
+        "Anatomy Recall: 3D 인체 해부학"
       ],
-      "avgScore": 6.8
+      "avgScore": 7.8
+    },
+    {
+      "category": "Finance",
+      "currentCount": 1,
+      "previousCount": 2,
+      "changePercent": -50,
+      "changeDirection": "down",
+      "apps": [
+        "금골디 - 내 주변 금은방 시세 비교&금매입 서비스"
+      ],
+      "avgScore": 7.5
     },
     {
       "category": "Social Networking",
@@ -216,42 +255,17 @@
         "Glucose Relay"
       ],
       "avgScore": 7.8
-    },
-    {
-      "category": "Finance",
-      "currentCount": 1,
-      "previousCount": 4,
-      "changePercent": -75,
-      "changeDirection": "down",
-      "apps": [
-        "금골디 - 내 주변 금은방 시세 비교&금매입 서비스"
-      ],
-      "avgScore": 7.5
     }
   ],
   "stableCategories": [
     {
-      "category": "Lifestyle",
-      "currentCount": 5,
-      "previousCount": 5,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "Earlet - All-Day Watch Agent",
-        "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크",
-        "原稿プランナー",
-        "승무원PTSD알람",
-        "Auday - All-Day Watch Recorder"
-      ],
-      "avgScore": 7.1
-    },
-    {
       "category": "Entertainment",
-      "currentCount": 10,
+      "currentCount": 11,
       "previousCount": 10,
-      "changePercent": 0,
+      "changePercent": 10,
       "changeDirection": "stable",
       "apps": [
+        "Untraced: Find the Suspect",
         "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
         "FreeReels -인기 단편/한일 드라마, 역전극",
         "DramaBox - 미니시리즈 스트리밍 플레이어",
@@ -263,7 +277,32 @@
         "everies",
         "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR"
       ],
-      "avgScore": 7.220000000000001
+      "avgScore": 7.1909090909090905
+    },
+    {
+      "category": "Music",
+      "currentCount": 3,
+      "previousCount": 3,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "play_music_theory",
+        "GigClick: Metronome, Setlist",
+        "Suno 수노 - AI 음악 & 노래"
+      ],
+      "avgScore": 7.5
+    },
+    {
+      "category": "Graphics & Design",
+      "currentCount": 2,
+      "previousCount": 2,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "Miniature Studio",
+        "IMAGON"
+      ],
+      "avgScore": 6.8
     },
     {
       "category": "News",
@@ -277,15 +316,16 @@
       "avgScore": 6.5
     },
     {
-      "category": "Artificial Intelligence",
-      "currentCount": 1,
-      "previousCount": 1,
+      "category": "Health and Fitness",
+      "currentCount": 2,
+      "previousCount": 2,
       "changePercent": 0,
       "changeDirection": "stable",
       "apps": [
-        "CoinScope: AI Identifier"
+        "Health100",
+        "AHEALTH: Get Healthy Get Paid"
       ],
-      "avgScore": 6.5
+      "avgScore": 6.75
     },
     {
       "category": "Travel",
@@ -314,8 +354,16 @@
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 62,
+      "count": 60,
       "apps": [
+        "Anatomy Recall: 3D 인체 해부학",
+        "play_music_theory",
+        "Miniature Studio",
+        "Untraced: Find the Suspect",
+        "커버링 -  쓰레기 걱정 끝, 생활 쓰레기 수거 서비스",
+        "CrimeRadar by TownTalk",
+        "Easy Homescreen",
+        "WakeBox",
         "tomatolayer - 레퍼런스 구도 카메라",
         "Glucose Relay",
         "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
@@ -367,17 +415,7 @@
         "피클: 나만의 AI 에이전트",
         "키링(Keyring)",
         "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
-        "DIY Status Bar: Emoji Battery",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "Mai Drum Studio",
-        "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App",
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "AHEALTH: Get Healthy Get Paid",
-        "GoWish - Your Digital Wishlist",
-        "YayTalk: 영어 말하기 & 학습"
+        "DIY Status Bar: Emoji Battery"
       ]
     },
     {
@@ -385,6 +423,13 @@
       "category": "tag",
       "count": 37,
       "apps": [
+        "play_music_theory",
+        "Miniature Studio",
+        "Flipcorder: 레트로 캠코더",
+        "Untraced: Find the Suspect",
+        "CrimeRadar by TownTalk",
+        "Easy Homescreen",
+        "WakeBox",
         "tomatolayer - 레퍼런스 구도 카메라",
         "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
         "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
@@ -414,20 +459,13 @@
         "Auday - All-Day Watch Recorder",
         "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
         "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "DIY Status Bar: Emoji Battery",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "Mai Drum Studio",
-        "Audoc: 문서·PDF 읽어주기",
-        "AHEALTH: Get Healthy Get Paid",
-        "GoWish - Your Digital Wishlist",
-        "YayTalk: 영어 말하기 & 학습"
+        "DIY Status Bar: Emoji Battery"
       ]
     },
     {
       "keyword": "AI",
       "category": "ai",
-      "count": 28,
+      "count": 22,
       "apps": [
         "Earlet - All-Day Watch Agent",
         "CoinScope: AI Identifier",
@@ -445,69 +483,16 @@
         "Auday - All-Day Watch Recorder",
         "everies",
         "피클: 나만의 AI 에이전트",
-        "키링(Keyring)",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "Mai Drum Studio",
-        "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App",
-        "YayTalk: 영어 말하기 & 학습"
-      ]
-    },
-    {
-      "keyword": "콘텐츠",
-      "category": "creator",
-      "count": 12,
-      "apps": [
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "FreeReels -인기 단편/한일 드라마, 역전극",
-        "DramaBox - 미니시리즈 스트리밍 플레이어",
-        "StudyWrist",
-        "Sidefill: Safari用 横幅いっぱい表示",
-        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
-        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-        "everies",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상",
-        "뭉게 - 텍스트로 스토리 꾸미기",
-        "Audoc: 문서·PDF 읽어주기"
-      ]
-    },
-    {
-      "keyword": "커뮤니티",
-      "category": "social",
-      "count": 10,
-      "apps": [
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "GigClick: Metronome, Setlist",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-        "현지뉴스",
-        "Bump: 마지막 소셜 네트워크",
-        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
-        "ランバイクタイマー",
-        "TifoLive: Football Scores",
-        "당근 - 당신 근처의 지역 생활 커뮤니티"
-      ]
-    },
-    {
-      "keyword": "AR",
-      "category": "ar_vr",
-      "count": 9,
-      "apps": [
-        "Earlet - All-Day Watch Agent",
-        "애드제로: 광고 없이 쾌적한 웹",
-        "Sidefill: Safari用 横幅いっぱい表示",
-        "Emochi: Chat With Character",
-        "everies",
-        "DIY Status Bar: Emoji Battery",
-        "Wingboard｜Duo対応 片手・左右キーボード",
-        "Mai Drum Studio"
+        "키링(Keyring)"
       ]
     },
     {
       "keyword": "구독모델",
       "category": "tag",
-      "count": 8,
+      "count": 10,
       "apps": [
+        "Anatomy Recall: 3D 인체 해부학",
+        "play_music_theory",
         "Glucose Relay",
         "Earlet - All-Day Watch Agent",
         "모두닥 - 안과/치과 최저가, 인증된 리뷰",
@@ -516,6 +501,53 @@
         "Emochi: Chat With Character",
         "노그미: AI 녹음 노트",
         "피클: 나만의 AI 에이전트"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "category": "creator",
+      "count": 10,
+      "apps": [
+        "Untraced: Find the Suspect",
+        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
+        "FreeReels -인기 단편/한일 드라마, 역전극",
+        "DramaBox - 미니시리즈 스트리밍 플레이어",
+        "StudyWrist",
+        "Sidefill: Safari用 横幅いっぱい表示",
+        "損保大学課程 税務単位 問題集 損害保険大学課程専門コース",
+        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
+        "everies",
+        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR"
+      ]
+    },
+    {
+      "keyword": "AR",
+      "category": "ar_vr",
+      "count": 10,
+      "apps": [
+        "CrimeRadar by TownTalk",
+        "Hand Tracking: Magic Effects",
+        "Earlet - All-Day Watch Agent",
+        "애드제로: 광고 없이 쾌적한 웹",
+        "Sidefill: Safari用 横幅いっぱい表示",
+        "Emochi: Chat With Character",
+        "everies",
+        "DIY Status Bar: Emoji Battery"
+      ]
+    },
+    {
+      "keyword": "커뮤니티",
+      "category": "social",
+      "count": 8,
+      "apps": [
+        "tomatolayer - 레퍼런스 구도 카메라",
+        "GigClick: Metronome, Setlist",
+        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
+        "현지뉴스",
+        "Bump: 마지막 소셜 네트워크",
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "ランバイクタイマー",
+        "TifoLive: Football Scores"
       ]
     },
     {
@@ -533,37 +565,13 @@
     {
       "keyword": "생산성",
       "category": "productivity",
-      "count": 7,
+      "count": 6,
       "apps": [
+        "WakeBox",
         "노그미: AI 녹음 노트",
         "TimeBand: Watch Day Timeline",
         "피클: 나만의 AI 에이전트",
-        "키링(Keyring)",
-        "Audoc: 문서·PDF 읽어주기",
-        "Sakana AI App"
-      ]
-    },
-    {
-      "keyword": "헬스케어",
-      "category": "tag",
-      "count": 6,
-      "apps": [
-        "Glucose Relay",
-        "Health100",
-        "AHEALTH: Get Healthy Get Paid"
-      ]
-    },
-    {
-      "keyword": "유틸리티",
-      "category": "tag",
-      "count": 6,
-      "apps": [
-        "스피커 청소, 볼륨 부스터",
-        "애드제로: 광고 없이 쾌적한 웹",
-        "Universal Ruler — Off-Grid Kit",
-        "FoldTick: Fold Counter",
-        "ScreenCommand: 외부 모니터 브라우저",
-        "Wingboard｜Duo対応 片手・左右キーボード"
+        "키링(Keyring)"
       ]
     },
     {
@@ -604,15 +612,15 @@
       ]
     },
     {
-      "keyword": "일본시장",
+      "keyword": "유틸리티",
       "category": "tag",
       "count": 5,
       "apps": [
-        "複線図トレーニング｜第二種電気工事士",
-        "詐欺対策 by NTTタウンページ",
-        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-        "everies",
-        "Sakana AI App"
+        "스피커 청소, 볼륨 부스터",
+        "애드제로: 광고 없이 쾌적한 웹",
+        "Universal Ruler — Off-Grid Kit",
+        "FoldTick: Fold Counter",
+        "ScreenCommand: 외부 모니터 브라우저"
       ]
     },
     {
@@ -620,29 +628,41 @@
       "category": "creator",
       "count": 4,
       "apps": [
+        "Flipcorder: 레트로 캠코더",
         "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-        "Scoopz: Real Life, Real Videos",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상"
+        "Scoopz: Real Life, Real Videos"
       ]
     },
     {
-      "keyword": "일정",
-      "category": "productivity",
-      "count": 3,
-      "apps": [
-        "Earlet - All-Day Watch Agent",
-        "TifoLive: Football Scores",
-        "TimeBand: Watch Day Timeline"
-      ]
-    },
-    {
-      "keyword": "AI에이전트",
+      "keyword": "Z세대",
       "category": "tag",
-      "count": 3,
+      "count": 4,
       "apps": [
-        "Earlet - All-Day Watch Agent",
-        "피클: 나만의 AI 에이전트",
-        "키링(Keyring)"
+        "Flipcorder: 레트로 캠코더",
+        "Hand Tracking: Magic Effects",
+        "YoungPhoto - Aesthetic Camera",
+        "status - sims but social media"
+      ]
+    },
+    {
+      "keyword": "헬스케어",
+      "category": "tag",
+      "count": 4,
+      "apps": [
+        "Glucose Relay",
+        "Health100",
+        "AHEALTH: Get Healthy Get Paid"
+      ]
+    },
+    {
+      "keyword": "일본시장",
+      "category": "tag",
+      "count": 4,
+      "apps": [
+        "複線図トレーニング｜第二種電気工事士",
+        "詐欺対策 by NTTタウンページ",
+        "空論道｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
+        "everies"
       ]
     },
     {
@@ -650,58 +670,68 @@
       "category": "creator",
       "count": 3,
       "apps": [
+        "Miniature Studio",
         "IMAGON",
-        "YoungPhoto - Aesthetic Camera",
-        "For Reel 포릴 - 알아서 만드는 Vlog 영상"
+        "YoungPhoto - Aesthetic Camera"
       ]
     },
     {
-      "keyword": "광고수익",
+      "keyword": "SNS",
       "category": "tag",
       "count": 3,
       "apps": [
-        "스피커 청소, 볼륨 부스터",
-        "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크",
-        "TifoLive: Football Scores"
+        "Miniature Studio",
+        "Flipcorder: 레트로 캠코더",
+        "YoungPhoto - Aesthetic Camera"
+      ]
+    },
+    {
+      "keyword": "크리에이터툴",
+      "category": "tag",
+      "count": 3,
+      "apps": [
+        "Miniature Studio",
+        "推しと原稿 - ご依頼と進捗を管理する、絵師のスケジュール帳",
+        "Suno 수노 - AI 음악 & 노래"
       ]
     }
   ],
   "pricingTrends": {
     "distribution": {
       "free": {
-        "count": 45,
-        "percent": 64,
-        "examples": [
-          "Glucose Relay",
-          "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
-          "IMAGON"
-        ]
-      },
-      "freemium": {
         "count": 47,
         "percent": 67,
         "examples": [
-          "tomatolayer - 레퍼런스 구도 카메라",
-          "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
-          "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
+          "Miniature Studio",
+          "Flipcorder: 레트로 캠코더",
+          "Untraced: Find the Suspect"
+        ]
+      },
+      "freemium": {
+        "count": 45,
+        "percent": 64,
+        "examples": [
+          "Anatomy Recall: 3D 인체 해부학",
+          "play_music_theory",
+          "Miniature Studio"
         ]
       },
       "subscription": {
-        "count": 44,
-        "percent": 63,
+        "count": 43,
+        "percent": 61,
         "examples": [
-          "tomatolayer - 레퍼런스 구도 카메라",
-          "Glucose Relay",
-          "dips(ディップス) – 値下げ通知・価格ドロップ追跡"
+          "Anatomy Recall: 3D 인체 해부학",
+          "play_music_theory",
+          "Flipcorder: 레트로 캠코더"
         ]
       },
       "onetime": {
-        "count": 27,
-        "percent": 39,
+        "count": 34,
+        "percent": 49,
         "examples": [
-          "tomatolayer - 레퍼런스 구도 카메라",
-          "IMAGON",
-          "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
+          "Anatomy Recall: 3D 인체 해부학",
+          "play_music_theory",
+          "Miniature Studio"
         ]
       },
       "unknown": {
@@ -711,13 +741,13 @@
       }
     },
     "dominant": {
-      "model": "freemium",
+      "model": "free",
       "count": 47,
       "percent": 67,
       "examples": [
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전"
+        "Miniature Studio",
+        "Flipcorder: 레트로 캠코더",
+        "Untraced: Find the Suspect"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -726,8 +756,8 @@
     "trends": [
       {
         "tech": "ai",
-        "count": 23,
-        "percent": 33,
+        "count": 17,
+        "percent": 24,
         "apps": [
           "Earlet - All-Day Watch Agent",
           "CoinScope: AI Identifier",
@@ -737,9 +767,33 @@
         ]
       },
       {
-        "tech": "social",
+        "tech": "ar_vr",
+        "count": 13,
+        "percent": 19,
+        "apps": [
+          "Anatomy Recall: 3D 인체 해부학",
+          "CrimeRadar by TownTalk",
+          "Easy Homescreen",
+          "WakeBox",
+          "Hand Tracking: Magic Effects"
+        ]
+      },
+      {
+        "tech": "creator",
         "count": 11,
         "percent": 16,
+        "apps": [
+          "Flipcorder: 레트로 캠코더",
+          "Untraced: Find the Suspect",
+          "IMAGON",
+          "FreeReels -인기 단편/한일 드라마, 역전극",
+          "DramaBox - 미니시리즈 스트리밍 플레이어"
+        ]
+      },
+      {
+        "tech": "social",
+        "count": 10,
+        "percent": 14,
         "apps": [
           "tomatolayer - 레퍼런스 구도 카메라",
           "GigClick: Metronome, Setlist",
@@ -749,39 +803,15 @@
         ]
       },
       {
-        "tech": "creator",
-        "count": 11,
-        "percent": 16,
-        "apps": [
-          "IMAGON",
-          "FreeReels -인기 단편/한일 드라마, 역전극",
-          "DramaBox - 미니시리즈 스트리밍 플레이어",
-          "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-          "StudyWrist"
-        ]
-      },
-      {
-        "tech": "ar_vr",
-        "count": 10,
-        "percent": 14,
-        "apps": [
-          "Earlet - All-Day Watch Agent",
-          "애드제로: 광고 없이 쾌적한 웹",
-          "Universal Ruler — Off-Grid Kit",
-          "Sidefill: Safari用 横幅いっぱい表示",
-          "深視力チェッカー - 二種・大型の免許更新の練習"
-        ]
-      },
-      {
         "tech": "productivity",
         "count": 6,
         "percent": 9,
         "apps": [
+          "WakeBox",
           "Earlet - All-Day Watch Agent",
           "모두닥 - 안과/치과 최저가, 인증된 리뷰",
           "TifoLive: Football Scores",
-          "노그미: AI 녹음 노트",
-          "TimeBand: Watch Day Timeline"
+          "노그미: AI 녹음 노트"
         ]
       },
       {
@@ -801,7 +831,7 @@
         "count": 2,
         "percent": 3,
         "apps": [
-          "AHEALTH: Get Healthy Get Paid",
+          "WakeBox",
           "AHEALTH: Get Healthy Get Paid"
         ]
       },
@@ -816,8 +846,8 @@
     ],
     "dominant": {
       "tech": "ai",
-      "count": 23,
-      "percent": 33,
+      "count": 17,
+      "percent": 24,
       "apps": [
         "Earlet - All-Day Watch Agent",
         "CoinScope: AI Identifier",
@@ -828,15 +858,27 @@
     },
     "emerging": [
       {
-        "tech": "social",
-        "count": 11,
-        "percent": 16,
+        "tech": "ai",
+        "count": 17,
+        "percent": 24,
         "apps": [
-          "tomatolayer - 레퍼런스 구도 카메라",
-          "GigClick: Metronome, Setlist",
-          "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-          "현지뉴스",
-          "Bump: 마지막 소셜 네트워크"
+          "Earlet - All-Day Watch Agent",
+          "CoinScope: AI Identifier",
+          "Koupon: Real Deals & Codes",
+          "Plotta: Chat in Comics",
+          "모두닥 - 안과/치과 최저가, 인증된 리뷰"
+        ]
+      },
+      {
+        "tech": "ar_vr",
+        "count": 13,
+        "percent": 19,
+        "apps": [
+          "Anatomy Recall: 3D 인체 해부학",
+          "CrimeRadar by TownTalk",
+          "Easy Homescreen",
+          "WakeBox",
+          "Hand Tracking: Magic Effects"
         ]
       },
       {
@@ -844,23 +886,23 @@
         "count": 11,
         "percent": 16,
         "apps": [
+          "Flipcorder: 레트로 캠코더",
+          "Untraced: Find the Suspect",
           "IMAGON",
           "FreeReels -인기 단편/한일 드라마, 역전극",
-          "DramaBox - 미니시리즈 스트리밍 플레이어",
-          "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-          "StudyWrist"
+          "DramaBox - 미니시리즈 스트리밍 플레이어"
         ]
       },
       {
-        "tech": "ar_vr",
+        "tech": "social",
         "count": 10,
         "percent": 14,
         "apps": [
-          "Earlet - All-Day Watch Agent",
-          "애드제로: 광고 없이 쾌적한 웹",
-          "Universal Ruler — Off-Grid Kit",
-          "Sidefill: Safari用 横幅いっぱい表示",
-          "深視力チェッカー - 二種・大型の免許更新の練習"
+          "tomatolayer - 레퍼런스 구도 카메라",
+          "GigClick: Metronome, Setlist",
+          "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
+          "현지뉴스",
+          "Bump: 마지막 소셜 네트워크"
         ]
       }
     ]
@@ -868,10 +910,38 @@
   "opportunities": [
     {
       "type": "rising_category",
-      "title": "Health and Fitness 카테고리 급부상",
-      "description": "200% 증가했지만 앱 수가 적어 진입 기회",
+      "title": "Waste Collection 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
-      "category": "Health and Fitness"
+      "category": "Waste Collection"
+    },
+    {
+      "type": "rising_category",
+      "title": "Safety 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Safety"
+    },
+    {
+      "type": "rising_category",
+      "title": "Accessibility 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Accessibility"
+    },
+    {
+      "type": "rising_category",
+      "title": "Augmented Reality 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Augmented Reality"
+    },
+    {
+      "type": "rising_category",
+      "title": "Artificial Intelligence 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Artificial Intelligence"
     },
     {
       "type": "rising_category",
@@ -886,13 +956,6 @@
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
       "category": "Game Creation"
-    },
-    {
-      "type": "rising_category",
-      "title": "Safety 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Safety"
     },
     {
       "type": "rising_category",
@@ -918,24 +981,26 @@
     {
       "type": "tech_trend",
       "title": "AI 기능 통합 트렌드",
-      "description": "33%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "description": "24%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
       "confidence": "high",
       "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "Productivity 카테고리가 300% 급등하며 생산성 앱 수요가 폭발적으로 증가하고 있으며, AI 기능을 탑재한 앱이 전체의 33%를 차지하며 AI 통합이 새로운 표준이 되고 있습니다. Health & Fitness, Sports 등 니치 카테고리는 성장률은 높지만 경쟁 앱 수가 적어 인디 개발자에게 블루오션 기회를 제공합니다.",
+    "trend_summary": "이번 주는 Lifestyle, Safety, Accessibility 등 생활 밀착형 카테고리가 일제히 100% 급상승하며 일상 문제 해결 앱에 대한 수요가 폭발적으로 증가했습니다. AI(24%)와 AR(19%) 기술이 앱의 핵심 차별화 요소로 자리잡고 있으며, B2C(60회)와 1인개발가능(37회) 태그가 압도적으로 많아 소규모 개발자에게 유리한 시장 환경이 형성되고 있습니다. 구독 모델(61%)과 프리미엄(64%)이 수익화의 주류로 굳어지는 가운데, 무료 진입 후 유료 전환 전략이 인디 개발자의 표준 공식으로 정착하고 있습니다.",
     "trend_details": [
-      "Productivity 앱 수요 300% 급증 — B2C 태그(62회)와 1인개발가능 태그(37회)가 동시에 상위권을 차지해, 개인 사용자 대상 소규모 생산성 도구의 시장성이 검증됨",
-      "Health & Fitness, Sports, Game Creation 등 버티컬 카테고리가 100~200% 성장했지만 진입 앱 수는 1~3개 수준으로, 경쟁 강도가 낮은 고성장 틈새 시장이 열려 있음",
-      "Freemium(67%) + Subscription(63%) 복합 모델이 주류로 자리잡았으며, 무료 진입 후 구독 전환 구조가 인디 개발자의 수익화 표준 전략으로 부상 중"
+      "Lifestyle·Safety·Accessibility 카테고리 동시 100% 급상승 — 일상 불편 해소와 안전·접근성 개선 앱에 대한 사용자 수요가 집중되는 시기",
+      "AI 기능 탑재 앱이 24%에 달하며 차별화 필수 요소로 부상 — AR(19%)과 결합한 AI+AR 복합 경험이 차세대 경쟁력으로 주목",
+      "B2C·1인개발가능 태그 압도적 1·2위 — 복잡한 팀 없이 혼자 만들어 직접 소비자에게 파는 초소형 SaaS·앱 모델이 주류 트렌드로 확인"
     ],
     "hot_categories": [
-      "Productivity",
-      "Health and Fitness"
+      "Lifestyle",
+      "Safety",
+      "Augmented Reality",
+      "Accessibility"
     ],
-    "opportunity": "AI 기능이 아직 적용되지 않은 Health & Fitness 또는 Sports 카테고리에서 AI를 접목한 앱을 출시하면, 고성장 시장과 기술 차별화를 동시에 확보할 수 있습니다.",
-    "action_item": "1인 개발 가능한 범위 내에서 AI 기반 개인 건강 추적 또는 운동 코칭 앱을 Freemium + 구독 모델로 기획하고, 이번 주 내 MVP 스펙 문서를 작성하세요.",
-    "weekly_theme": "AI 헬스 생산성"
+    "opportunity": "앱 수가 극히 적은 Waste Collection·Navigation·Transportation 같은 니치 카테고리에 AI 기능을 얹은 1인 개발 B2C 앱으로 진입하면 경쟁 없이 초기 사용자를 선점할 수 있습니다.",
+    "action_item": "Accessibility 또는 Safety 카테고리에서 AI 기능 하나를 핵심으로 하는 프리미엄 앱을 설계하고, 이번 주 안에 Product Hunt에 'Coming Soon' 페이지를 올려 초기 대기자 목록을 확보하세요.",
+    "weekly_theme": "AI 생활밀착 니치"
   }
 }
