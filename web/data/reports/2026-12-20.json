@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-20",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "4f8155772fee2dbf13285e67",
+      "name": "구도캠: AI 사진구도 가이드",
+      "developer": "Seunguk Lee",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/8a/26/6d8a2633-ebbb-7f63-74ae-e8daebf54a43/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EA%B5%AC%EB%8F%84%EC%BA%A0-ai-%EC%82%AC%EC%A7%84%EA%B5%AC%EB%8F%84-%EA%B0%80%EC%9D%B4%EB%93%9C/id6759212077",
+      "idea_summary": "AI가 실시간으로 사진 구도를 가이드하는 카메라 앱",
+      "analysis": {
+        "problem": "사진 초보자가 삼분할·황금비율 등 구도 원칙을 직관적으로 적용하기 어려움 [추론]",
+        "solution": "카메라 뷰파인더에서 AI가 실시간으로 최적 구도를 감지하고 피드백 제공 [추론]",
+        "target_user": "사진 입문자, 여행 콘텐츠 제작자, SNS 사진 품질을 높이고 싶은 20-30대 [추론]",
+        "unique_point": "AI 기반 실시간 구도 피드백으로 촬영 즉시 개선 가능한 카메라 가이드 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Halide Mark II",
+          "ProCamera",
+          "Adobe Lightroom Camera"
+        ],
+        "timing_reason": "스마트폰 카메라 고도화와 SNS 콘텐츠 품질 경쟁 심화로 구도 가이드 수요 증가 [추론]",
+        "growth_potential": "글로벌 SNS 사용자 증가에 따라 사진 퀄리티 향상 욕구 지속 성장 예상 [추론]"
+      },
+      "business": {
+        "monetization": "유료 앱 판매 또는 고급 구도 분석 기능 프리미엄 구독 [추론]",
+        "pricing_suggestion": "기본 무료 + 고급 구도 분석 기능 월 2,900-4,900원 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3-5개월 [추론]",
+        "estimated_cost": "500-1,200만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "CoreML",
+          "Vision Framework",
+          "AVFoundation"
+        ],
+        "key_features": [
+          "실시간 구도 감지",
+          "삼분할/황금비율 오버레이",
+          "구도 개선 가이드",
+          "비포/애프터 비교"
+        ],
+        "clone_tip": "Apple Vision Framework의 물체·얼굴 감지 API로 AI 구도 분석 구현 비용 절감, CoreML로 오프라인 처리 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#AI카메라",
+        "#사진앱"
+      ],
+      "verdict": "AI 구도 가이드라는 명확한 니치를 공략한 인디 개발자 친화적 카메라 앱",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "bdbaf06609f705039ef052d6",
+      "name": "노그미: AI 녹음 노트",
+      "developer": "You Dohyuk",
+      "category": "Productivity",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/53/89/f75389ae-c86f-8902-14c9-b15b94935dad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EB%85%B8%EA%B7%B8%EB%AF%B8-ai-%EB%85%B9%EC%9D%8C-%EB%85%B8%ED%8A%B8/id6775334158",
+      "idea_summary": "음성 녹음을 AI로 자동 정리하는 한국어 노트 앱",
+      "analysis": {
+        "problem": "회의·강의·인터뷰 등에서 실시간 메모가 어렵고 녹음 후 내용 정리에 시간이 많이 소요됨 [추론]",
+        "solution": "음성 녹음 후 AI가 자동으로 핵심 내용을 추출·요약하여 구조화된 노트로 변환 [추론]",
+        "target_user": "회의가 많은 직장인, 강의 듣는 대학생, 인터뷰 진행하는 미디어 종사자 [추론]",
+        "unique_point": "한국어 최적화 AI 음성 인식 및 요약으로 국내 사용자 경험에 특화된 노트 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Otter.ai",
+          "Clova Note",
+          "Notion AI",
+          "Apple 받아쓰기"
+        ],
+        "timing_reason": "LLM 기반 텍스트 요약 기술 성숙으로 고품질 한국어 AI 노트 구현 가능 시점 도달 [추론]",
+        "growth_potential": "원격근무 확산 및 회의 증가 트렌드와 맞물려 AI 노트 시장 지속 성장 예상 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (월 녹음 시간 제한 / 무제한 플랜) [추론]",
+        "pricing_suggestion": "월 5회 무료 + 프리미엄 월 6,900-9,900원 구독 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "4-6개월 [추론]",
+        "estimated_cost": "700-1,500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "OpenAI Whisper API",
+          "GPT-4 API",
+          "CoreData"
+        ],
+        "key_features": [
+          "음성 녹음 및 STT 변환",
+          "AI 핵심 내용 요약",
+          "키워드 자동 추출",
+          "노트 편집 및 내보내기"
+        ],
+        "clone_tip": "Whisper API로 STT 처리 후 GPT-4로 요약하는 파이프라인이 핵심, 한국어 프롬프트 최적화가 차별점 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 8.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#AI노트",
+        "#생산성"
+      ],
+      "verdict": "AI 음성 노트 시장에서 한국어 특화로 경쟁 우위 확보 가능한 고수익 가능성 앱",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "f44b6de53fac09245aef8999",
+      "name": "냥독 - 고양이와 독서 기록",
+      "developer": "Chanhui Jeong",
+      "category": "Books",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/b2/0e/2ab20e54-d050-2e20-abcd-4f469f566eb3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EB%83%A5%EB%8F%85-%EA%B3%A0%EC%96%91%EC%9D%B4%EC%99%80-%EB%8F%85%EC%84%9C-%EA%B8%B0%EB%A1%9D/id6843378499",
+      "idea_summary": "고양이 캐릭터와 함께하는 독서 기록 습관화 앱",
+      "analysis": {
+        "problem": "독서 습관 형성 및 독서 기록 유지의 어려움, 기존 독서 앱이 딱딱하고 동기부여가 부족함 [추론]",
+        "solution": "귀여운 고양이 테마 UX로 독서 기록을 감성적이고 재미있게 만들어 지속성 향상 [추론]",
+        "target_user": "독서를 즐기는 20-30대 여성, 고양이를 좋아하며 독서 습관을 형성하고 싶은 사용자 [추론]",
+        "unique_point": "고양이 캐릭터 감성 UX와 독서 기록의 결합으로 차별화된 독서 습관 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "북적",
+          "Goodreads",
+          "독서노트",
+          "밀리의 서재"
+        ],
+        "timing_reason": "독서 콘텐츠 소비 증가와 귀여운 캐릭터 앱 감성 트렌드가 맞물린 최적 타이밍 [추론]",
+        "growth_potential": "고양이 IP와 독서 커뮤니티 연계로 국내외 감성 앱 시장 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "유료 앱 판매 또는 고양이 캐릭터 아이템 인앱구매 [추론]",
+        "pricing_suggestion": "기본 무료 + 고양이 테마 아이템 팩 1,200-2,400원 인앱구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2-4개월 [추론]",
+        "estimated_cost": "300-800만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "SwiftUI",
+          "CoreData",
+          "Lottie"
+        ],
+        "key_features": [
+          "독서 기록 작성",
+          "고양이 캐릭터 인터랙션",
+          "독서 통계 대시보드",
+          "책 검색 연동"
+        ],
+        "clone_tip": "Lottie 애니메이션으로 귀여운 캐릭터 구현, Open Library API로 책 정보 무료 연동하면 초기 비용 최소화 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#독서앱",
+        "#캐릭터IP"
+      ],
+      "verdict": "고양이 감성과 독서 기록의 명확한 타겟 조합, 1인 개발에 최적화된 감성 앱",
+      "country": "kr"
+    },
+    {
+      "rank": 4,
+      "source_id": "35e51befcac308f9e5ee0925",
+      "name": "ねこびんせん - 猫の交換日記",
+      "developer": "Yu Shiraishi",
+      "category": "Photo & Video",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/01/8d/57018da3-a02c-841a-339d-e39756399031/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/%E3%81%AD%E3%81%93%E3%81%B3%E3%82%93%E3%81%9B%E3%82%93-%E7%8C%AB%E3%81%AE%E4%BA%A4%E6%8F%9B%E6%97%A5%E8%A8%98/id6832155180",
+      "idea_summary": "고양이 테마 프라이빗 1:1 교환일기 소셜 앱",
+      "analysis": {
+        "problem": "대형 SNS의 공개적 환경 대신 소규모 친밀한 관계에서 감성적으로 일상을 공유할 프라이빗 플랫폼 부재 [추론]",
+        "solution": "고양이 테마로 꾸며진 1:1 교환일기 형식의 사진·메시지 감성 공유 앱 [추론]",
+        "target_user": "연인, 절친한 친구, 가족 사이에서 감성적 소통을 원하는 10-30대 여성 [추론]",
+        "unique_point": "고양이 테마의 프라이빗 교환일기라는 독특한 소셜 형식으로 친밀한 관계 강화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Between",
+          "Couple App",
+          "일반 사진 메시지 앱"
+        ],
+        "timing_reason": "SNS 피로감 증가와 소규모 프라이빗 커뮤니케이션 선호 트렌드 부상 [추론]",
+        "growth_potential": "일본 시장 론칭 후 고양이 문화 선호 한국·동남아 지역으로 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 테마 및 스티커 인앱구매, 광고 제거 구독 [추론]",
+        "pricing_suggestion": "기본 무료 + 프리미엄 테마 팩 980-1,980원 인앱구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3-5개월 [추론]",
+        "estimated_cost": "400-1,000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "SwiftUI",
+          "Firebase Realtime Database",
+          "CloudKit"
+        ],
+        "key_features": [
+          "교환일기 작성",
+          "사진 공유",
+          "고양이 테마 스티커",
+          "푸시 알림 연동"
+        ],
+        "clone_tip": "Firebase Realtime Database로 교환일기 동기화 구현, 고양이 일러스트 에셋 제작에 초기 투자를 집중 추천 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#소셜앱",
+        "#일본시장"
+      ],
+      "verdict": "프라이빗 소셜과 고양이 감성 조합, 일본 인디 앱 시장에서 검증된 니치 전략",
+      "country": "jp"
+    },
+    {
+      "rank": 5,
+      "source_id": "ae20a66558cda631a0ded9f3",
+      "name": "Cuatro Cassette",
+      "developer": "LUIS ALFREDO DEL VALLE COLLAZO",
+      "category": "Music",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/2b/bf/762bbfbe-7536-5980-5845-15f8810f67bd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/us/app/cuatro-cassette/id6844681842",
+      "idea_summary": "레트로 카세트 테이프 UX의 감성 뮤직 플레이어",
+      "analysis": {
+        "problem": "현대 스트리밍 앱이 기능은 풍부하지만 음악 감상의 감성적·물리적 아날로그 경험을 제공하지 못함 [추론]",
+        "solution": "카세트 테이프 비주얼과 되감기·앞감기 인터랙션을 그대로 재현한 레트로 뮤직 플레이어 경험 제공 [추론]",
+        "target_user": "레트로 감성을 좋아하는 20-35세, 아날로그 음악 경험에 향수를 느끼는 MZ세대 [추론]",
+        "unique_point": "카세트 테이프 비주얼과 인터랙션을 현대 모바일 UX로 완벽 재현한 감성 중심 뮤직 플레이어 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Rewound",
+          "Vinyls",
+          "Spotify",
+          "Apple Music"
+        ],
+        "timing_reason": "Y2K·레트로 감성 트렌드 지속과 MZ세대의 아날로그 경험 추구 현상 가속화 [추론]",
+        "growth_potential": "레트로 트렌드 지속 여부에 의존하나 글로벌 음악 앱 시장에서 니치 포지션 확보 가능 [추론]"
+      },
+      "business": {
+        "monetization": "유료 앱 판매 또는 카세트 테이프 디자인 테마 인앱구매 [추론]",
+        "pricing_suggestion": "유료 앱 2,900-4,900원 또는 기본 무료 + 카세트 디자인 팩 980원 인앱구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2-3개월 [추론]",
+        "estimated_cost": "300-700만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "SwiftUI",
+          "AVFoundation",
+          "MusicKit"
+        ],
+        "key_features": [
+          "카세트 테이프 비주얼 플레이어",
+          "Apple Music 라이브러리 연동",
+          "되감기/앞감기 인터랙션",
+          "커스텀 카세트 디자인"
+        ],
+        "clone_tip": "MusicKit API로 Apple Music 연동, CALayer 커스텀 애니메이션으로 카세트 릴 회전 효과 구현 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 2,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 4,
+        "profitability": 2,
+        "scalability": 2,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#레트로",
+        "#뮤직앱"
+      ],
+      "verdict": "레트로 감성 뮤직 플레이어, 기술 난이도 낮고 차별화 명확한 개성 있는 니치 앱",
+      "country": "us"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "8f256dc51dabb0d08d78d4f9",
+      "name": "Tapit - AI 게임 만들기",
+      "developer": "VoyagerX",
+      "category": "Games",
+      "icon": "https://play-lh.googleusercontent.com/ISZg-iW4DzMDM-PGfL7lh6WIjvZAOWfFik449YNWvKZHPWE0Klo_CUGOLJhQ2P3SxgNv5znAiiXsJL0B0LFYkQ",
+      "app_url": "https://play.google.com/store/apps/details?id=com.voyagerx.tapit",
+      "idea_summary": "AI로 누구나 쉽게 게임을 만들고 공유하는 창작 플랫폼",
+      "analysis": {
+        "problem": "게임 개발의 높은 진입장벽으로 일반인이 아이디어를 플레이 가능한 게임으로 구현하기 어려움 [추론]",
+        "solution": "AI 기반 노코드 게임 생성 도구로 텍스트 설명만으로 플레이 가능한 게임을 자동 생성 [추론]",
+        "target_user": "게임을 직접 만들어보고 싶은 비개발자 10-30대, 크리에이터, 에듀테크 활용 교사 [추론]",
+        "unique_point": "AI가 게임 로직·에셋·규칙을 자동 생성하는 텍스트-투-게임 파이프라인으로 새로운 카테고리 개척 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Roblox",
+          "Buildbox",
+          "GDevelop",
+          "GameSalad"
+        ],
+        "timing_reason": "생성형 AI 기술 성숙으로 텍스트-투-게임 파이프라인의 실현 가능 타이밍 도달 [추론]",
+        "growth_potential": "AI 창작 도구 시장 급성장과 게임 크리에이터 이코노미 확장으로 대규모 성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (고급 AI 기능, 무제한 게임 생성), 게임 크레딧 판매 [추론]",
+        "pricing_suggestion": "월 5개 무료 + 프리미엄 월 9,900-14,900원 구독 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "12-18개월 [추론]",
+        "estimated_cost": "5,000-15,000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Unity WebGL",
+          "OpenAI API",
+          "Firebase",
+          "Node.js 백엔드"
+        ],
+        "key_features": [
+          "AI 게임 자동 생성",
+          "게임 에디터",
+          "게임 플레이 공유",
+          "커뮤니티 플랫폼"
+        ],
+        "clone_tip": "1인 개발자는 미니게임 장르에 집중하고 Phaser.js + GPT-4 API 조합으로 MVP 구현 후 반응 테스트 권장 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 3,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8.5
+      },
+      "tags": [
+        "#팀개발권장",
+        "#B2C",
+        "#AI생성",
+        "#게임플랫폼"
+      ],
+      "verdict": "AI 게임 생성이라는 혁신적 카테고리 개척, 기술 난이도 높으나 시장 잠재력 최상",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "96168792e4a44009adb34927",
+      "name": "모두의 AI - 모아이",
+      "developer": "luvwcs",
+      "category": "Artificial Intelligence",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphatVSXN1UuOxkO5He0DwilI9KF4ICbbQZn5sz1B5IHspEUfJpce0JnCu4CMtURrli0ha4gPtANH65iST3CYVhatcmgOVXU",
+      "app_url": "https://play.google.com/store/apps/details?id=com.luvwcs.moai",
+      "idea_summary": "디지털 취약 계층까지 포용하는 한국어 통합 AI 어시스턴트",
+      "analysis": {
+        "problem": "ChatGPT 등 AI 도구가 영어 중심이고 UI가 복잡해 디지털 취약 계층이 활용하기 어려움 [추론]",
+        "solution": "한국어 최적화된 단순 UI의 통합 AI 어시스턴트로 누구나 접근 가능하게 제공 [추론]",
+        "target_user": "AI 활용에 관심은 있지만 기존 도구가 복잡하게 느껴지는 30-60대 일반 대중 [추론]",
+        "unique_point": "한국어 완벽 지원과 직관적 UI로 디지털 소외 계층까지 포용하는 접근성 중심 AI 앱 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "ChatGPT 앱",
+          "Claude 앱",
+          "뤼튼",
+          "ClovaX"
+        ],
+        "timing_reason": "AI 대중화 단계에서 접근성 높은 로컬라이즈된 AI 도구 수요 급증 [추론]",
+        "growth_potential": "AI 보급률 증가에 따라 단순 UI 요구 사용자 세그먼트 지속 성장 예상 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (무제한 사용, 고급 AI 모델), 광고 기반 무료 플랜 병행 [추론]",
+        "pricing_suggestion": "월 10회 무료 + 프리미엄 월 4,900-7,900원 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2-3개월 [추론]",
+        "estimated_cost": "300-700만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Jetpack Compose",
+          "OpenAI API",
+          "Firebase"
+        ],
+        "key_features": [
+          "한국어 AI 채팅",
+          "다양한 AI 작업 템플릿",
+          "대화 히스토리 저장",
+          "단순화된 UX"
+        ],
+        "clone_tip": "OpenAI API + Jetpack Compose로 2-3주 MVP 구현 가능, 한국어 프롬프트 최적화와 UX 단순화가 핵심 차별점 [추론]"
+      },
+      "scores": {
+        "novelty": 2,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 5,
+        "market_size": 5,
+        "competition": 1,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#AI어시스턴트",
+        "#접근성"
+      ],
+      "verdict": "경쟁 치열하나 한국어 UX 단순화로 디지털 소외 계층 공략 가능한 현실적 1인 앱",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "1fca35d5fb6a083c33781efd",
+      "name": "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
+      "developer": "GameBit Studio",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYL8UKVr8c9bvqy60Oy6cg0w3l0xFoUzB3cYmcNNYdSY82s-0-5y4l4P13YRnpFjkhWM4aRTFylsL7dGO9YYM1wubEbvg",
+      "app_url": "https://play.google.com/store/apps/details?id=net.fidgetpop.squishy",
+      "idea_summary": "잠금화면에서 말랑이·키캡 ASMR 도파민 충전 엔터테인먼트",
+      "analysis": {
+        "problem": "일상 속 순간적 스트레스 해소와 도파민 충전을 위한 가볍고 즉각적인 감각 엔터테인먼트 부재 [추론]",
+        "solution": "잠금화면에서 접근 가능한 말랑이 스퀴즈·키캡 ASMR 등 감각적 인터랙션 즉시 제공 [추론]",
+        "target_user": "ASMR 콘텐츠를 즐기는 10-25세, 순간적 스트레스 해소 도구를 원하는 학생 및 직장인 [추론]",
+        "unique_point": "잠금화면 위젯 기능을 활용한 즉각적 ASMR 도파민 경험, 앱 진입 없이 사용 가능 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "ASMR Slime 계열 앱",
+          "PopMart 디지털 계열",
+          "Fidget Toys 앱"
+        ],
+        "timing_reason": "숏폼 도파민 콘텐츠 소비 트렌드와 ASMR 시장 성장이 맞물린 타이밍 [추론]",
+        "growth_potential": "피지컬 토이 대체 디지털 경험으로 글로벌 Z세대 대상 확장 가능성 존재 [추론]"
+      },
+      "business": {
+        "monetization": "광고 기반 무료 + 추가 아이템·ASMR 사운드 팩 인앱구매 [추론]",
+        "pricing_suggestion": "기본 무료 (광고) + 아이템 팩 490-990원, 광고 제거 2,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2-4개월 [추론]",
+        "estimated_cost": "300-800만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android Glance Widget API",
+          "Box2D (물리엔진)",
+          "Firebase"
+        ],
+        "key_features": [
+          "잠금화면 위젯 인터랙션",
+          "ASMR 사운드 연동",
+          "말랑이 물리 시뮬레이션",
+          "다양한 아이템 컬렉션"
+        ],
+        "clone_tip": "Android Glance Widget API로 잠금화면 위젯 구현, Box2D 라이트 버전으로 말랑이 물리 효과 충분히 재현 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 2,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#ASMR",
+        "#도파민앱"
+      ],
+      "verdict": "잠금화면 ASMR이라는 독특한 UX로 Z세대 순간 도파민 니즈를 정확히 공략",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "source_id": "6b388b4a72a1806a5ddab72e",
+      "name": "K패스 모두의카드, 기후동행 교통비 가이드",
+      "developer": "Rich Kim",
+      "category": "Transportation",
+      "icon": "https://play-lh.googleusercontent.com/4kWzU73miGNoGC0iqOWDvnJEYMUuk-hIKHXT9oNcEGRZAGop15W1CQjmGGGB5VpF6ileYWFKM8-p3Uz92JN2",
+      "app_url": "https://play.google.com/store/apps/details?id=com.welfare.gyeonggi.money",
+      "idea_summary": "K-패스·기후동행카드 혜택 비교 및 최적 추천 가이드",
+      "analysis": {
+        "problem": "K-패스, 기후동행카드 등 복잡한 대중교통 할인 카드 체계를 비교하고 최적 선택하기 어려움 [추론]",
+        "solution": "개인 교통비 패턴 입력 시 최적의 교통카드를 추천하고 월 절감액을 자동 계산 [추론]",
+        "target_user": "교통비를 절감하려는 서울·수도권 거주 직장인, 학생 등 대중교통 주이용자 [추론]",
+        "unique_point": "한국 교통카드 정책 혼란기를 공략한 비교·추천 특화 앱으로 빠른 시장 선점 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "TMAP",
+          "카카오맵",
+          "서울 교통공사 앱"
+        ],
+        "timing_reason": "K-패스, 기후동행카드 등 신규 교통카드 정책 출시로 비교·정보 니즈 급증 [추론]",
+        "growth_potential": "국내 한정 시장으로 확장성 제한적이나 유사 아이디어를 타 도시 대중교통으로 클론 가능 [추론]"
+      },
+      "business": {
+        "monetization": "광고 기반 무료, 교통카드사 제휴 마케팅 수수료 [추론]",
+        "pricing_suggestion": "광고 무료 + 카드사 제휴 수수료 모델, 프리미엄 광고 제거 1,200원 [추론]",
+        "revenue_potential": "하"
+      },
+      "dev_insight": {
+        "estimated_period": "1-2개월 [추론]",
+        "estimated_cost": "100-300만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Jetpack Compose",
+          "Firebase",
+          "공공데이터 API"
+        ],
+        "key_features": [
+          "교통카드 혜택 비교",
+          "월 교통비 절감액 계산기",
+          "최적 카드 추천",
+          "교통카드 정책 뉴스"
+        ],
+        "clone_tip": "비교 로직은 Excel 수준이면 충분, 동일 아이디어를 타 도시 교통 카드·구독 서비스 비교 앱으로 클론 시 글로벌 확장 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 5,
+        "market_size": 2,
+        "competition": 4,
+        "profitability": 2,
+        "scalability": 2,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#한국전용",
+        "#교통앱"
+      ],
+      "verdict": "교통카드 정책 혼란기를 공략한 단기 특화 앱, 빠른 개발로 시장 선점 가능",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "da641f1f72627722cd859006",
+      "name": "setlog",
+      "developer": "newchat",
+      "category": "Productivity",
+      "icon": "https://play-lh.googleusercontent.com/gXIkdW_gZMwzlqS_9KSV0WmkLEYWfSDqwV3dGuE5aSUXz-J6C-h9OVH6CzVxi-JROz10sny1gXq5vAvU-_Rjqp0",
+      "app_url": "https://play.google.com/store/apps/details?id=com.newchat.setlog",
+      "idea_summary": "세트 단위 개인 활동 로그 기록 및 리뷰 생산성 앱",
+      "analysis": {
+        "problem": "운동·연습·반복 작업 등의 활동을 세션(세트) 단위로 체계적으로 기록하고 추적하기 어려움 [추론]",
+        "solution": "간편한 UI로 활동 세트 단위 로그를 빠르게 기록하고 과거 기록을 쉽게 검토·분석하는 도구 [추론]",
+        "target_user": "운동, 악기 연습, 반복 작업 등을 꾸준히 기록하고 개선을 추적하고 싶은 20-40대 [추론]",
+        "unique_point": "세트(set) 단위 활동 기록에 특화된 단순하고 빠른 로그 앱, 범용 노트보다 목적에 집중 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Notion",
+          "Strong (운동앱)",
+          "Obsidian",
+          "일반 메모앱"
+        ],
+        "timing_reason": "자기계발 및 퀀티파이드 셀프 트렌드 지속 성장으로 개인 로그 도구 수요 증가 [추론]",
+        "growth_potential": "운동, 언어 학습, 악기 연습 등 다양한 반복 활동 카테고리로 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "무료 기본 + 프리미엄 통계·클라우드 백업 기능 구독 [추론]",
+        "pricing_suggestion": "기본 무료 + 프리미엄 월 2,900-4,900원 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "1-3개월 [추론]",
+        "estimated_cost": "200-500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Jetpack Compose",
+          "Room Database",
+          "Firebase"
+        ],
+        "key_features": [
+          "세트 단위 활동 기록",
+          "기록 히스토리 조회",
+          "통계 및 시각화 차트",
+          "알림 리마인더"
+        ],
+        "clone_tip": "Room DB로 로컬 우선 아키텍처 구현, Firebase 클라우드 동기화는 선택적 프리미엄 기능으로 수익화 연계 [추론]"
+      },
+      "scores": {
+        "novelty": 2,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 5,
+        "market_size": 3,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#생산성",
+        "#자기계발"
+      ],
+      "verdict": "단순하고 빠른 세트 로그 앱, 1인 개발 최적 난이도로 충성 사용자 확보 가능",
+      "country": "jp"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "오늘 선정된 앱들은 AI 생산성 도구와 감성 중심 니치 앱이라는 두 축으로 구성된다. 특히 한국어 최적화 AI 앱과 고양이·레트로 등 감성 IP를 기능 앱에 접목한 니치 전략이 인디 개발자에게 실질적인 기회를 제공하고 있다.",
+    "trend_details": [
+      "한국어 최적화 AI 도구 수요 증가: 범용 글로벌 AI보다 특정 언어·문화에 최적화된 AI 앱이 사용자 충성도 높음 [추론]",
+      "감성 IP 결합 생산성 앱 부상: 고양이·레트로 등 감성적 테마를 기능 앱에 접목하여 사용 지속성 향상 [추론]",
+      "잠금화면 활용 UX 혁신: 앱 진입 전 잠금화면 단계에서의 사용자 경험 선점 경쟁 본격화 [추론]",
+      "AI 게임 창작 도구 카테고리 신규 등장: 텍스트-투-게임 파이프라인 실현으로 새로운 플랫폼 카테고리 형성 중 [추론]"
+    ],
+    "hot_categories": [
+      "AI 생산성",
+      "감성 니치 앱",
+      "잠금화면 엔터테인먼트",
+      "교통/생활 정보"
+    ],
+    "opportunity": "한국어 특화 AI 앱 시장: 글로벌 AI 도구의 한국어 경험이 여전히 미흡한 틈새를 공략하는 소규모 특화 AI 앱이 충성 사용자 기반 확보에 유리한 시점 [추론]",
+    "action_item": "Whisper + GPT-4 API 조합으로 한국어 AI 음성 노트 MVP를 2주 내 프로토타입 제작, TestFlight 베타 모집으로 PMF 검증 시작"
+  },
+  "data_status": {}
+}
