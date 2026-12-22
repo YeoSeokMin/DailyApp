@@ -1,0 +1,706 @@
+{
+  "date": "2026-12-23",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "e625c43092e3d76c708d38a3",
+      "name": "WordScreen - 켜자마자 영어 공부 ON",
+      "developer": "Cheol Kim",
+      "category": "Productivity",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/2d/09/a62d09dc-945c-53fe-ebce-8d65a789eabf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/wordscreen-%EC%BC%9C%EC%9E%90%EB%A7%88%EC%9E%90-%EC%98%81%EC%96%B4-%EA%B3%B5%EB%B6%80-on/id6781601630",
+      "idea_summary": "화면 켤 때마다 영단어 자동 노출 — 제로 마찰 패시브 학습",
+      "analysis": {
+        "problem": "의도적 학습 시간 없이 영어 단어를 반복 노출하기 어려워 꾸준한 어휘 확장이 힘듦 [추론]",
+        "solution": "잠금화면 활성화 순간 영단어를 자동 표시해 별도 앱 실행 없이 하루 수십 번 단어를 노출 [확인]",
+        "target_user": "별도 공부 시간 내기 어려운 20-40대 직장인·수험생 및 영어 습관 형성을 원하는 모든 사용자 [추론]",
+        "unique_point": "앱 실행 불필요 — 잠금화면이라는 가장 빈도 높은 스마트폰 접점에서 무마찰 반복 노출 실현 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Duolingo",
+          "Anki",
+          "Quizlet"
+        ],
+        "timing_reason": "iOS WidgetKit 잠금화면 익스텐션 성숙으로 고빈도 패시브 노출 앱 구현이 현실화된 시점 [추론]",
+        "growth_potential": "영어 학습 수요가 높은 한국·일본·동남아 시장 중심으로 무마찰 학습 도구로 빠른 확산 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (레벨별 단어장·개인화 커리큘럼·광고 제거) [추론]",
+        "pricing_suggestion": "월 2,900원 / 연 19,900원 구독으로 낮은 진입 장벽 유지 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "iOS 잠금화면 익스텐션 포함 3-4개월 [추론]",
+        "estimated_cost": "500-800만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "WidgetKit",
+          "CoreData",
+          "iOS Lock Screen Extension"
+        ],
+        "key_features": [
+          "잠금화면 위젯 단어 자동 표시",
+          "레벨별 단어 분류",
+          "간격 반복 복습 알고리즘",
+          "일간 학습 통계"
+        ],
+        "clone_tip": "WidgetKit Lock Screen 확장이 핵심 — 단어 DB는 공개 사전 API 활용, 타 도메인(한자·코딩 용어)으로 클론 확장 용이 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 5,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#교육",
+        "#패시브러닝",
+        "#한국개발자"
+      ],
+      "verdict": "무마찰 습관 형성 메커닉이 강력 — 단어 DB 품질과 개인화 알고리즘이 핵심 경쟁력",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "235159a48d3328b67f28b964",
+      "name": "코스원-도로주행 코스 연습",
+      "developer": "WOOJUN BAE",
+      "category": "Navigation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/d7/54/8dd754cb-6e5a-75af-1259-a2a75a4c3142/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EC%BD%94%EC%8A%A4%EC%9B%90-%EB%8F%84%EB%A1%9C%EC%A3%BC%ED%96%89-%EC%BD%94%EC%8A%A4-%EC%97%B0%EC%8A%B5/id6841337736",
+      "idea_summary": "도로주행 시험 코스를 앱으로 미리 연습하는 특화 내비",
+      "analysis": {
+        "problem": "도로주행 시험 코스를 충분히 사전 숙지하기 어려워 불안감과 불합격률이 높음 [추론]",
+        "solution": "실제 시험 코스별 경로·감점 주의 구간을 내비게이션 형태로 제공해 가상 사전 연습 가능하게 함 [확인]",
+        "target_user": "운전면허 도로주행 시험을 앞둔 한국 20-30대 응시자 및 재시험 준비자 [추론]",
+        "unique_point": "일반 내비와 달리 시험 감점 구간 경고·코스별 주의사항을 특화 제공해 합격률 향상에 직결 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "면허시험 유튜브 채널",
+          "운전전문학원 자체 앱",
+          "카카오내비"
+        ],
+        "timing_reason": "자기주도 모바일 학습 트렌드 확산 및 연간 면허 응시자 꾸준한 증가 [추론]",
+        "growth_potential": "한국 연간 약 90만 명 도로주행 응시자를 대상으로 안정적 니치 시장 형성 가능 [추측]"
+      },
+      "business": {
+        "monetization": "일회성 유료 구매 또는 전국 코스 팩 IAP [추론]",
+        "pricing_suggestion": "기본 무료(코스 1개 체험) + 전체 코스 팩 9,900원 IAP [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "지도 API 연동 및 코스 데이터 수집 포함 3-5개월 [추론]",
+        "estimated_cost": "600-1,000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "MapKit",
+          "CoreLocation",
+          "GeoJSON"
+        ],
+        "key_features": [
+          "전국 시험장 코스 경로 표시",
+          "감점 구간 음성 안내",
+          "연습 주행 기록 저장",
+          "코스별 난이도 정보"
+        ],
+        "clone_tip": "도로교통공단 공공데이터 포털에서 시험 코스 데이터 활용 가능, MapKit 오버레이로 코스 시각화 구현 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 4,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#한국특화",
+        "#내비게이션",
+        "#수험생"
+      ],
+      "verdict": "명확한 수요와 낮은 경쟁 — 코스 데이터 최신화 비용이 유지 운영의 핵심 과제",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "da4e7a12fdb0cb14f3ffdc27",
+      "name": "Kitsuenjo: 일본 흡연 구역",
+      "developer": "MERIH MEHMET ERCIYAS",
+      "category": "Travel",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/fe/65/defe65b7-972e-b2e4-a38d-4a0f6abb13b0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/kitsuenjo-%EC%9D%BC%EB%B3%B8-%ED%9D%A1%EC%97%B0-%EA%B5%AC%EC%97%AD/id6842136729",
+      "idea_summary": "일본 여행 중 합법 흡연구역 즉시 찾기 — 초니치 POI 지도",
+      "analysis": {
+        "problem": "일본의 엄격한 옥외 흡연 규제로 인해 흡연자·여행객이 합법 흡연 구역을 빠르게 찾기 어려움 [추론]",
+        "solution": "일본 전국 지정 흡연 구역을 위치 기반으로 검색·탐색할 수 있는 특화 지도 앱 제공 [확인]",
+        "target_user": "일본 방문 외국인 흡연자 여행객 및 현지 흡연 직장인·관광객, 주로 20-50대 [추론]",
+        "unique_point": "일본 흡연 구역만을 전문으로 다루는 초특화 지도 — 범용 지도 대비 커버리지·정확도 우위 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Google Maps (흡연구역 검색)",
+          "Tabaco Map",
+          "일본관광청 공식 앱"
+        ],
+        "timing_reason": "일본 방문 외국인 수 회복 및 도심 흡연 규제 강화 지속으로 흡연 구역 탐색 니즈 증가 [추론]",
+        "growth_potential": "일본 방문 외국인 연 3,000만 명 수준의 잠재 사용자 풀 존재, 광고·담배 브랜드 제휴 수익 가능 [추측]"
+      },
+      "business": {
+        "monetization": "무료 앱 + 인앱 광고 또는 편의점·담배 브랜드 위치 기반 제휴 광고 [추론]",
+        "pricing_suggestion": "무료 기본 + 프리미엄 오프라인 지도 1,200원 IAP [추론]",
+        "revenue_potential": "하"
+      },
+      "dev_insight": {
+        "estimated_period": "지도 연동 및 초기 데이터 수집 포함 1-2개월 [추론]",
+        "estimated_cost": "200-400만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "MapKit",
+          "Firebase Firestore",
+          "Crowdsource 제보 API"
+        ],
+        "key_features": [
+          "현재 위치 기반 흡연 구역 검색",
+          "지도 핀 표시 및 상세 정보",
+          "사용자 제보 기능",
+          "오프라인 지도 다운로드"
+        ],
+        "clone_tip": "동일 메커닉으로 한국 흡연구역·반려동물 출입 가능 장소·수유실 등 니치 POI 앱 클론 아이디어 풍부 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 5,
+        "market_size": 2,
+        "competition": 5,
+        "profitability": 2,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#여행",
+        "#일본특화",
+        "#초니치POI"
+      ],
+      "verdict": "완벽한 1인 개발 니치앱 레퍼런스 — 유사 POI 특화 앱 아이디어 발굴에 좋은 모델",
+      "country": "kr"
+    },
+    {
+      "rank": 4,
+      "source_id": "8ee1e5efe44080be9e913da4",
+      "name": "리드모어 - 독서 기록을 깔끔하게",
+      "developer": "Jieun Baek",
+      "category": "Books",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/fb/a1/9afba15f-099e-2c2b-46a9-3632c8f3501f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EB%A6%AC%EB%93%9C%EB%AA%A8%EC%96%B4-%EB%8F%85%EC%84%9C-%EA%B8%B0%EB%A1%9D%EC%9D%84-%EA%B9%94%EB%81%94%ED%95%98%EA%B2%8C/id6757908839",
+      "idea_summary": "불필요한 기능 제거 — 미니멀 독서 기록 트래커",
+      "analysis": {
+        "problem": "독서 습관 유지와 읽은 책 기록을 체계적으로 남기고 싶지만 간결하고 예쁜 도구가 부족 [추론]",
+        "solution": "불필요한 SNS 기능을 제거하고 독서 기록·완독 통계·심플한 UI에 집중한 미니멀 독서 일지 제공 [확인]",
+        "target_user": "독서를 취미로 갖는 20-40대 여성 중심, 독서량 관리를 원하는 직장인·학생 [추론]",
+        "unique_point": "클린한 UI와 직관적 기록 플로우로 복잡한 독서 SNS 앱 대비 진입 장벽 최소화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Goodreads",
+          "책이음",
+          "네이버 책",
+          "북적북적"
+        ],
+        "timing_reason": "미니멀리즘·디지털 웰빙 트렌드와 독서 챌린지 문화 확산으로 가볍고 예쁜 기록 도구 수요 증가 [추론]",
+        "growth_potential": "독서 기록 앱 시장 꾸준한 성장세, SNS 공유 기능 추가 시 바이럴 가능성 존재 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (무제한 책 등록·고급 통계·테마 커스터마이징) [추론]",
+        "pricing_suggestion": "월 1,900원 / 연 14,900원 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2-3개월 [추론]",
+        "estimated_cost": "300-500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "SwiftUI",
+          "CoreData",
+          "ISBN Open Library API"
+        ],
+        "key_features": [
+          "ISBN 바코드 스캔 도서 자동 등록",
+          "독서 상태 관리(읽는중/완독/읽고싶음)",
+          "연간 독서량 통계",
+          "완독 기념 애니메이션 UI"
+        ],
+        "clone_tip": "ISBN 바코드 스캔으로 도서 자동 등록, Open Library API 무료 활용 가능 — UI 디자인 차별화가 핵심 경쟁력 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 5,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 2,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#라이프스타일",
+        "#독서",
+        "#한국개발자"
+      ],
+      "verdict": "1인 개발 포트폴리오 적합 — UI 완성도와 디자인 감각이 핵심 경쟁력",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "206c0d9ffbeb8b30ad32c345",
+      "name": "TypeDraw: Your Notebook",
+      "developer": "Trautmann & Dorre GbR Shaped Agency",
+      "category": "Productivity",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/b1/c0/99b1c06c-aa43-12de-7beb-9a40da83b173/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/typedraw-your-notebook/id6822194774",
+      "idea_summary": "타이핑과 드로잉을 하나의 캔버스에 — 혼합형 디지털 노트",
+      "analysis": {
+        "problem": "텍스트 입력과 손그림을 번갈아 사용하고 싶지만 대부분 노트 앱이 둘 중 하나에만 특화되어 불편 [추론]",
+        "solution": "타이핑과 드로잉을 동일 캔버스 내에서 자유롭게 혼합 사용 가능한 유연한 노트 환경 제공 [확인]",
+        "target_user": "iPad + Apple Pencil 사용자, 아이디어 스케치가 필요한 20-40대 크리에이터·학생·직장인 [추론]",
+        "unique_point": "타이핑·드로잉 모드 전환 없이 단일 플로우로 혼합 노트 작성 가능한 자유 캔버스 UX [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Notability",
+          "GoodNotes",
+          "Apple Notes",
+          "Concepts"
+        ],
+        "timing_reason": "iPad 보급 확대 및 Apple Pencil 2세대 이후 디지털 필기 사용층 급증 [추론]",
+        "growth_potential": "노트 앱 경쟁 강도는 높으나 혼합형 접근으로 차별화된 니치 사용자 확보 가능 [추론]"
+      },
+      "business": {
+        "monetization": "일회성 유료 구매 또는 프리미엄 구독 (클라우드 동기화·고급 템플릿) [추론]",
+        "pricing_suggestion": "기본 무료 + 프리미엄 월 3,900원 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "PencilKit 활용 기준 3-5개월 [추론]",
+        "estimated_cost": "500-900만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "PencilKit",
+          "TextKit 2",
+          "iCloud CloudKit"
+        ],
+        "key_features": [
+          "자유 배치 텍스트 블록",
+          "드로잉 레이어 혼합",
+          "PDF 내보내기",
+          "iCloud 멀티 디바이스 동기화"
+        ],
+        "clone_tip": "Apple PencilKit + TextKit 2 조합으로 핵심 혼합 캔버스 구현 가능 — 경쟁 차별화는 전환 없는 UX 플로우 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#B2C",
+        "#생산성",
+        "#iPad특화",
+        "#노트앱",
+        "#독일개발사"
+      ],
+      "verdict": "강력한 경쟁 시장이지만 혼합형 UX 차별점 명확 — Notability 대비 가볍고 자유로운 포지셔닝",
+      "country": "kr"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "10f9cbd5a8a36c32169a0736",
+      "name": "CoinScope: AI Identifier",
+      "developer": "speakapps.net",
+      "category": "Coins and Collectibles",
+      "icon": "https://play-lh.googleusercontent.com/aC0Nd44SaG8s0DtmWDp48JWm8dOtLhD39mbuURnfF4mNTzIrlkZEuIvNWt16G-GKy8Ci7ufktZcpgkqyuomZXA",
+      "app_url": "https://play.google.com/store/apps/details?id=com.identify.track.coinscope",
+      "idea_summary": "카메라로 동전 찍으면 AI가 즉시 국가·연도·희귀도 감정",
+      "analysis": {
+        "problem": "동전 수집가가 희귀 동전을 감정·식별하려면 전문가 의뢰나 대용량 도감 검색이 필요해 번거로움 [추론]",
+        "solution": "카메라로 동전을 촬영하면 AI가 국가·발행연도·희귀도·시세를 즉시 분석해 제공 [확인]",
+        "target_user": "동전 수집 취미를 가진 전 세계 20-60대 콜렉터 및 화폐 거래 종사자 [추론]",
+        "unique_point": "AI 이미지 인식 특화 + 수집 포트폴리오 관리 통합으로 감정-기록-시세 추적 흐름을 원스톱 제공 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "CoinSnap",
+          "PCGS CoinFacts",
+          "NGC Coin"
+        ],
+        "timing_reason": "모바일 AI 이미지 인식 정확도 급향상으로 전문가 수준의 동전 감정이 앱으로 가능해진 시점 [추론]",
+        "growth_potential": "글로벌 동전 수집 시장 꾸준한 성장세, AI 감정 정확도 개선 시 프리미엄 구독자 확보 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (무제한 감정·실시간 시세 추적·포트폴리오 관리) [추론]",
+        "pricing_suggestion": "월 4.99달러 / 연 29.99달러 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "AI 모델 학습 데이터셋 구축 포함 4-6개월 [추론]",
+        "estimated_cost": "700-1,200만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "TensorFlow Lite",
+          "Firebase ML Kit",
+          "Room DB"
+        ],
+        "key_features": [
+          "카메라 동전 스캔 및 AI 식별",
+          "국가·연도별 동전 DB",
+          "수집 포트폴리오",
+          "시세 추적 알림"
+        ],
+        "clone_tip": "동전 외 우표·지폐·뱃지 등 다른 콜렉터 니치에도 동일 AI 이미지 식별 메커닉 클론 확장 용이 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 3,
+        "competition": 4,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.3
+      },
+      "tags": [
+        "#B2C",
+        "#AI활용",
+        "#콜렉터",
+        "#글로벌",
+        "#이미지인식"
+      ],
+      "verdict": "AI 이미지 인식 적용 니치 콜렉터 앱 — 학습 데이터셋 품질이 핵심 진입장벽",
+      "country": "us",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "101d02eb9a716ad2611c66fd",
+      "name": "Wander Weather",
+      "developer": "Leapora Tech",
+      "category": "Weather and Travel",
+      "icon": "https://play-lh.googleusercontent.com/uAZUQzMvqRaMvMZ7VZVd71x-1iE6sBQSbwXg2f9oGQqasYT5Rebsc2O-1RtFA9sG8Kf3GRYeOcnhOhE_Egde",
+      "app_url": "https://play.google.com/store/apps/details?id=com.wanderweather.wanweforecast",
+      "idea_summary": "여행자 시선으로 재설계한 — 활동 맥락 여행 날씨 앱",
+      "analysis": {
+        "problem": "일반 날씨 앱은 현지 거주자 기준이라 여행지 활동 계획에 필요한 맥락 정보가 부족 [추론]",
+        "solution": "목적지 기반 날씨 조회, 활동별 적합도 점수, 여행지 날씨 비교 등 여행자 맞춤 정보를 제공 [확인]",
+        "target_user": "여행·아웃도어 활동을 즐기는 20-40대 여행자 및 디지털 노마드 [추론]",
+        "unique_point": "날씨 데이터를 여행 활동(하이킹·해수욕·관광)에 연결한 활동 적합도 UX가 범용 날씨 앱과 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "AccuWeather",
+          "Weather.com",
+          "Windy",
+          "Dark Sky"
+        ],
+        "timing_reason": "포스트 코로나 여행 붐과 개인화 여행 수요 증가로 여행 맥락 날씨 정보 니즈 급증 [추론]",
+        "growth_potential": "글로벌 여행 앱 시장 성장세에 편승, 여행 플랫폼과 제휴 시 B2B 수익 추가 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (고해상도 예보·무광고·오프라인 모드) [추론]",
+        "pricing_suggestion": "월 2.99달러 / 연 14.99달러 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "날씨 API 연동 및 활동 적합도 UX 설계 포함 2-4개월 [추론]",
+        "estimated_cost": "400-700만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "OpenWeatherMap API",
+          "Google Maps SDK",
+          "Jetpack Compose"
+        ],
+        "key_features": [
+          "목적지 날씨 조회",
+          "활동별 날씨 적합도 점수",
+          "여행지 날씨 비교",
+          "오프라인 예보 저장"
+        ],
+        "clone_tip": "OpenWeatherMap 무료 API로 MVP 구현 후 여행 활동 태그 연결이 핵심 차별화 — 아웃도어 특화 버전으로 클론 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#여행",
+        "#날씨",
+        "#글로벌"
+      ],
+      "verdict": "날씨 앱 레드오션에서 여행자 특화로 포지셔닝 성공 — 활동 맥락 UX가 생존 열쇠",
+      "country": "jp"
+    },
+    {
+      "rank": 3,
+      "source_id": "ee35e1bab82d7d75c61e53f3",
+      "name": "うさポ by クラシル - 歩数・移動・散歩でポイ活",
+      "developer": "Kurashiru, Inc.",
+      "category": "Walking Rewards",
+      "icon": "https://play-lh.googleusercontent.com/C_-OKwqDvZ7rGKChbBe_6tsJTWKEInLWZCXDQE9ctc-S54QO9Ko2_VXilvSs0YDkVixBYjUcSIoVGzcDtlsGeg",
+      "app_url": "https://play.google.com/store/apps/details?id=com.kurashiru.usapo",
+      "idea_summary": "걷기만 해도 포인트 적립 — 일본판 만보기 리워드 앱",
+      "analysis": {
+        "problem": "건강을 위해 걷고 싶지만 단순 만보기 앱만으로는 지속 동기부여가 어려움 [추론]",
+        "solution": "일일 걸음 수를 포인트로 전환해 쿠폰·상품으로 교환 가능한 보상 메커닉 제공 [확인]",
+        "target_user": "건강에 관심 있는 일본의 20-60대 직장인·주부 및 절약 지향 앱테크 사용자 [추론]",
+        "unique_point": "쿠리시루(생활 정보 미디어) 브랜드 신뢰도 기반 포인트 적립 + 쿠리시루 콘텐츠 연계 보상으로 생태계 확보 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "ALKOO",
+          "aruku&",
+          "Poney",
+          "Miles"
+        ],
+        "timing_reason": "건강 의식 고조 및 헬스케어 앱테크 트렌드로 걷기 보상 앱 수요 꾸준히 성장 [추론]",
+        "growth_potential": "일본 헬스케어·앱테크 시장 성숙, 광고주·브랜드 파트너십 확장 시 수익 고성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익 + 브랜드 파트너십 포인트 스폰서십 [추론]",
+        "pricing_suggestion": "앱 무료 + 광고 기반 수익, 프리미엄 광고 제거 월 300엔 옵션 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "걸음 추적·포인트 시스템·보상 연동 포함 3-5개월 [추론]",
+        "estimated_cost": "500-900만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Fit API",
+          "Firebase",
+          "AdMob"
+        ],
+        "key_features": [
+          "걸음 수 실시간 추적",
+          "포인트 적립 현황 대시보드",
+          "보상 쿠폰 교환소",
+          "일일 걷기 목표 설정"
+        ],
+        "clone_tip": "한국 버전 클론 시 카카오페이·네이버페이 포인트 연동으로 현지화 가능, 걷기 미션 게임화가 차별점 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7
+      },
+      "tags": [
+        "#B2C",
+        "#헬스케어",
+        "#리워드",
+        "#일본특화",
+        "#앱테크"
+      ],
+      "verdict": "입증된 비즈니스 모델 — 한국 버전 클론 시 포인트 생태계 연결 파트너십 확보가 성공 관건",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "source_id": "a520d1a5c5474f14d1ef4174",
+      "name": "캐치테이블",
+      "developer": "주식회사 와드",
+      "category": "Restaurant Reservations",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYumGtNVMGQl9Rq5nqFfViyY8KrZMvp3l9WnkNybm2ynjl4hmWRpLSEeh6sORThr-FlE7o0ZK1CZu5oq5b0ScxOe0_vLg",
+      "app_url": "https://play.google.com/store/apps/details?id=co.kr.catchtable.android.catchtable_app",
+      "idea_summary": "핫플 레스토랑 웨이팅·예약 원스톱 — 한국 미식 예약 플랫폼",
+      "analysis": {
+        "problem": "인기 레스토랑 예약·웨이팅 채널이 분산되어 원하는 식당을 편리하게 예약하기 어려움 [추론]",
+        "solution": "국내 주요 레스토랑의 예약·웨이팅·메뉴·가격을 단일 플랫폼에서 통합 제공 [확인]",
+        "target_user": "미식에 관심 있는 한국의 20-40대 직장인·커플·가족 외식 계획자 [추론]",
+        "unique_point": "파인다이닝부터 핫플 캐주얼까지 실시간 예약·웨이팅을 단일 앱으로 통합한 국내 레스토랑 예약 선도 플랫폼 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "네이버 예약",
+          "카카오 예약",
+          "식신",
+          "망고플레이트"
+        ],
+        "timing_reason": "외식 문화 고급화 및 MZ세대의 예약 문화 정착으로 레스토랑 예약 플랫폼 수요 급증 [추론]",
+        "growth_potential": "국내 외식 플랫폼 시장 성장세 지속, 프리미엄 다이닝 버티컬 강화로 수익성 개선 가능 [추론]"
+      },
+      "business": {
+        "monetization": "레스토랑 입점 월정액 SaaS + 예약 건당 수수료 + 프리미엄 노출 광고 [추론]",
+        "pricing_suggestion": "식당 측 월정액 SaaS + 예약 건당 수수료 혼합 모델 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "풀스택 플랫폼 구축 기준 6-12개월 [추론]",
+        "estimated_cost": "3,000-6,000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Spring Boot",
+          "PostgreSQL",
+          "Redis",
+          "Kafka"
+        ],
+        "key_features": [
+          "실시간 예약 및 웨이팅 등록",
+          "레스토랑 검색·필터링",
+          "리뷰 및 별점 시스템",
+          "예약 확정 푸시 알림"
+        ],
+        "clone_tip": "1인 개발보다 팀 프로젝트 적합 — 특정 도시·카테고리(예: 오마카세 전문) 버티컬로 MVP 범위 축소 필요 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#B2C",
+        "#O2O",
+        "#한국특화",
+        "#팀개발",
+        "#플랫폼"
+      ],
+      "verdict": "명확한 수익 모델과 큰 시장 — 네카라쿠배 경쟁으로 1인 진입은 버티컬 특화 필수",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "88deb3b6cce143797efd0778",
+      "name": "Moveira",
+      "developer": "Villasoft Solution",
+      "category": "Fitness and Lifestyle",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphai4o9zyRJDzYuoA97bixYbSKvib01to0yidxApa1mBibzVsDb9qluRqgSeKLvaL6lbpglyLx7wcOhjLzzX9ojna5dRAkM",
+      "app_url": "https://play.google.com/store/apps/details?id=com.moveira.cinema",
+      "idea_summary": "일상 움직임 전반을 라이프스타일 맥락으로 추적하는 웰니스앱",
+      "analysis": {
+        "problem": "운동 추적과 라이프스타일 관리 도구가 여러 앱에 분산되어 있어 통합 관리가 어려움 [추론]",
+        "solution": "움직임 활동 추적·운동 가이드·웰니스 정보를 하나의 앱으로 통합 제공 [추측]",
+        "target_user": "건강한 라이프스타일에 관심 있는 20-40대 피트니스 입문자 및 생활체육 사용자 [추측]",
+        "unique_point": "단순 운동 기록을 넘어 일상 움직임 전반을 라이프스타일 맥락에서 통합 추적하는 접근 [추측]"
+      },
+      "market": {
+        "competitors": [
+          "Samsung Health",
+          "Nike Training Club",
+          "Strava",
+          "FitBit 앱"
+        ],
+        "timing_reason": "웰니스·건강 의식 증가와 스마트워치 보급으로 운동+생활 통합 추적 수요 지속 증가 [추론]",
+        "growth_potential": "글로벌 피트니스 앱 시장 고성장세, 차별화된 무브먼트 포커스로 니치 확보 가능 [추측]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 (고급 운동 플랜·상세 분석·코칭) [추측]",
+        "pricing_suggestion": "월 4.99달러 / 연 29.99달러 프리미엄 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "센서 연동 및 운동 DB 구축 포함 4-6개월 [추론]",
+        "estimated_cost": "600-1,000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Fit API",
+          "Jetpack Compose",
+          "Firebase Analytics"
+        ],
+        "key_features": [
+          "일상 활동량 추적",
+          "운동 가이드 영상",
+          "웰니스 주간 통계",
+          "목표 설정 및 푸시 알림"
+        ],
+        "clone_tip": "Google Fit API로 기본 활동 추적 구현 후 특정 종목(러닝·수영·등산) 버티컬로 차별화하면 경쟁 회피 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.5
+      },
+      "tags": [
+        "#B2C",
+        "#피트니스",
+        "#웰니스",
+        "#라이프스타일",
+        "#글로벌"
+      ],
+      "verdict": "경쟁 과열 시장 — 무브먼트 특화 포지셔닝 가능성 있으나 대기업 경쟁 대비 명확한 차별화 필수",
+      "country": "us"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "오늘 선정 앱들은 초특화 니치(흡연구역 지도, 동전 AI 감정, 운전시험 코스)와 패시브 습관 형성(잠금화면 단어 학습, 걷기 리워드)이라는 두 축을 중심으로 한다. 1인 개발자가 대기업과 직접 경쟁하지 않고도 명확한 문제를 해결하는 버티컬 초특화 전략이 2026년 말에도 여전히 유효한 생존 접근임을 보여준다.",
+    "trend_details": [
+      "초특화 POI 지도 앱 부상: 범용 지도가 커버하지 않는 흡연구역·특정 편의시설 등 니치 POI를 전문으로 다루는 1인 개발 가능 앱 증가",
+      "패시브 학습·리워드 메커닉 확산: 별도 앱 실행 없이 잠금화면 활성화·걷기 등 일상 루틴에 무마찰로 녹아드는 보상·학습 경험 강세",
+      "AI 이미지 인식 콜렉터 앱 증가: 동전·우표·식물 등 오프라인 콜렉터 취미에 모바일 AI 이미지 인식을 접목한 감정·식별 앱 카테고리 성장",
+      "여행 맥락 날씨 정보 재포지셔닝: 단순 기상 정보를 넘어 여행 활동 적합도·목적지 비교 등 여행자 특화 맥락으로 날씨 앱을 재정의하는 시도 등장",
+      "미니멀 개인 기록 도구 꾸준한 수요: 복잡한 SNS형 대신 독서 기록·노트 등 클린한 개인 기록에 집중한 미니멀 앱이 고충성 사용자 니치를 형성"
+    ],
+    "hot_categories": [
+      "초니치 POI 지도",
+      "패시브 리워드·학습",
+      "AI 콜렉터 식별",
+      "여행 특화 도구",
+      "미니멀 기록 앱"
+    ],
+    "opportunity": "잠금화면·걷기 등 일상 루틴에 무마찰로 녹아드는 패시브 메커닉 앱과 AI 이미지 인식 기반 니치 콜렉터 식별 앱이 1인 개발자에게 가장 현실적인 기회 영역 — 대규모 플랫폼 없이도 명확한 타겟과 작은 MVP로 출시 및 검증 가능",
+    "action_item": "오늘의 액션: 잠금화면 패시브 학습 메커닉을 영어 외 다른 도메인(한자·주식 용어·코딩 개념·JLPT 단어)에 적용한 클론 MVP 기획 착수 — Apple WidgetKit Lock Screen 공식 튜토리얼 1개 완독 후 24시간 내 프로토타입 착수"
+  },
+  "data_status": {}
+}

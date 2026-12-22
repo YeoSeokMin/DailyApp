@@ -1,24 +1,62 @@
 {
-  "generatedAt": "2026-12-21T15:22:55.637Z",
+  "generatedAt": "2026-12-22T15:11:45.918Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
   },
   "risingCategories": [
     {
-      "category": "Music",
-      "currentCount": 5,
-      "previousCount": 2,
-      "changePercent": 150,
+      "category": "Lifestyle",
+      "currentCount": 9,
+      "previousCount": 3,
+      "changePercent": 200,
       "changeDirection": "up",
       "apps": [
-        "Suno - AI Music & Songs Maker",
-        "Cuatro Cassette",
-        "Band Session Note: 손글씨 악보앱",
-        "play_music_theory",
-        "GigClick: Metronome, Setlist"
+        "mote - 사진으로 그리는 그림일기",
+        "DuoFridge",
+        "해군PTSD알람",
+        "チャデポ - 充電と歩数でポイ活",
+        "타이트사주 - 무당·연애·신년운세·궁합·재회·운세",
+        "LottaPaws - Collection Tracker",
+        "WakeBox",
+        "Earlet - All-Day Watch Agent",
+        "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크"
+      ],
+      "avgScore": 7.266666666666666
+    },
+    {
+      "category": "Health & Medical",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰"
+      ],
+      "avgScore": 8
+    },
+    {
+      "category": "Safety",
+      "currentCount": 2,
+      "previousCount": 1,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "【警察庁推奨】詐欺対策 by NTTタウンページ",
+        "CrimeRadar by TownTalk"
       ],
       "avgScore": 7.4
+    },
+    {
+      "category": "Gaming",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "월드클래스 - 대표 PC방 필수 앱 & 게이머 플랫폼"
+      ],
+      "avgScore": 6.5
     },
     {
       "category": "Graphics & Design",
@@ -32,24 +70,6 @@
         "IMAGON"
       ],
       "avgScore": 6.8
-    },
-    {
-      "category": "Photo & Video",
-      "currentCount": 8,
-      "previousCount": 4,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "AI 영상 편집 다듬이와 자막이",
-        "구도캠: AI 사진구도 가이드",
-        "ねこびんせん - 猫の交換日記",
-        "GRKit - 리코 GR 필름 룩",
-        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-        "Flipcorder: 레트로 캠코더",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기"
-      ],
-      "avgScore": 7.3374999999999995
     },
     {
       "category": "Employment",
@@ -85,21 +105,9 @@
       "avgScore": 8.5
     },
     {
-      "category": "Artificial Intelligence",
-      "currentCount": 2,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "모두의 AI - 모아이",
-        "CoinScope: AI Identifier"
-      ],
-      "avgScore": 6.75
-    },
-    {
       "category": "Medical",
       "currentCount": 2,
-      "previousCount": 1,
+      "previousCount": 0,
       "changePercent": 100,
       "changeDirection": "up",
       "apps": [
@@ -209,33 +217,36 @@
       "avgScore": 7.5
     },
     {
-      "category": "News",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
+      "category": "Music",
+      "currentCount": 5,
+      "previousCount": 3,
+      "changePercent": 67,
       "changeDirection": "up",
       "apps": [
-        "현지뉴스"
+        "Deck-Man: Cassette Player",
+        "Suno - AI Music & Songs Maker",
+        "Cuatro Cassette",
+        "Band Session Note: 손글씨 악보앱",
+        "play_music_theory"
       ],
-      "avgScore": 6.5
+      "avgScore": 7.3
     },
     {
-      "category": "Lifestyle",
-      "currentCount": 8,
+      "category": "Photo & Video",
+      "currentCount": 7,
       "previousCount": 5,
-      "changePercent": 60,
+      "changePercent": 40,
       "changeDirection": "up",
       "apps": [
-        "DuoFridge",
-        "해군PTSD알람",
-        "チャデポ - 充電と歩数でポイ活",
-        "타이트사주 - 무당·연애·신년운세·궁합·재회·운세",
-        "LottaPaws - Collection Tracker",
-        "WakeBox",
-        "Earlet - All-Day Watch Agent",
-        "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크"
+        "AI 영상 편집 다듬이와 자막이",
+        "구도캠: AI 사진구도 가이드",
+        "ねこびんせん - 猫の交換日記",
+        "GRKit - 리코 GR 필름 룩",
+        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
+        "Flipcorder: 레트로 캠코더",
+        "tomatolayer - 레퍼런스 구도 카메라"
       ],
-      "avgScore": 7.2375
+      "avgScore": 7.357142857142856
     }
   ],
   "decliningCategories": [
@@ -246,11 +257,26 @@
       "changePercent": -25,
       "changeDirection": "down",
       "apps": [
+        "올웨이즈 - 올팜으로 키우는 신선 농작물",
         "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
-        "Koupon: Real Deals & Codes"
+        "dips(ディップス) – 値下げ通知・価格ドロップ追跡"
       ],
-      "avgScore": 6.8999999999999995
+      "avgScore": 7.3999999999999995
+    },
+    {
+      "category": "Utilities",
+      "currentCount": 5,
+      "previousCount": 7,
+      "changePercent": -29,
+      "changeDirection": "down",
+      "apps": [
+        "DuctWise HVAC Duct Calculator",
+        "Sumline: 테이프 계산기",
+        "build time - 毎分、組み上がる時計",
+        "Wingboard｜片手・左右・折りたたみキーボード",
+        "스피커 청소, 볼륨 부스터"
+      ],
+      "avgScore": 6.94
     },
     {
       "category": "Productivity",
@@ -268,44 +294,50 @@
       "avgScore": 8
     },
     {
-      "category": "Utilities",
-      "currentCount": 5,
-      "previousCount": 8,
-      "changePercent": -37,
-      "changeDirection": "down",
-      "apps": [
-        "Sumline: 테이프 계산기",
-        "build time - 毎分、組み上がる時計",
-        "Wingboard｜片手・左右・折りたたみキーボード",
-        "스피커 청소, 볼륨 부스터",
-        "애드제로: 광고 없이 쾌적한 웹"
-      ],
-      "avgScore": 6.840000000000001
-    },
-    {
-      "category": "Health and Fitness",
+      "category": "Finance",
       "currentCount": 1,
       "previousCount": 3,
       "changePercent": -67,
       "changeDirection": "down",
       "apps": [
-        "Health100"
+        "머니차곡 - 똑똑한 공유 가계부"
       ],
-      "avgScore": 6
-    },
-    {
-      "category": "Education",
-      "currentCount": 1,
-      "previousCount": 7,
-      "changePercent": -86,
-      "changeDirection": "down",
-      "apps": [
-        "BlankStudy: 빈칸 암기 공부"
-      ],
-      "avgScore": 7.5
+      "avgScore": 7.8
     }
   ],
   "stableCategories": [
+    {
+      "category": "Entertainment",
+      "currentCount": 11,
+      "previousCount": 10,
+      "changePercent": 10,
+      "changeDirection": "stable",
+      "apps": [
+        "huntnow(ハントナウ) - リアル鬼ごっこ",
+        "Defilade",
+        "Plotta: Chat in Comics",
+        "크랙 - 내가 주인공인 웹소설, AI 채팅",
+        "zeta: AI Chat, Story, Play",
+        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
+        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
+        "Untraced: Find the Suspect",
+        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
+        "FreeReels -인기 단편/한일 드라마, 역전극",
+        "DramaBox - 미니시리즈 스트리밍 플레이어"
+      ],
+      "avgScore": 7.28181818181818
+    },
+    {
+      "category": "Artificial Intelligence",
+      "currentCount": 1,
+      "previousCount": 1,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "모두의 AI - 모아이"
+      ],
+      "avgScore": 7
+    },
     {
       "category": "Transportation",
       "currentCount": 1,
@@ -316,56 +348,22 @@
         "K패스 모두의카드, 기후동행 교통비 가이드"
       ],
       "avgScore": 6.5
-    },
-    {
-      "category": "Finance",
-      "currentCount": 2,
-      "previousCount": 2,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "머니차곡 - 똑똑한 공유 가계부",
-        "금골디 - 내 주변 금은방 시세 비교&금매입 서비스"
-      ],
-      "avgScore": 7.65
-    },
-    {
-      "category": "Safety",
-      "currentCount": 1,
-      "previousCount": 1,
-      "changePercent": 0,
-      "changeDirection": "stable",
-      "apps": [
-        "CrimeRadar by TownTalk"
-      ],
-      "avgScore": 7.8
-    },
-    {
-      "category": "Entertainment",
-      "currentCount": 9,
-      "previousCount": 10,
-      "changePercent": -10,
-      "changeDirection": "stable",
-      "apps": [
-        "크랙 - 내가 주인공인 웹소설, AI 채팅",
-        "zeta: AI Chat, Story, Play",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "Untraced: Find the Suspect",
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "FreeReels -인기 단편/한일 드라마, 역전극",
-        "DramaBox - 미니시리즈 스트리밍 플레이어",
-        "Tiny Computers"
-      ],
-      "avgScore": 7.344444444444444
     }
   ],
   "hotKeywords": [
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 62,
+      "count": 61,
       "apps": [
+        "huntnow(ハントナウ) - リアル鬼ごっこ",
+        "mote - 사진으로 그리는 그림일기",
+        "Deck-Man: Cassette Player",
+        "Defilade",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "올웨이즈 - 올팜으로 키우는 신선 농작물",
+        "Plotta: Chat in Comics",
+        "【警察庁推奨】詐欺対策 by NTTタウンページ",
         "Haunted Copier",
         "Tactly: AI 키보드 & 답장",
         "AI 영상 편집 다듬이와 자막이",
@@ -417,23 +415,19 @@
         "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
         "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
         "FreeReels -인기 단편/한일 드라마, 역전극",
-        "DramaBox - 미니시리즈 스트리밍 플레이어",
-        "애드제로: 광고 없이 쾌적한 웹",
-        "Tiny Computers",
-        "BlankStudy: 빈칸 암기 공부",
-        "GigClick: Metronome, Setlist",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-        "현지뉴스",
-        "Health100",
-        "CoinScope: AI Identifier",
-        "Koupon: Real Deals & Codes"
+        "DramaBox - 미니시리즈 스트리밍 플레이어"
       ]
     },
     {
       "keyword": "1인개발가능",
       "category": "tag",
-      "count": 48,
+      "count": 46,
       "apps": [
+        "huntnow(ハントナウ) - リアル鬼ごっこ",
+        "mote - 사진으로 그리는 그림일기",
+        "DuctWise HVAC Duct Calculator",
+        "Deck-Man: Cassette Player",
+        "Plotta: Chat in Comics",
         "Haunted Copier",
         "Tactly: AI 키보드 & 답장",
         "AI 영상 편집 다듬이와 자막이",
@@ -473,14 +467,7 @@
         "tomatolayer - 레퍼런스 구도 카메라",
         "dips(ディップス) – 値下げ通知・価格ドロップ追跡",
         "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "스피커 청소, 볼륨 부스터",
-        "애드제로: 광고 없이 쾌적한 웹",
-        "Tiny Computers",
-        "BlankStudy: 빈칸 암기 공부",
-        "GigClick: Metronome, Setlist",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-        "현지뉴스",
-        "CoinScope: AI Identifier"
+        "스피커 청소, 볼륨 부스터"
       ]
     },
     {
@@ -488,6 +475,8 @@
       "category": "ai",
       "count": 15,
       "apps": [
+        "mote - 사진으로 그리는 그림일기",
+        "Plotta: Chat in Comics",
         "Tactly: AI 키보드 & 답장",
         "AI 영상 편집 다듬이와 자막이",
         "Suno - AI Music & Songs Maker",
@@ -499,16 +488,15 @@
         "모두의 AI - 모아이",
         "피클: 나만의 AI 에이전트",
         "타이트사주 - 무당·연애·신년운세·궁합·재회·운세",
-        "Earlet - All-Day Watch Agent",
-        "CoinScope: AI Identifier",
-        "Koupon: Real Deals & Codes"
+        "Earlet - All-Day Watch Agent"
       ]
     },
     {
       "keyword": "콘텐츠",
       "category": "creator",
-      "count": 9,
+      "count": 10,
       "apps": [
+        "Plotta: Chat in Comics",
         "AI 영상 편집 다듬이와 자막이",
         "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
         "Latent: Focus Timelapse",
@@ -532,28 +520,46 @@
       ]
     },
     {
-      "keyword": "커뮤니티",
-      "category": "social",
-      "count": 6,
-      "apps": [
-        "Haunted Copier",
-        "GRKit - 리코 GR 필름 룩",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "GigClick: Metronome, Setlist",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기",
-        "현지뉴스"
-      ]
-    },
-    {
       "keyword": "AR",
       "category": "ar_vr",
-      "count": 6,
+      "count": 5,
       "apps": [
         "Wingboard｜片手・左右・折りたたみキーボード",
         "CrimeRadar by TownTalk",
         "Hand Tracking: Magic Effects",
-        "Earlet - All-Day Watch Agent",
-        "애드제로: 광고 없이 쾌적한 웹"
+        "Earlet - All-Day Watch Agent"
+      ]
+    },
+    {
+      "keyword": "소셜",
+      "category": "social",
+      "count": 4,
+      "apps": [
+        "huntnow(ハントナウ) - リアル鬼ごっこ",
+        "ねこびんせん - 猫の交換日記",
+        "GoWish - Your Digital Wishlist"
+      ]
+    },
+    {
+      "keyword": "스트리밍",
+      "category": "creator",
+      "count": 4,
+      "apps": [
+        "Deck-Man: Cassette Player",
+        "Cuatro Cassette",
+        "FreeReels -인기 단편/한일 드라마, 역전극",
+        "DramaBox - 미니시리즈 스트리밍 플레이어"
+      ]
+    },
+    {
+      "keyword": "커뮤니티",
+      "category": "social",
+      "count": 4,
+      "apps": [
+        "월드클래스 - 대표 PC방 필수 앱 & 게이머 플랫폼",
+        "Haunted Copier",
+        "GRKit - 리코 GR 필름 룩",
+        "tomatolayer - 레퍼런스 구도 카메라"
       ]
     },
     {
@@ -568,17 +574,6 @@
       ]
     },
     {
-      "keyword": "영상",
-      "category": "creator",
-      "count": 4,
-      "apps": [
-        "AI 영상 편집 다듬이와 자막이",
-        "Latent: Focus Timelapse",
-        "Flipcorder: 레트로 캠코더",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기"
-      ]
-    },
-    {
       "keyword": "구독모델",
       "category": "tag",
       "count": 4,
@@ -590,42 +585,13 @@
       ]
     },
     {
-      "keyword": "크리에이터",
-      "category": "creator",
-      "count": 3,
-      "apps": [
-        "AI 영상 편집 다듬이와 자막이",
-        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기"
-      ]
-    },
-    {
-      "keyword": "크리에이터도구",
+      "keyword": "한국",
       "category": "tag",
       "count": 3,
       "apps": [
-        "AI 영상 편집 다듬이와 자막이",
-        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-        "ShutterFinder: 빛 깜빡임 · 플리커 측정기"
-      ]
-    },
-    {
-      "keyword": "소셜",
-      "category": "social",
-      "count": 3,
-      "apps": [
-        "ねこびんせん - 猫の交換日記",
-        "GoWish - Your Digital Wishlist"
-      ]
-    },
-    {
-      "keyword": "스트리밍",
-      "category": "creator",
-      "count": 3,
-      "apps": [
-        "Cuatro Cassette",
-        "FreeReels -인기 단편/한일 드라마, 역전극",
-        "DramaBox - 미니시리즈 스트리밍 플레이어"
+        "mote - 사진으로 그리는 그림일기",
+        "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+        "올웨이즈 - 올팜으로 키우는 신선 농작물"
       ]
     },
     {
@@ -633,9 +599,19 @@
       "category": "tag",
       "count": 3,
       "apps": [
+        "Deck-Man: Cassette Player",
         "Cuatro Cassette",
-        "Flipcorder: 레트로 캠코더",
-        "Tiny Computers"
+        "Flipcorder: 레트로 캠코더"
+      ]
+    },
+    {
+      "keyword": "영상",
+      "category": "creator",
+      "count": 3,
+      "apps": [
+        "AI 영상 편집 다듬이와 자막이",
+        "Latent: Focus Timelapse",
+        "Flipcorder: 레트로 캠코더"
       ]
     },
     {
@@ -659,32 +635,39 @@
       ]
     },
     {
-      "keyword": "유틸리티",
+      "keyword": "감성앱",
       "category": "tag",
-      "count": 3,
-      "apps": [
-        "Wingboard｜片手・左右・折りたたみキーボード",
-        "스피커 청소, 볼륨 부스터",
-        "애드제로: 광고 없이 쾌적한 웹"
-      ]
-    },
-    {
-      "keyword": "웰니스",
-      "category": "tag",
-      "count": 3,
-      "apps": [
-        "Instinct",
-        "WakeBox",
-        "Health100"
-      ]
-    },
-    {
-      "keyword": "협업",
-      "category": "productivity",
       "count": 2,
       "apps": [
-        "DuoFridge",
-        "머니차곡 - 똑똑한 공유 가계부"
+        "mote - 사진으로 그리는 그림일기",
+        "Deck-Man: Cassette Player"
+      ]
+    },
+    {
+      "keyword": "B2B",
+      "category": "tag",
+      "count": 2,
+      "apps": [
+        "DuctWise HVAC Duct Calculator",
+        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ"
+      ]
+    },
+    {
+      "keyword": "틈새시장",
+      "category": "tag",
+      "count": 2,
+      "apps": [
+        "DuctWise HVAC Duct Calculator",
+        "Defilade"
+      ]
+    },
+    {
+      "keyword": "게임",
+      "category": "tag",
+      "count": 2,
+      "apps": [
+        "Defilade",
+        "Untraced: Find the Suspect"
       ]
     }
   ],
@@ -694,36 +677,36 @@
         "count": 55,
         "percent": 79,
         "examples": [
-          "Tactly: AI 키보드 & 답장",
-          "Suno - AI Music & Songs Maker",
-          "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ"
+          "huntnow(ハントナウ) - リアル鬼ごっこ",
+          "mote - 사진으로 그리는 그림일기",
+          "DuctWise HVAC Duct Calculator"
         ]
       },
       "freemium": {
-        "count": 47,
-        "percent": 67,
+        "count": 51,
+        "percent": 73,
         "examples": [
-          "Haunted Copier",
-          "Tactly: AI 키보드 & 답장",
-          "AI 영상 편집 다듬이와 자막이"
+          "huntnow(ハントナウ) - リアル鬼ごっこ",
+          "mote - 사진으로 그리는 그림일기",
+          "Deck-Man: Cassette Player"
         ]
       },
       "subscription": {
-        "count": 43,
-        "percent": 61,
+        "count": 45,
+        "percent": 64,
         "examples": [
-          "Tactly: AI 키보드 & 답장",
-          "AI 영상 편집 다듬이와 자막이",
-          "DuoFridge"
+          "huntnow(ハントナウ) - リアル鬼ごっこ",
+          "mote - 사진으로 그리는 그림일기",
+          "DuctWise HVAC Duct Calculator"
         ]
       },
       "onetime": {
         "count": 33,
         "percent": 47,
         "examples": [
-          "Haunted Copier",
-          "Sumline: 테이프 계산기",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅"
+          "huntnow(ハントナウ) - リアル鬼ごっこ",
+          "DuctWise HVAC Duct Calculator",
+          "Deck-Man: Cassette Player"
         ]
       },
       "unknown": {
@@ -737,9 +720,9 @@
       "count": 55,
       "percent": 79,
       "examples": [
-        "Tactly: AI 키보드 & 답장",
-        "Suno - AI Music & Songs Maker",
-        "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ"
+        "huntnow(ハントナウ) - リアル鬼ごっこ",
+        "mote - 사진으로 그리는 그림일기",
+        "DuctWise HVAC Duct Calculator"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -748,14 +731,14 @@
     "trends": [
       {
         "tech": "ai",
-        "count": 16,
-        "percent": 23,
+        "count": 17,
+        "percent": 24,
         "apps": [
+          "mote - 사진으로 그리는 그림일기",
+          "Plotta: Chat in Comics",
+          "【警察庁推奨】詐欺対策 by NTTタウンページ",
           "Tactly: AI 키보드 & 답장",
-          "AI 영상 편집 다듬이와 자막이",
-          "Sumline: 테이프 계산기",
-          "Suno - AI Music & Songs Maker",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅"
+          "AI 영상 편집 다듬이와 자막이"
         ]
       },
       {
@@ -763,17 +746,17 @@
         "count": 12,
         "percent": 17,
         "apps": [
+          "Plotta: Chat in Comics",
           "AI 영상 편집 다듬이와 자막이",
           "GRKit - 리코 GR 필름 룩",
           "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-          "Latent: Focus Timelapse",
-          "듀얼샷 – 무음 듀얼 카메라 & 복붙"
+          "Latent: Focus Timelapse"
         ]
       },
       {
         "tech": "ar_vr",
-        "count": 9,
-        "percent": 13,
+        "count": 8,
+        "percent": 11,
         "apps": [
           "Tactly: AI 키보드 & 답장",
           "Wingboard｜片手・左右・折りたたみキーボード",
@@ -784,14 +767,14 @@
       },
       {
         "tech": "social",
-        "count": 9,
-        "percent": 13,
+        "count": 8,
+        "percent": 11,
         "apps": [
+          "huntnow(ハントナウ) - リアル鬼ごっこ",
+          "월드클래스 - 대표 PC방 필수 앱 & 게이머 플랫폼",
           "Haunted Copier",
           "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
-          "ねこびんせん - 猫の交換日記",
-          "GRKit - 리코 GR 필름 룩",
-          "GoWish - Your Digital Wishlist"
+          "ねこびんせん - 猫の交換日記"
         ]
       },
       {
@@ -808,12 +791,11 @@
       },
       {
         "tech": "subscription",
-        "count": 3,
-        "percent": 4,
+        "count": 2,
+        "percent": 3,
         "apps": [
           "머니차곡 - 똑똑한 공유 가계부",
-          "build time - 毎分、組み上がる時計",
-          "Koupon: Real Deals & Codes"
+          "build time - 毎分、組み上がる時計"
         ]
       },
       {
@@ -827,27 +809,27 @@
     ],
     "dominant": {
       "tech": "ai",
-      "count": 16,
-      "percent": 23,
+      "count": 17,
+      "percent": 24,
       "apps": [
+        "mote - 사진으로 그리는 그림일기",
+        "Plotta: Chat in Comics",
+        "【警察庁推奨】詐欺対策 by NTTタウンページ",
         "Tactly: AI 키보드 & 답장",
-        "AI 영상 편집 다듬이와 자막이",
-        "Sumline: 테이프 계산기",
-        "Suno - AI Music & Songs Maker",
-        "크랙 - 내가 주인공인 웹소설, AI 채팅"
+        "AI 영상 편집 다듬이와 자막이"
       ]
     },
     "emerging": [
       {
         "tech": "ai",
-        "count": 16,
-        "percent": 23,
+        "count": 17,
+        "percent": 24,
         "apps": [
+          "mote - 사진으로 그리는 그림일기",
+          "Plotta: Chat in Comics",
+          "【警察庁推奨】詐欺対策 by NTTタウンページ",
           "Tactly: AI 키보드 & 답장",
-          "AI 영상 편집 다듬이와 자막이",
-          "Sumline: 테이프 계산기",
-          "Suno - AI Music & Songs Maker",
-          "크랙 - 내가 주인공인 웹소설, AI 채팅"
+          "AI 영상 편집 다듬이와 자막이"
         ]
       },
       {
@@ -855,17 +837,17 @@
         "count": 12,
         "percent": 17,
         "apps": [
+          "Plotta: Chat in Comics",
           "AI 영상 편집 다듬이와 자막이",
           "GRKit - 리코 GR 필름 룩",
           "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-          "Latent: Focus Timelapse",
-          "듀얼샷 – 무음 듀얼 카메라 & 복붙"
+          "Latent: Focus Timelapse"
         ]
       },
       {
         "tech": "ar_vr",
-        "count": 9,
-        "percent": 13,
+        "count": 8,
+        "percent": 11,
         "apps": [
           "Tactly: AI 키보드 & 답장",
           "Wingboard｜片手・左右・折りたたみキーボード",
@@ -876,19 +858,40 @@
       },
       {
         "tech": "social",
-        "count": 9,
-        "percent": 13,
+        "count": 8,
+        "percent": 11,
         "apps": [
+          "huntnow(ハントナウ) - リアル鬼ごっこ",
+          "월드클래스 - 대표 PC방 필수 앱 & 게이머 플랫폼",
           "Haunted Copier",
           "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
-          "ねこびんせん - 猫の交換日記",
-          "GRKit - 리코 GR 필름 룩",
-          "GoWish - Your Digital Wishlist"
+          "ねこびんせん - 猫の交換日記"
         ]
       }
     ]
   },
   "opportunities": [
+    {
+      "type": "rising_category",
+      "title": "Health & Medical 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Health & Medical"
+    },
+    {
+      "type": "rising_category",
+      "title": "Safety 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Safety"
+    },
+    {
+      "type": "rising_category",
+      "title": "Gaming 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Gaming"
+    },
     {
       "type": "rising_category",
       "title": "Graphics & Design 카테고리 급부상",
@@ -916,13 +919,6 @@
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
       "category": "Games"
-    },
-    {
-      "type": "rising_category",
-      "title": "Artificial Intelligence 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Artificial Intelligence"
     },
     {
       "type": "rising_category",
@@ -995,35 +991,28 @@
       "category": "Augmented Reality"
     },
     {
-      "type": "rising_category",
-      "title": "News 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "News"
-    },
-    {
       "type": "tech_trend",
       "title": "AI 기능 통합 트렌드",
-      "description": "23%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "description": "24%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
       "confidence": "high",
       "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "Music, Photo & Video 카테고리가 150%, 100% 급등하며 크리에이터 도구 수요가 폭발적으로 증가하고 있습니다. AI 기능을 탑재한 앱이 전체의 23%를 차지하며 핵심 경쟁력으로 자리잡고 있고, 프리미엄·구독 모델 조합이 수익화의 주류가 되고 있습니다.",
+    "trend_summary": "Lifestyle 카테고리가 200% 급성장하며 가장 뜨거운 시장으로 부상했고, Health & Medical·Safety·Gaming 등 다수 카테고리가 동시에 100% 성장하며 시장 전반이 확장 국면에 있습니다. AI 기능 통합(24%)과 크리에이터 도구(17%)가 기술 트렌드를 주도하는 가운데, 1인개발 가능 태그(46회)가 B2C(61회) 다음으로 높아 인디 개발자 친화적 환경이 형성되고 있습니다.",
     "trend_details": [
-      "Music 카테고리 150% 급등: 5개 앱만 존재해 AI 기반 음악 제작·편집 도구 진입 여지가 큼",
-      "1인개발가능 태그가 48회로 B2C(62회) 다음으로 많아, 소규모 팀이 직접 타겟할 수 있는 시장 수요 명확",
-      "AR/VR 기술 트렌드 13%+Augmented Reality 카테고리 급등이 동시 발생, 창작·교육 분야 AR 앱 수요 가시화"
+      "Lifestyle 카테고리 200% 폭등 — 9개 앱이 동시 성장하며 단순 반짝 트렌드가 아닌 구조적 수요 증가 신호",
+      "AI 기능은 이미 24% 앱에 탑재됐지만 나머지 76% 카테고리는 AI 미적용 상태로, 먼저 AI를 입히는 쪽이 차별화 선점 가능",
+      "freemium(73%)·subscription(64%) 모델이 free(79%)와 공존하며 수익화 다각화가 표준이 되고 있음"
     ],
     "hot_categories": [
-      "Music",
-      "Photo & Video",
-      "Graphics & Design",
-      "Artificial Intelligence"
+      "Lifestyle",
+      "Health & Medical",
+      "Safety",
+      "Graphics & Design"
     ],
-    "opportunity": "AI + 음악/영상 편집 기능을 결합한 크리에이터 도구는 경쟁 앱 수가 적고 카테고리 성장률이 가장 높아 1인 개발자가 단기 집중으로 선점할 수 있는 최우선 기회 영역입니다.",
-    "action_item": "AI 오디오 편집(노이즈 제거·자동 믹싱) 또는 AI 쇼츠 편집 기능을 핵심으로 한 프리미엄 앱을 Music 또는 Photo & Video 카테고리로 출시하고, 프리+구독 모델로 수익화 구조를 설계하세요.",
-    "weekly_theme": "AI 크리에이터 도구"
+    "opportunity": "앱 수가 적으면서 100% 이상 급성장한 Health & Medical·Safety 카테고리에 AI 또는 AR 기능을 결합하면 경쟁이 낮은 블루오션 진입이 가능합니다.",
+    "action_item": "1인개발 가능한 Lifestyle 또는 Health 앱을 freemium 모델로 빠르게 출시하고, AI 기능 한 가지를 차별점으로 추가해 subscription 전환율을 높이는 MVP를 이번 주 안에 기획하세요.",
+    "weekly_theme": "AI 헬스 라이프스타일"
   }
 }
