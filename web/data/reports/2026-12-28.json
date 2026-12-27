@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-28",
+  "ios": [
+    {
+      "rank": 1,
+      "name": "Log to LUT",
+      "developer": "ilkyu choi",
+      "category": "Photo & Video",
+      "source_id": "2393513e436829d9b0bb071f",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/4d/de/8b4dde07-88f8-9b88-4996-e56b71d44477/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/log-to-lut/id6757588493",
+      "idea_summary": "로그 영상을 LUT 색보정 파일로 즉시 변환",
+      "analysis": {
+        "problem": "유튜버·영상 편집자가 카메라 로그 영상을 색보정할 때 고가 PC 소프트웨어나 복잡한 LUT 제작 과정에 의존해야 함 [추론]",
+        "solution": "모바일에서 로그 영상을 입력하면 최적화된 .cube LUT 파일을 자동 생성해 편집 워크플로를 단축 [추론]",
+        "target_user": "소니 S-Log·캐논 C-Log 카메라를 사용하는 1인 유튜버 및 영상 프리랜서 [추론]",
+        "unique_point": "모바일 단독으로 LUT 변환을 완결짓는 앱이 시장에 거의 없어 블루오션 포지셔닝 가능 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "LumaFusion",
+          "FCPX LUT 플러그인",
+          "DaVinci Resolve"
+        ],
+        "timing_reason": "미러리스 카메라 보급과 1인 미디어 급성장으로 모바일 색보정 보조 툴 수요 급증 [추론]",
+        "growth_potential": "숏폼 크리에이터 증가와 함께 모바일 영상 편집 보조 툴 시장 지속 성장 예상 [추론]"
+      },
+      "business": {
+        "monetization": "유료 앱 or 프리미엄 LUT 팩 IAP [추론]",
+        "pricing_suggestion": "기본 무료 + LUT 팩 IAP 1,900~4,900원, 프로 구독 월 2,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Core Image",
+          "Metal",
+          "AVFoundation"
+        ],
+        "key_features": [
+          "로그 영상 프로파일 분석",
+          "LUT 파일 생성(.cube)",
+          "미리보기 색보정 비교",
+          "외부 편집 앱 공유"
+        ],
+        "clone_tip": "Core Image LUT 적용과 .cube 파일 생성 로직이 핵심. 소니 S-Log2·S-Log3, 캐논 C-Log3 프로파일 수학 변환식을 먼저 확보해야 한다 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 3,
+        "competition": 4,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#크리에이터툴"
+      ],
+      "verdict": "영상 크리에이터 틈새 시장 정밀 공략한 유망 도구 앱",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "name": "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+      "developer": "Chungseok Kim",
+      "category": "Music",
+      "source_id": "6b592cd4de628f45ec107200",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/fe/1b/82fe1b94-b65b-3c77-9a09-edfeaae22cfd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/mai-drum-%EB%A7%88%EC%9D%B4%EB%93%9C%EB%9F%BC-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-%EB%93%9C%EB%9F%BC-%EC%95%85%EB%B3%B4-%EC%B1%84%EB%B3%B4/id6803006343",
+      "idea_summary": "드럼 악보 작성·채보·연습을 하나의 앱으로",
+      "analysis": {
+        "problem": "드러머가 드럼 악보를 작성하거나 채보할 때 PC 기반 DAW나 고가 범용 악보 소프트웨어에 의존 [추론]",
+        "solution": "모바일에서 드럼 전용 악보 편집, 오디오 채보, 연습 기능을 통합 제공해 PC 없이 완결 [추론]",
+        "target_user": "취미 드러머, 드럼 레슨 수강생, 커버 밴드 드러머 등 모바일 환경 선호 연주자 [추론]",
+        "unique_point": "드럼 악보 전용 UX 최적화로 MuseScore 등 범용 앱 대비 직관성 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "MuseScore",
+          "Notion 악보",
+          "DrumPerfect Pro"
+        ],
+        "timing_reason": "유튜브 드럼 커버 문화 확산과 홈레코딩 증가로 개인 드러머 커뮤니티 성장 중 [추론]",
+        "growth_potential": "드럼 전용 앱 카테고리 자체가 미성숙해 선점 효과 기대 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독 또는 일회성 유료 앱 [추론]",
+        "pricing_suggestion": "월 구독 3,900원 or 일회성 구매 9,900~14,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "4~7개월 [추론]",
+        "estimated_cost": "700~1500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Core Audio",
+          "AudioKit",
+          "MusicXML"
+        ],
+        "key_features": [
+          "드럼 전용 악보 편집기",
+          "MIDI 재생·미리듣기",
+          "오디오 채보 보조",
+          "템포 연습 모드"
+        ],
+        "clone_tip": "드럼 노트 렌더링에 커스텀 Canvas 엔진 필요. MusicXML 가져오기 지원 시 진입 장벽이 낮아지며, AudioKit으로 타격음 샘플 재생 엔진을 빠르게 구성할 수 있다 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 2,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 4,
+        "scalability": 3,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#음악"
+      ],
+      "verdict": "드럼 전용 악보 앱, 니치 시장 선점 가능성 충분",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "name": "Miles: Running Pet",
+      "developer": "Cadran Projects Limited",
+      "category": "Health & Fitness",
+      "source_id": "d51617c9f5ce9f9a90998445",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/95/05/2195059d-db80-0a52-a872-5388591423e8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/miles-running-pet/id6839811631",
+      "idea_summary": "달릴수록 함께 성장하는 가상 반려동물",
+      "analysis": {
+        "problem": "러닝 앱들이 거리·페이스 수치만 제공해 장기적 동기부여가 떨어지고 중도 포기율이 높음 [추론]",
+        "solution": "달리기 거리에 따라 가상 반려동물이 성장하는 게임화 메커니즘으로 운동 지속성을 감성적으로 강화 [추론]",
+        "target_user": "규칙적 운동 습관을 만들고 싶은 20~35세 MZ세대, 반려동물을 좋아하는 여성 [추론]",
+        "unique_point": "피트니스 트래킹과 버추얼 펫 양육을 결합한 독창적 접근으로 Zombies Run!과는 다른 감성 포지셔닝 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Nike Run Club",
+          "Strava",
+          "Zombies Run!",
+          "Pou"
+        ],
+        "timing_reason": "러닝 인구 급증과 게임화 웰니스 트렌드가 맞물리며 차별화된 러닝 앱 수요 증가 [추론]",
+        "growth_potential": "글로벌 러닝 앱 시장과 가상 펫 시장의 교차점으로 국가 무관 확장성 우수 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 펫 스킨·아이템 IAP, 월 구독 [추론]",
+        "pricing_suggestion": "기본 무료 + 펫 의상·아이템 IAP 1,000~3,900원, 프리미엄 월 2,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "5~8개월 [추론]",
+        "estimated_cost": "1000~2000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "HealthKit",
+          "SpriteKit",
+          "Firebase"
+        ],
+        "key_features": [
+          "GPS 러닝 트래킹",
+          "펫 성장 단계 시스템",
+          "펫 커스터마이징",
+          "주간 목표 미션"
+        ],
+        "clone_tip": "HealthKit으로 러닝 데이터 수집, SpriteKit으로 펫 애니메이션 구현. 펫 성장 단계를 5~7단계로 나눠 목표 설정감을 주는 것이 리텐션의 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#게임화",
+        "#피트니스"
+      ],
+      "verdict": "운동+펫 양육 결합, MZ 여성 타겟 강력한 리텐션 무기",
+      "country": "kr"
+    },
+    {
+      "rank": 4,
+      "name": "DOOD - 매일을 그림일기로",
+      "developer": "Far Far Away Co., Ltd.",
+      "category": "Lifestyle",
+      "source_id": "3939d5d83e343299a6e0fd68",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/6d/ce/d16dceb5-3a46-6eda-ba9c-c47dd9ad9834/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/dood-%EB%A7%A4%EC%9D%BC%EC%9D%84-%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0%EB%A1%9C/id6807305133",
+      "idea_summary": "글 대신 간단한 그림으로 쓰는 일기 앱",
+      "analysis": {
+        "problem": "일기 쓰기의 심리적 허들이 높아 지속하기 어렵고, 텍스트 작성을 부담스러워하는 사용자의 이탈률이 높음 [추론]",
+        "solution": "텍스트 대신 간단한 드로잉으로 하루를 기록하는 초저허들 일기 형식을 제공해 꾸준한 기록을 가능하게 함 [추론]",
+        "target_user": "다이어리를 갖고 싶지만 꾸준히 못하는 20~40대, 그림 그리기를 좋아하는 여성 [추론]",
+        "unique_point": "그림 일기라는 직관적이고 감성적인 포맷으로 텍스트 중심 일기 카테고리 내 뚜렷한 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Day One",
+          "Journey",
+          "Daylio",
+          "Grid Diary"
+        ],
+        "timing_reason": "디지털 웰니스와 자기표현 트렌드 확산으로 감성 일기 앱 수요 꾸준히 증가 [추론]",
+        "growth_potential": "한국 감성 앱 특유의 소셜 공유 문화와 결합하면 SNS 바이럴 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독(브러시·테마·클라우드 추가 제공) [추론]",
+        "pricing_suggestion": "무료 기본 + 프리미엄 월 2,900원 or 연 19,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "PencilKit",
+          "Core Data",
+          "CloudKit"
+        ],
+        "key_features": [
+          "캔버스 드로잉",
+          "날짜별 일기 저장",
+          "감정 태그",
+          "달력 뷰",
+          "iCloud 동기화"
+        ],
+        "clone_tip": "PencilKit으로 드로잉 엔진 빠르게 구현 가능. 핵심은 미니멀한 UX와 귀여운 디자인 — 개발보다 디자인 완성도가 성패를 가름 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#라이프스타일",
+        "#감성앱"
+      ],
+      "verdict": "그림 일기로 차별화된 감성 다이어리, 한국 시장 친화적",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "name": "공군 PTSD 알람",
+      "developer": "SANGSANGLYEOG",
+      "category": "Lifestyle",
+      "source_id": "c1eaa272ce6f1c3e2d8c4c55",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/9c/98/f89c9896-58b0-e820-8b77-8a0d46ea4608/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EA%B3%B5%EA%B5%B0-ptsd-%EC%95%8C%EB%9E%8C/id6812858705",
+      "idea_summary": "군 PTSD 증상 관리 및 일상 지원 알림 앱",
+      "analysis": {
+        "problem": "군 복무 중 또는 전역 후 PTSD를 겪는 군인·전역자가 일상에서 증상 관리와 자기점검 도구에 접근하기 어려움 [추론]",
+        "solution": "PTSD 증상 체크, 호흡 훈련, 접지 기법 등 근거 기반 대처 도구를 알림과 함께 제공해 일상 자기관리 지원 [추론]",
+        "target_user": "한국 공군 현역 및 전역 군인, PTSD 관련 정신건강 케어가 필요한 군 관계자 [추론]",
+        "unique_point": "군 특화 PTSD 관리 앱이라는 초세밀 니치로 실질적 경쟁자 사실상 전무 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "PTSD Coach (미국 VA)",
+          "Headspace",
+          "Calm"
+        ],
+        "timing_reason": "군 정신건강 인식 개선 기조와 공공기관 디지털 헬스 투자 증가로 도입 여건 형성 [추론]",
+        "growth_potential": "국방부·보훈처 협력 시 B2G 전환 가능, 복지 사업과 연계 여지 있음 [추론]"
+      },
+      "business": {
+        "monetization": "무료 공공서비스 또는 B2G 기관 라이선스 [추측]",
+        "pricing_suggestion": "개인 무료, 기관 단위 B2G 연간 계약 [추론]",
+        "revenue_potential": "하"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "300~700만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "UserNotifications",
+          "Core Data",
+          "HealthKit"
+        ],
+        "key_features": [
+          "증상 체크인 알림",
+          "호흡·명상 가이드",
+          "트리거 기록 일지",
+          "위기 대응 연락처"
+        ],
+        "clone_tip": "정신건강 앱 클론 시 근거 기반 프로토콜(CBT, 접지 기법) 콘텐츠 준비가 개발만큼 중요. UserNotifications로 리마인더 체계 구성이 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 2,
+        "competition": 5,
+        "profitability": 2,
+        "scalability": 2,
+        "overall": 7
+      },
+      "tags": [
+        "#틈새시장",
+        "#공공서비스",
+        "#정신건강",
+        "#B2G가능"
+      ],
+      "verdict": "군 PTSD 블루오션, B2G 전환 시 사회적 임팩트 창출",
+      "country": "kr"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "name": "피클: 나만의 AI 에이전트",
+      "developer": "Pickle, Inc.",
+      "category": "Artificial Intelligence",
+      "source_id": "54aaf679fbc77e392b56a6e7",
+      "icon": "https://play-lh.googleusercontent.com/e1xQjuYt0tGPtYMwiO_KKh8LMA03eb1lMY3wMREWooZ7UXgMLUXyHqcHJJFWEhHjsW5tmuQiiHQmBWF3PgmmAA",
+      "app_url": "https://play.google.com/store/apps/details?id=com.pickle.client",
+      "idea_summary": "일상 작업을 대신 처리하는 개인화 AI 에이전트",
+      "analysis": {
+        "problem": "AI 챗봇이 많지만 일상의 반복적 작업(예약, 검색, 요약)을 사용자 맥락에 맞게 자율 실행해주는 개인 에이전트가 부족 [추론]",
+        "solution": "사용자 취향과 루틴을 학습해 다양한 일상 작업을 자율적으로 수행하는 개인화 AI 에이전트 제공 [추론]",
+        "target_user": "생산성에 관심 많은 25~45세 직장인, 얼리어답터 테크 사용자 [추론]",
+        "unique_point": "단순 Q&A가 아닌 작업 실행 에이전트 형태로 AI 어시스턴트를 차별화 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Perplexity",
+          "ChatGPT",
+          "Google Assistant",
+          "Siri"
+        ],
+        "timing_reason": "LLM 에이전트 기술 성숙과 함께 개인화 AI 에이전트 시장이 2026년 폭발적 성장 국면 진입 [추론]",
+        "growth_potential": "AI 에이전트 플랫폼으로 확장 시 B2B 기회도 충분, 글로벌 시장 타겟 가능 [추론]"
+      },
+      "business": {
+        "monetization": "구독 기반 프리미엄 플랜 [추론]",
+        "pricing_suggestion": "무료 기본 + 프리미엄 월 $9.99~$19.99 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "6~12개월 [추론]",
+        "estimated_cost": "2000~5000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "LLM API",
+          "Firebase",
+          "Android Accessibility Service"
+        ],
+        "key_features": [
+          "자연어 작업 지시",
+          "앱 간 작업 자동화",
+          "사용자 컨텍스트 학습",
+          "작업 히스토리 관리"
+        ],
+        "clone_tip": "Android Accessibility Service 활용 시 앱 간 조작이 가능하나 플레이스토어 심사 주의. LLM API(Claude/GPT) + 작업 플로우 엔진 조합이 핵심 아키텍처 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8.5
+      },
+      "tags": [
+        "#AI에이전트",
+        "#B2C",
+        "#글로벌"
+      ],
+      "verdict": "2026 AI 에이전트 최전선, 기술 난이도 높으나 임팩트 최대",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "name": "Fahlo Animal Tracker",
+      "developer": "Fahlo",
+      "category": "Education",
+      "source_id": "37f324014e0a526f3ee21e58",
+      "icon": "https://play-lh.googleusercontent.com/HWPvFh2USuLfsbSPtjsa6itWM9B5ESV2eUyxuU9NhIgvmP9RwO3p9AMNasNOXY1tEFG4jmq622gKlaYyty7W9g",
+      "app_url": "https://play.google.com/store/apps/details?id=com.fahlo.fahlo",
+      "idea_summary": "실제 야생동물을 입양·추적하는 보전 연결 앱",
+      "analysis": {
+        "problem": "야생동물 보전에 관심 있는 일반인이 직접 참여할 방법을 찾기 어렵고 기부가 추상적으로 느껴짐 [추론]",
+        "solution": "실제 추적 장치를 단 야생동물을 '입양'해 실시간 위치와 생태를 앱에서 팔로우하며 보전 교육과 감정적 연결 제공 [추론]",
+        "target_user": "환경·동물 보전에 관심 있는 10~35세, 자녀에게 자연 교육을 원하는 부모 [추론]",
+        "unique_point": "실제 야생동물 GPS 데이터를 소비자 앱에 연결한 독창적 보전+엔터테인먼트 하이브리드 모델 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "WWF 앱",
+          "iNaturalist",
+          "Wildlife Tracker"
+        ],
+        "timing_reason": "ESG·탄소중립 관심 증가와 MZ세대의 가치소비 트렌드가 맞물린 최적 타이밍 [추론]",
+        "growth_potential": "굿즈 판매, 학교 단체 구독, NGO 파트너십 등 다각적 수익화 가능 [추론]"
+      },
+      "business": {
+        "monetization": "동물 입양 패키지 판매 + 연간 구독 [추론]",
+        "pricing_suggestion": "동물 입양 패키지 $20~$40 일회성 + 연간 $12 구독 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "6~10개월 [추론]",
+        "estimated_cost": "2000~4000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Google Maps API",
+          "Firebase",
+          "Retrofit"
+        ],
+        "key_features": [
+          "동물 실시간 위치 추적",
+          "동물 프로필 및 스토리",
+          "보전 기부 연동",
+          "교육 콘텐츠"
+        ],
+        "clone_tip": "핵심 가치는 기술이 아닌 야생동물 추적 데이터를 제공하는 NGO·보전단체와의 파트너십. 개발보다 콘텐츠·파트너 확보가 선행되어야 한다 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 5,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 8
+      },
+      "tags": [
+        "#임팩트비즈니스",
+        "#B2C",
+        "#글로벌",
+        "#교육"
+      ],
+      "verdict": "야생동물 입양 연결 독창 모델, ESG 트렌드와 완벽 정합",
+      "country": "us"
+    },
+    {
+      "rank": 3,
+      "name": "tonies",
+      "developer": "tonies GmbH",
+      "category": "Children's Entertainment",
+      "source_id": "e3cb2af0c105eaba872279fa",
+      "icon": "https://play-lh.googleusercontent.com/u5hEUmbAdCbMHaHCajnERPhppsogoFv8Fy9g45-ah2x93TnII0gdNuJL9sS95Nsu_xcvGOSImrcLc2HYOXF68RE",
+      "app_url": "https://play.google.com/store/apps/details?id=com.tonies.app",
+      "idea_summary": "어린이 오디오 플레이어 토니박스 전용 관리 앱",
+      "analysis": {
+        "problem": "자녀에게 화면 없이 오디오 콘텐츠를 제공하려는 부모가 콘텐츠 관리와 큐레이션에 불편을 겪음 [추론]",
+        "solution": "Toniebox 하드웨어와 연동해 콘텐츠 라이브러리 관리, 자녀 모니터링, 신규 토니 구매를 앱에서 통합 처리 [추론]",
+        "target_user": "3~8세 자녀를 둔 부모, 스크린 타임을 줄이고 싶은 가정 [추론]",
+        "unique_point": "화면 없는 어린이 오디오 하드웨어 생태계의 필수 컴패니언 앱으로 하드웨어 록인 효과 창출 [확인]"
+      },
+      "market": {
+        "competitors": [
+          "Amazon Echo Kids",
+          "Yoto Player",
+          "Lunii"
+        ],
+        "timing_reason": "스크린 타임 규제 강화와 화면 없는 어린이 미디어에 대한 부모 수요 증가 [추론]",
+        "growth_potential": "유럽 시장에서 검증된 모델, 아시아·북미 시장 확장 여지 존재 [추론]"
+      },
+      "business": {
+        "monetization": "하드웨어(액자·피규어) 판매 연동 + 디지털 콘텐츠 IAP [확인]",
+        "pricing_suggestion": "앱 무료, 토니 피규어 €15~€20, 디지털 콘텐츠 €8~€15 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "8~14개월(하드웨어 연동 포함) [추론]",
+        "estimated_cost": "5000만원 이상(하드웨어 생태계 구축 필요) [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Bluetooth LE",
+          "ExoPlayer",
+          "Firebase"
+        ],
+        "key_features": [
+          "하드웨어 BLE 연동",
+          "콘텐츠 라이브러리 관리",
+          "자녀 계정 관리",
+          "오디오 콘텐츠 스트리밍"
+        ],
+        "clone_tip": "하드웨어 없이 클론하려면 스마트폰을 플레이어로 활용하는 형태로 진입 가능. 핵심 장벽은 라이선스 콘텐츠 계약이며 IP 비용이 주요 변수 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 4,
+        "profitability": 5,
+        "scalability": 4,
+        "overall": 8
+      },
+      "tags": [
+        "#하드웨어연동",
+        "#B2C",
+        "#어린이",
+        "#유럽검증"
+      ],
+      "verdict": "하드웨어 록인 기반 어린이 오디오 생태계, 수익성 최상급",
+      "country": "us"
+    },
+    {
+      "rank": 4,
+      "name": "Deepstash: Smarter Every Day!",
+      "developer": "Smartheads",
+      "category": "Education",
+      "source_id": "a0fd789fb0583e3f1bf28e3a",
+      "icon": "https://play-lh.googleusercontent.com/uUnPmZr57trcfcHtxJkrxpbwIUeUNnx0Xl28HzVFl9dbAZN7gxV__Ws862LxtOrB5W9EFYevT4d_mvTDpt_W",
+      "app_url": "https://play.google.com/store/apps/details?id=com.deepstash",
+      "idea_summary": "책과 아티클의 핵심 아이디어만 모아 매일 성장",
+      "analysis": {
+        "problem": "바쁜 현대인이 양질의 지식을 꾸준히 습득하기 어렵고, 긴 아티클·책을 완독하는 데 시간이 부족 [추론]",
+        "solution": "책·아티클·팟캐스트의 핵심 아이디어를 카드 형식으로 큐레이션해 매일 짧게 소비 가능하도록 제공 [추론]",
+        "target_user": "자기계발에 관심 있는 25~45세 직장인, 지식 습득 습관을 만들고 싶은 사람 [추론]",
+        "unique_point": "단순 뉴스 요약이 아닌 아이디어 단위 큐레이션과 개인 지식 저장소 기능을 결합 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Blinkist",
+          "Readwise",
+          "Matter",
+          "Pocket"
+        ],
+        "timing_reason": "정보 과잉 시대에 큐레이션과 지식 압축 니즈가 꾸준히 증가 [추론]",
+        "growth_potential": "커뮤니티 기반 지식 공유 기능 강화 시 플랫폼으로 성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "구독 기반 프리미엄 플랜 [추론]",
+        "pricing_suggestion": "무료 기본(일일 3개) + 프리미엄 월 $7.99 or 연 $49.99 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "4~7개월 [추론]",
+        "estimated_cost": "1000~2000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Firebase",
+          "Room DB",
+          "Retrofit"
+        ],
+        "key_features": [
+          "아이디어 카드 피드",
+          "개인 북마크·노트",
+          "주제별 큐레이션",
+          "스트릭 시스템"
+        ],
+        "clone_tip": "콘텐츠 큐레이션 플랫폼의 핵심은 양질의 초기 콘텐츠 풀 확보. 사용자 생성 하이라이트 기능을 조기 도입해 커뮤니티 의존도를 높이면 차별화 가능 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 7.5
+      },
+      "tags": [
+        "#자기계발",
+        "#B2C",
+        "#글로벌",
+        "#구독"
+      ],
+      "verdict": "지식 압축 큐레이션, 글로벌 경쟁 치열하나 시장 자체는 대형",
+      "country": "us"
+    },
+    {
+      "rank": 5,
+      "name": "Frameo: Share to photo frames",
+      "developer": "Frameo",
+      "category": "Photo Sharing",
+      "source_id": "8eb8757ab68382effad9363a",
+      "icon": "https://play-lh.googleusercontent.com/VJ8gFwfgqLISkZIuwYh8THmO7N3bq3eAwrXhynaXVWoNUwZnp6EMA1E_D8yzn8jXK18pMucQAxZee3G2D6U0baM",
+      "app_url": "https://play.google.com/store/apps/details?id=net.frameo.app",
+      "idea_summary": "스마트폰에서 디지털 액자로 사진을 즉시 전송",
+      "analysis": {
+        "problem": "가족 구성원이 각자의 스마트폰 사진을 거실 디지털 액자에 쉽게 공유할 방법이 없고 설정이 복잡 [추론]",
+        "solution": "앱에서 사진을 선택하면 Wi-Fi 연결된 Frameo 액자로 즉시 전송, 가족 초대로 여러 명이 함께 공유 가능 [추론]",
+        "target_user": "디지털 액자를 소유하거나 선물하려는 30~60대, 조부모에게 손자녀 사진을 보내려는 가족 [추론]",
+        "unique_point": "앱-하드웨어 생태계 완결성과 초간단 초대 UX로 가족 연결 감성 커뮤니케이션 도구 포지셔닝 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Aura Frames",
+          "Nixplay",
+          "Amazon Echo Show"
+        ],
+        "timing_reason": "디지털 액자 하드웨어 대중화와 고령층 디지털화로 가족 공유 앱 수요 증가 [추론]",
+        "growth_potential": "액자 판매와 앱 생태계 확장으로 하드웨어+소프트웨어 복합 성장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "하드웨어(호환 액자) 판매 + 앱 무료 제공 [확인]",
+        "pricing_suggestion": "앱 무료, Frameo 호환 액자 $80~$200 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "5~8개월 [추론]",
+        "estimated_cost": "1000~2500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "WebSocket",
+          "Firebase",
+          "Glide"
+        ],
+        "key_features": [
+          "사진 무선 전송",
+          "가족 초대 공유",
+          "슬라이드쇼 설정",
+          "푸시 알림"
+        ],
+        "clone_tip": "Frameo 호환 프레임웨어는 오픈소스 기반. 소프트웨어만 먼저 출시하고 서드파티 호환 액자와 연동하는 접근 가능. 가족 초대 플로우의 UX 단순화가 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 4,
+        "scalability": 4,
+        "overall": 7.8
+      },
+      "tags": [
+        "#하드웨어연동",
+        "#B2C",
+        "#가족",
+        "#유럽검증"
+      ],
+      "verdict": "가족 연결 감성 앱, 디지털 액자 생태계 확장과 함께 성장",
+      "country": "us"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "오늘 선정 앱들은 AI 에이전트·게임화 웰니스·하드웨어 연동 소프트웨어 세 축으로 수렴한다. 초세밀 니치(군 PTSD, 드럼 악보)와 글로벌 플랫폼(AI 에이전트, 야생동물 추적)의 양극화 전략이 동시에 유효한 시장임을 확인할 수 있다.",
+    "trend_details": [
+      "개인화 AI 에이전트가 단순 챗봇을 넘어 작업 실행형으로 진화 중 — Pickle이 대표 사례 [추론]",
+      "러닝·운동에 가상 펫 게임화를 결합한 피트니스 앱이 리텐션 무기로 부상 [추론]",
+      "화면 없는 어린이 미디어(tonies·Frameo 등 하드웨어 연동)가 스크린 타임 규제와 맞물려 성장 [추론]",
+      "야생동물·환경 보전을 감성적 경험으로 연결하는 임팩트 비즈니스 모델 확산 [추론]",
+      "초세밀 직군·취미 특화 앱(군인 PTSD, 드러머)이 범용 앱 대비 블루오션 포지셔닝에 성공 [추론]"
+    ],
+    "hot_categories": [
+      "AI 에이전트",
+      "게임화 피트니스",
+      "하드웨어 연동 앱",
+      "임팩트 비즈니스",
+      "니치 크리에이터 툴"
+    ],
+    "opportunity": "2026년 말 현재 AI 에이전트 기술이 성숙하면서 '특정 직군·취미에 특화된 AI 에이전트' 앱이 공백 상태. 드러머용 AI 채보 에이전트, 군인용 AI 멘탈헬스 코치처럼 니치 에이전트와 버티컬 커뮤니티를 결합한 형태가 가장 유망하다 [추론]",
+    "action_item": "러닝 앱이나 피트니스 앱을 개발 중이라면 오늘 Miles의 핵심 루프(운동 → 펫 성장 → 목표 달성 → 공유)를 분석하고, 본인 앱의 리텐션 메커니즘에 게임화 요소 1개를 추가할 수 있는지 검토하라 [추론]"
+  },
+  "data_status": {}
+}
