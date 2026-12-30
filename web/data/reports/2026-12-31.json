@@ -1,0 +1,704 @@
+{
+  "date": "2026-12-31",
+  "ios": [
+    {
+      "rank": 1,
+      "source_id": "768cdf1a46d49e13487b3b25",
+      "name": "새찍도감: 찍으면 채워지는 새 도감",
+      "developer": "HAEUN LEE",
+      "category": "Reference",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/56/e4/c956e4d0-04cd-4a38-4d7d-b9f78c385ed0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EC%83%88%EC%B0%8D%EB%8F%84%EA%B0%90-%EC%B0%8D%EC%9C%BC%EB%A9%B4-%EC%B1%84%EC%9B%8C%EC%A7%80%EB%8A%94-%EC%83%88-%EB%8F%84%EA%B0%90/id6822205220",
+      "idea_summary": "사진 찍어 채우는 나만의 새 도감",
+      "analysis": {
+        "problem": "탐조 입문자가 직접 목격한 새를 기록·분류할 개인화 도구가 없음 [추론]",
+        "solution": "카메라로 새를 찍으면 AI가 종을 식별하고 나만의 도감에 자동 추가 [추론]",
+        "target_user": "탐조 취미를 가진 20~50대, 자연·생태 관심 국내외 사용자 [추론]",
+        "unique_point": "단순 식별이 아닌 '내가 찍은 새'로만 채워지는 개인 컬렉션 도감 형태 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Merlin Bird ID",
+          "iNaturalist",
+          "eBird"
+        ],
+        "timing_reason": "자연 탐방 취미 인구 증가, 모바일 AI 비전 성능 향상으로 식별 정확도 개선 [추론]",
+        "growth_potential": "도감 완성 욕구(컬렉션 심리) 활용, 커뮤니티·탐조 지도 기능 추가 시 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 구독(고급 종 정보, 무제한 도감) 또는 IAP [추론]",
+        "pricing_suggestion": "기본 무료 + 월 2,900~4,900원 프리미엄 구독 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1,000만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Core ML / Vision Framework",
+          "Firebase",
+          "iNaturalist API"
+        ],
+        "key_features": [
+          "AI 조류 식별 카메라",
+          "개인 도감 생성",
+          "탐조 위치 기록",
+          "종 정보 DB"
+        ],
+        "clone_tip": "iNaturalist API나 Birds of the World DB를 활용하면 종 데이터 구축 비용 절감 가능; 컬렉션 완성도 UI가 리텐션 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 4,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.5
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#자연생태",
+        "#AI비전",
+        "#컬렉션"
+      ],
+      "verdict": "컬렉션 심리+AI 식별 결합, 탐조 입문 시장 공략에 적합",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "bdbaf06609f705039ef052d6",
+      "name": "노그미: AI 녹음 노트",
+      "developer": "You Dohyuk",
+      "category": "Productivity",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/8f/1d/4f8f1db8-6391-810d-0134-e769a034399b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/%EB%85%B8%EA%B7%B8%EB%AF%B8-ai-%EB%85%B9%EC%9D%8C-%EB%85%B8%ED%8A%B8/id6775334158",
+      "idea_summary": "AI가 녹음을 자동으로 정리된 노트로 변환",
+      "analysis": {
+        "problem": "회의·강의 중 모든 내용을 수기로 받아적는 것은 비효율적이고 누락이 발생 [확인]",
+        "solution": "녹음 후 AI STT+요약으로 구조화된 노트를 자동 생성 [추론]",
+        "target_user": "회의가 잦은 직장인, 강의 필기 부담을 줄이려는 대학생, 20~40대 [추론]",
+        "unique_point": "한국어 최적화 AI 노트 정리, 인디 개발자 1인이 운영하는 가벼운 UX [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Otter.ai",
+          "Clova Note (Naver)",
+          "Fireflies.ai",
+          "Notion AI"
+        ],
+        "timing_reason": "LLM 기반 요약 품질 급향상, 한국어 STT 정확도 대폭 개선 [추론]",
+        "growth_potential": "B2B 팀 플랜 확장 가능, 회의록 자동화 수요 지속 증가 추세 [추론]"
+      },
+      "business": {
+        "monetization": "월정액 구독 — 무료 플랜 녹음 시간 제한, 유료 무제한 [추론]",
+        "pricing_suggestion": "월 4,900~9,900원 구독, 연간 구독 할인 제공 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1,500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "OpenAI Whisper API",
+          "GPT-4o API",
+          "Firebase"
+        ],
+        "key_features": [
+          "고품질 STT 녹음",
+          "AI 요약/구조화",
+          "키워드 추출",
+          "노트 편집 및 내보내기"
+        ],
+        "clone_tip": "Whisper + GPT-4o 조합으로 빠른 MVP 구축 가능; 한국어 프롬프트 최적화와 UI 간결함이 대형 경쟁사 대비 차별점 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 5,
+        "scalability": 5,
+        "overall": 8.2
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#B2B가능",
+        "#AI",
+        "#생산성"
+      ],
+      "verdict": "경쟁 치열하나 한국어 특화+구독 수익성 높아 추천",
+      "country": "kr"
+    },
+    {
+      "rank": 3,
+      "source_id": "8fee60f4afe787f1e092546f",
+      "name": "ルビかけ：ふりがなカメラ",
+      "developer": "Ryo Tsudukihashi",
+      "category": "Reference",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/0b/f6/780bf631-2b91-149c-6f77-87671b7f2ac4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/%E3%83%AB%E3%83%93%E3%81%8B%E3%81%91-%E3%81%B5%E3%82%8A%E3%81%8C%E3%81%AA%E3%82%AB%E3%83%A1%E3%83%A9/id6845290315",
+      "idea_summary": "카메라로 찍으면 한자에 후리가나 즉시 오버레이",
+      "analysis": {
+        "problem": "일본어 학습자가 현실 속 한자(간판, 메뉴, 책)를 읽지 못하는 불편 [확인]",
+        "solution": "카메라로 텍스트를 인식하고 한자 위에 후리가나(읽기)를 실시간으로 오버레이 표시 [추론]",
+        "target_user": "일본어 학습 중급 이하 외국인, 일본 여행자, 한자 보조가 필요한 아동 [추론]",
+        "unique_point": "번역이 아닌 '읽기 보조'에 집중한 명확한 니치 포지셔닝 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Google Lens",
+          "Yomiwa",
+          "Japanese OCR apps"
+        ],
+        "timing_reason": "일본 방문 외국인 연간 최대치 경신 추세, 글로벌 일본어 학습 열풍 지속 [추론]",
+        "growth_potential": "일본어 학습 앱 시장과 연동 확장, 어린이 교육용 버전으로 분화 가능 [추론]"
+      },
+      "business": {
+        "monetization": "1회 유료 구매 또는 구독 — 무료 OCR 횟수 제한, 유료 무제한 [추론]",
+        "pricing_suggestion": "월 300~500엔 구독 또는 ₩4,900 1회 구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~4개월 [추론]",
+        "estimated_cost": "300~700만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "Vision Framework (Apple OCR)",
+          "MeCab",
+          "KanjiDic2 API"
+        ],
+        "key_features": [
+          "실시간 카메라 OCR",
+          "후리가나 오버레이",
+          "단어 의미 조회",
+          "학습 단어 저장"
+        ],
+        "clone_tip": "Apple Vision Framework OCR + KanjiDic2 오픈소스 DB로 저비용 구축 가능; 오버레이 렌더링 정확도가 UX 핵심 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 5,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#언어학습",
+        "#일본시장",
+        "#AI비전"
+      ],
+      "verdict": "명확한 니즈와 니치 포지셔닝, 일본 여행자 타겟 틈새 공략 가능",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "source_id": "d49e137f6719b6d8bd5ef983",
+      "name": "GigClick: Metronome, Setlist",
+      "developer": "MATTHEW PETER WHIMP",
+      "category": "Music",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/46/7c/ec467c76-954d-4c29-524d-36e27b52397f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/kr/app/gigclick-metronome-setlist/id6816793607",
+      "idea_summary": "공연 셋리스트와 메트로놈을 하나로 통합",
+      "analysis": {
+        "problem": "라이브 연주자가 셋리스트 관리와 템포 유지를 별개 도구로 해야 하는 불편 [추론]",
+        "solution": "셋리스트 순서에 따라 BPM이 자동 전환되는 통합 공연 보조 앱 [추론]",
+        "target_user": "밴드 뮤지션, 솔로 공연자, 세션 연주자 등 라이브 연주가 [추론]",
+        "unique_point": "셋리스트 전환 시 메트로놈 BPM 자동 연동이라는 단일 기능 집중 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Setlist Helper",
+          "OnSong",
+          "GigBaby",
+          "Metronome+"
+        ],
+        "timing_reason": "코로나 이후 라이브 공연 완전 회복, 인디 뮤지션 수 증가 [추론]",
+        "growth_potential": "유료 앱으로 소규모 충성 유저 기반 구축, Band 관리 기능 추가 시 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "1회 유료 구매 또는 프로 기능 IAP [추론]",
+        "pricing_suggestion": "기본 무료 + ₩4,900~9,900 프로 버전 1회 구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "200~500만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "AVFoundation",
+          "Core Data",
+          "AudioKit"
+        ],
+        "key_features": [
+          "커스텀 메트로놈 엔진",
+          "셋리스트 관리",
+          "곡별 BPM 저장",
+          "공연 모드(화면 항상 켜짐)"
+        ],
+        "clone_tip": "AVFoundation으로 정밀 타이밍 메트로놈 구현이 핵심 기술; Core Data 셋리스트 연동은 비교적 간단 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 4,
+        "timing": 3,
+        "tech_difficulty": 4,
+        "market_size": 3,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 2,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#뮤지션",
+        "#틈새시장"
+      ],
+      "verdict": "니치하지만 명확한 Pain Point, 1인 개발 최적 소재",
+      "country": "kr"
+    },
+    {
+      "rank": 5,
+      "source_id": "7a55634954e49628a08b58bb",
+      "name": "NISHIKI TIMEFLOW",
+      "developer": "Tomoki Shiozawa",
+      "category": "Productivity",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/a7/b1/84a7b13f-1b18-a69d-e0bc-517ec0ac7750/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_url": "https://apps.apple.com/jp/app/nishiki-timeflow/id6844859523",
+      "idea_summary": "흐름(Flow) 기반으로 하루 시간을 시각화하는 플래너",
+      "analysis": {
+        "problem": "일반 캘린더는 시간의 흐름과 집중도를 직관적으로 보여주지 못함 [추론]",
+        "solution": "시간 블록을 흐름 형태로 시각화해 하루 일과를 직관적으로 계획 [추론]",
+        "target_user": "생산성에 관심 많은 20~30대, 타임블로킹 선호 사용자 [추론]",
+        "unique_point": "일본 미적 감각(錦 문양)을 접목한 독특한 비주얼 UI로 차별화 [추측]"
+      },
+      "market": {
+        "competitors": [
+          "Structured",
+          "Sunsama",
+          "Tiimo",
+          "TimeBloc"
+        ],
+        "timing_reason": "타임블로킹·딥워크 방법론 대중화, 생산성 앱 프리미엄화 추세 지속 [추론]",
+        "growth_potential": "독특한 비주얼로 SNS 바이럴 가능성, 생산성 앱 커뮤니티 공략 여지 있음 [추론]"
+      },
+      "business": {
+        "monetization": "1회 프리미엄 구매 또는 구독 [추론]",
+        "pricing_suggestion": "월 300~500엔 구독 또는 ₩3,900 1회 구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "300~800만원 [추론]",
+        "tech_stack": [
+          "Swift",
+          "SwiftUI",
+          "Core Data",
+          "WidgetKit"
+        ],
+        "key_features": [
+          "흐름형 타임라인 UI",
+          "시간 블록 추가 및 편집",
+          "오늘 플로우 뷰",
+          "홈 위젯 지원"
+        ],
+        "clone_tip": "SwiftUI 커스텀 Shape 드로잉으로 흐름형 UI 구현 가능; 차별화는 비주얼 완성도와 애니메이션에 달려 있음 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 4,
+        "tech_difficulty": 3,
+        "market_size": 4,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 7
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#생산성",
+        "#일본앱",
+        "#타임블로킹"
+      ],
+      "verdict": "독특한 비주얼 플래너, 생산성 앱 팬덤 SNS 바이럴 가능성 보유",
+      "country": "jp"
+    }
+  ],
+  "android": [
+    {
+      "rank": 1,
+      "source_id": "8f256dc51dabb0d08d78d4f9",
+      "name": "Tapit - AI 게임 만들기",
+      "developer": "VoyagerX",
+      "category": "Games",
+      "icon": "https://play-lh.googleusercontent.com/ISZg-iW4DzMDM-PGfL7lh6WIjvZAOWfFik449YNWvKZHPWE0Klo_CUGOLJhQ2P3SxgNv5znAiiXsJL0B0LFYkQ",
+      "app_url": "https://play.google.com/store/apps/details?id=com.voyagerx.tapit",
+      "idea_summary": "AI 대화로 나만의 게임을 즉시 만들고 공유",
+      "analysis": {
+        "problem": "게임 개발은 전문 지식이 필요해 일반인이 아이디어를 직접 구현할 수 없음 [확인]",
+        "solution": "대화형 AI로 게임 로직을 자동 생성, 비개발자도 게임 제작 및 공유 가능 [추론]",
+        "target_user": "게임 아이디어는 있지만 개발 능력이 없는 10~30대 크리에이터 [추론]",
+        "unique_point": "프롬프트 → 플레이 가능한 게임으로의 즉시 변환이라는 혁신적 접근 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Roblox Studio",
+          "GDevelop",
+          "GameMaker",
+          "Buildbox"
+        ],
+        "timing_reason": "LLM 코드 생성 능력 급향상, 노코드 크리에이터 경제 성장 본격화 [추론]",
+        "growth_potential": "게임 공유 플랫폼으로 성장 시 네트워크 효과 기대, UGC 생태계 구축 가능 [추론]"
+      },
+      "business": {
+        "monetization": "게임 제작 프리미엄 기능 구독, 플랫폼 내 게임 거래 수수료 [추론]",
+        "pricing_suggestion": "기본 무료(제한된 게임 생성 횟수) + 월 9,900원 프로 플랜 [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "6~12개월 (LLM 통합 포함) [추론]",
+        "estimated_cost": "2,000~5,000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "GPT-4o API",
+          "Unity WebGL",
+          "Firebase"
+        ],
+        "key_features": [
+          "AI 게임 생성",
+          "게임 공유 및 플레이",
+          "템플릿 라이브러리",
+          "소셜 피드"
+        ],
+        "clone_tip": "완전 복제는 어렵지만 특정 장르(퍼즐, 퀴즈) 한정 AI 게임 생성기로 MVP 범위 축소 추천 [추론]"
+      },
+      "scores": {
+        "novelty": 5,
+        "necessity": 4,
+        "timing": 5,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 4,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 8.8
+      },
+      "tags": [
+        "#AI",
+        "#게임",
+        "#UGC",
+        "#크리에이터이코노미",
+        "#B2C"
+      ],
+      "verdict": "AI 게임 생성의 선구자, 플랫폼화 성공 시 폭발적 잠재력",
+      "country": "kr",
+      "deep_report_id": null
+    },
+    {
+      "rank": 2,
+      "source_id": "bff6007e5e653aae4dc3af63",
+      "name": "Artmate: Drawing Together",
+      "developer": "Braly JSC",
+      "category": "Creativity",
+      "icon": "https://play-lh.googleusercontent.com/Aiv5oidu7PNhIyL8rzIAIBDgRVDCrAiBiH7_el9jbGIGGKVYxz4kSTRMGWtcGz3kYcjme0Wtky0E-y8PpWQM",
+      "app_url": "https://play.google.com/store/apps/details?id=com.trace.art.draw.drawing.paint",
+      "idea_summary": "실시간으로 함께 그리는 협업 드로잉 앱",
+      "analysis": {
+        "problem": "디지털 드로잉은 혼자 하는 활동으로 인식, 실시간 협업 창작 도구가 모바일에 부족 [추론]",
+        "solution": "여러 사람이 동시에 같은 캔버스에서 그림을 그리고 공유하는 실시간 협업 플랫폼 [추론]",
+        "target_user": "디지털 아트 취미 가진 10~30대, 친구·연인과 함께 창작을 원하는 사용자 [추론]",
+        "unique_point": "Figma의 실시간 협업 개념을 모바일 드로잉 앱에 적용한 소셜 창작 경험 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Sketchbook",
+          "Procreate Pocket",
+          "Adobe Fresco",
+          "ibis Paint X"
+        ],
+        "timing_reason": "원격·비대면 문화 정착, 소셜 창작 활동 및 커플·친구 간 콘텐츠 공유 수요 증가 [추론]",
+        "growth_potential": "커플·친구 대상 소셜 기능 강화 시 차별화 가능, 아트 커뮤니티 플랫폼으로 확장 가능 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 브러시 및 캔버스 IAP, 구독(광고 제거 및 고급 기능 포함) [추론]",
+        "pricing_suggestion": "기본 무료 + 월 2,900원 프리미엄 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "4~7개월 [추론]",
+        "estimated_cost": "700~1,500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "WebSocket (실시간 동기화)",
+          "Firebase Realtime DB",
+          "Canvas API"
+        ],
+        "key_features": [
+          "실시간 협업 캔버스",
+          "다양한 브러시 도구",
+          "레이어 관리",
+          "작품 갤러리 공유"
+        ],
+        "clone_tip": "WebSocket 기반 실시간 캔버스 동기화가 핵심 기술; OT(Operational Transformation) 알고리즘으로 충돌 처리 필요 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 2,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 7.2
+      },
+      "tags": [
+        "#B2C",
+        "#창작",
+        "#협업",
+        "#소셜",
+        "#베트남개발사"
+      ],
+      "verdict": "협업 드로잉이라는 차별점, 소셜 기능 강화로 성장 가능",
+      "country": "us"
+    },
+    {
+      "rank": 3,
+      "source_id": "1fca35d5fb6a083c33781efd",
+      "name": "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
+      "developer": "GameBit Studio",
+      "category": "Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYL8UKVr8c9bvqy60Oy6cg0w3l0xFoUzB3cYmcNNYdSY82s-0-5y4l4P13YRnpFjkhWM4aRTFylsL7dGO9YYM1wubEbvg",
+      "app_url": "https://play.google.com/store/apps/details?id=net.fidgetpop.squishy",
+      "idea_summary": "잠금화면에서 키캡을 누르는 ASMR 도파민 앱",
+      "analysis": {
+        "problem": "짧은 대기 시간의 무료함과 일상 스트레스를 즉각 해소할 간단한 도구 필요 [추론]",
+        "solution": "잠금화면을 ASMR 키캡 누르기 인터페이스로 활용, 즉각적인 만족감 제공 [추론]",
+        "target_user": "도파민 콘텐츠 선호 10~20대, ASMR 및 피젯 토이 관심 사용자 [추론]",
+        "unique_point": "고빈도 접점인 잠금화면에 ASMR 엔터테인먼트를 결합한 독특한 포지셔닝 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Squishy Toys ASMR",
+          "Antistress games",
+          "피젯 큐브 앱"
+        ],
+        "timing_reason": "도파민 콘텐츠 트렌드 지속, ASMR 앱 시장 성장 및 피젯 토이 디지털화 수요 [추론]",
+        "growth_potential": "한국·일본·동남아 10대 타겟 광고 수익 최적화 가능, 계절 테마 콘텐츠 추가 용이 [추론]"
+      },
+      "business": {
+        "monetization": "광고 수익 + 프리미엄 키캡 및 테마 IAP [추론]",
+        "pricing_suggestion": "무료 광고 기반 + 광고 제거 ₩1,900 1회 구매 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "2~3개월 [추론]",
+        "estimated_cost": "200~500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Android LiveWallpaper API",
+          "AudioManager",
+          "Lottie",
+          "HapticFeedback API"
+        ],
+        "key_features": [
+          "잠금화면 위젯 통합",
+          "키캡 클릭 ASMR 사운드",
+          "다양한 테마 스킨",
+          "햅틱 피드백"
+        ],
+        "clone_tip": "Android 잠금화면 커스터마이징 API 제약을 사전 파악 필수; iOS에서는 불가능한 Android 전용 차별화 영역 [추론]"
+      },
+      "scores": {
+        "novelty": 4,
+        "necessity": 2,
+        "timing": 4,
+        "tech_difficulty": 4,
+        "market_size": 4,
+        "competition": 3,
+        "profitability": 3,
+        "scalability": 3,
+        "overall": 6.8
+      },
+      "tags": [
+        "#1인개발가능",
+        "#B2C",
+        "#엔터테인먼트",
+        "#ASMR",
+        "#Android전용"
+      ],
+      "verdict": "도파민 콘텐츠 트렌드 탑승, Android 잠금화면 특화 차별점 명확",
+      "country": "jp"
+    },
+    {
+      "rank": 4,
+      "source_id": "0b61fa7ac69f3f4c354e8708",
+      "name": "Piik",
+      "developer": "Parallel Inc.",
+      "category": "Social Networking",
+      "icon": "https://play-lh.googleusercontent.com/vFterln8Bypd3sX0P82HgxI_PWQ2QZOeHlb2WnQutJFdvqmlyazKSDG4RtVnybw0D1TEfjvUHqdirdNJ0RVS9A",
+      "app_url": "https://play.google.com/store/apps/details?id=com.parallelcorp.piik",
+      "idea_summary": "팔로워 카운트 없는 관심사 기반 경량 소셜 앱",
+      "analysis": {
+        "problem": "기존 SNS는 팔로워 수·콘텐츠 품질 압박으로 가볍게 소통하기 어려움 [추론]",
+        "solution": "관심사 태그 기반으로 가볍게 연결하고 발견하는 경량 소셜 디스커버리 플랫폼 [추론]",
+        "target_user": "SNS 피로를 느끼는 10~30대, 취미 커뮤니티 연결을 원하는 사용자 [추론]",
+        "unique_point": "팔로워 카운트 없이 순수 관심사로만 연결하는 반(反) SNS 접근 [추측]"
+      },
+      "market": {
+        "competitors": [
+          "BeReal",
+          "Locket Widget",
+          "Gas",
+          "Poparazzi"
+        ],
+        "timing_reason": "SNS 피로감 증가, 소규모 진정성 소셜 앱 트렌드 지속, Z세대 대안 SNS 탐색 [추론]",
+        "growth_potential": "특정 커뮤니티 버티컬로 확장 가능하나 소셜 앱 네트워크 효과 달성이 최대 관건 [추론]"
+      },
+      "business": {
+        "monetization": "프리미엄 프로필, 타겟 광고, 커뮤니티 구독 [추론]",
+        "pricing_suggestion": "무료 기반 광고 수익 + 프리미엄 기능 월 2,900원 [추론]",
+        "revenue_potential": "중"
+      },
+      "dev_insight": {
+        "estimated_period": "5~8개월 [추론]",
+        "estimated_cost": "1,000~2,500만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Firebase",
+          "Algolia (관심사 검색)",
+          "WebSocket"
+        ],
+        "key_features": [
+          "관심사 태그 프로필",
+          "콘텐츠 디스커버리 피드",
+          "가벼운 이모지 반응",
+          "DM"
+        ],
+        "clone_tip": "소셜 앱의 핵심은 초기 커뮤니티 형성; 특정 니치(러닝, 독서 등)에 집중해 론칭 후 확장 전략 추천 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 3,
+        "timing": 3,
+        "tech_difficulty": 2,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 3,
+        "scalability": 4,
+        "overall": 6.5
+      },
+      "tags": [
+        "#B2C",
+        "#소셜",
+        "#커뮤니티",
+        "#SNS피로대안"
+      ],
+      "verdict": "SNS 피로 시대 경량 소셜, 네트워크 효과 달성이 최대 과제",
+      "country": "jp"
+    },
+    {
+      "rank": 5,
+      "source_id": "f8b2b904fd6df32a5aed3827",
+      "name": "DealSeek: Coupons & Discounts",
+      "developer": "DealSeek LLC",
+      "category": "Shopping",
+      "icon": "https://play-lh.googleusercontent.com/-BloZ64DbcUpLcfM6c9mHB_WvgynNPrT0Oe2Mbh6h82K5YermHsnB_CL0H4lNDTNXpz_shjM9XzrYgT1TRij",
+      "app_url": "https://play.google.com/store/apps/details?id=com.dealseekorg.dealseek",
+      "idea_summary": "AI로 최적 쿠폰·할인을 자동 탐색하는 쇼핑 보조",
+      "analysis": {
+        "problem": "온라인 쇼핑 시 여러 사이트에서 쿠폰을 직접 찾아야 하는 번거로움 [확인]",
+        "solution": "AI가 쇼핑 패턴을 분석해 관련 쿠폰·할인 코드를 자동으로 수집·제공 [추론]",
+        "target_user": "절약에 관심 있는 20~40대 활성 온라인 쇼퍼 [추론]",
+        "unique_point": "단순 쿠폰 집계가 아닌 AI 기반 개인화 할인 탐색 및 자동 적용 [추론]"
+      },
+      "market": {
+        "competitors": [
+          "Honey (PayPal)",
+          "Rakuten",
+          "Capital One Shopping"
+        ],
+        "timing_reason": "고물가 시대 절약 니즈 증가, 어필리에이트 마케팅 시장 성숙 [추론]",
+        "growth_potential": "어필리에이트 커미션 모델로 사용자 증가 대비 수익 확장성 높음 [추론]"
+      },
+      "business": {
+        "monetization": "어필리에이트 커미션 + 프리미엄 알림 구독 [추론]",
+        "pricing_suggestion": "무료 앱 유지 + 어필리에이트 수익 모델(사용자 비용 없음) [추론]",
+        "revenue_potential": "상"
+      },
+      "dev_insight": {
+        "estimated_period": "3~5개월 [추론]",
+        "estimated_cost": "500~1,000만원 [추론]",
+        "tech_stack": [
+          "Kotlin",
+          "Jsoup (웹 크롤링)",
+          "Firebase",
+          "Rakuten / CJ Affiliate API"
+        ],
+        "key_features": [
+          "쿠폰 자동 탐색",
+          "알림 설정",
+          "즐겨찾기 쇼핑몰 등록",
+          "할인 히스토리"
+        ],
+        "clone_tip": "어필리에이트 프로그램(Rakuten, CJ Affiliate) 가입이 수익 모델 핵심; 크롤링 법적 이슈 사전 검토 필수 [추론]"
+      },
+      "scores": {
+        "novelty": 3,
+        "necessity": 5,
+        "timing": 5,
+        "tech_difficulty": 3,
+        "market_size": 5,
+        "competition": 2,
+        "profitability": 4,
+        "scalability": 5,
+        "overall": 7.5
+      },
+      "tags": [
+        "#B2C",
+        "#쇼핑",
+        "#절약",
+        "#어필리에이트",
+        "#미국앱"
+      ],
+      "verdict": "고물가 시대 필수 앱, 어필리에이트 수익 모델로 확장성 우수",
+      "country": "us"
+    }
+  ],
+  "daily_insight": {
+    "trend_summary": "2026년 말 앱 시장은 AI 기능의 실용적 내재화(AI 녹음 노트, AI 게임 생성)와 감각적 도파민 콘텐츠(ASMR, 컬렉션 도감)가 양대 축을 형성하고 있다. 인디 개발자에게는 니치 버티컬(탐조, 뮤지션, 일본어 학습)에 AI를 결합한 소규모 고충성 앱이 가장 현실적인 기회 영역이다.",
+    "trend_details": [
+      "AI 기능이 별도 앱이 아닌 기존 카테고리(노트, 게임, 카메라)에 자연스럽게 내재화되는 트렌드 가속 [추론]",
+      "컬렉션·도감 형태의 UGC(사용자 생성 데이터) 앱이 높은 리텐션을 보이며 성장 [추론]",
+      "ASMR·도파민 콘텐츠가 엔터테인먼트 앱의 주류 메커닉으로 자리잡으며 잠금화면까지 확장 [추론]",
+      "고물가·경기침체 배경으로 절약·쿠폰·캐시백 앱 수요 지속 증가 [추론]",
+      "소셜 앱 피로감 대응으로 가볍고 진정성 있는 경량 소셜 플랫폼 실험이 증가 [추론]"
+    ],
+    "hot_categories": [
+      "AI 생산성",
+      "컬렉션/도감",
+      "ASMR 엔터테인먼트",
+      "절약/쿠폰",
+      "협업 창작"
+    ],
+    "opportunity": "AI + 특정 취미(탐조, 언어 학습, 뮤지션 등) 결합 버티컬 앱 — 대기업이 진입하기 어려운 초니치 영역에서 충성 사용자 기반 구축 가능 [추론]",
+    "action_item": "오늘 선정된 앱 중 '새찍도감' 또는 'RubyKake' 형태의 AI 비전 + 개인 컬렉션 구조를 자신의 관심 분야(식물, 곤충, 자동차 번호판 등)에 적용해 MVP 기획서 1장을 작성해볼 것"
+  },
+  "data_status": {}
+}

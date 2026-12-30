@@ -1,27 +1,31 @@
 {
-  "generatedAt": "2026-12-27T15:11:27.483Z",
+  "generatedAt": "2026-12-30T15:11:12.739Z",
   "period": {
     "current": "최근 7일",
     "previous": "7-14일 전"
   },
   "risingCategories": [
     {
-      "category": "Productivity",
-      "currentCount": 8,
-      "previousCount": 3,
-      "changePercent": 167,
+      "category": "Children's Entertainment",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
       "changeDirection": "up",
       "apps": [
-        "gtsync: Sync Tasks & Reminders",
-        "Private LLM - Offline AI Chat",
-        "비밀 투표",
-        "WordScreen - 켜자마자 영어 공부 ON",
-        "TypeDraw: Your Notebook",
-        "Tactly: AI 키보드 & 답장",
-        "노그미: AI 녹음 노트",
-        "setlog"
+        "tonies"
       ],
-      "avgScore": 7.375
+      "avgScore": 8
+    },
+    {
+      "category": "Photo Sharing",
+      "currentCount": 1,
+      "previousCount": 0,
+      "changePercent": 100,
+      "changeDirection": "up",
+      "apps": [
+        "Frameo: Share to photo frames"
+      ],
+      "avgScore": 7.8
     },
     {
       "category": "Travel",
@@ -46,18 +50,6 @@
         "スタンプ・どうぶつアートシール"
       ],
       "avgScore": 7.15
-    },
-    {
-      "category": "Artificial Intelligence",
-      "currentCount": 2,
-      "previousCount": 1,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "キャラぷ - 物語はキミ次第・AIチャット",
-        "모두의 AI - 모아이"
-      ],
-      "avgScore": 7.6
     },
     {
       "category": "Government Services",
@@ -170,18 +162,6 @@
       "avgScore": 7.2
     },
     {
-      "category": "Books",
-      "currentCount": 2,
-      "previousCount": 0,
-      "changePercent": 100,
-      "changeDirection": "up",
-      "apps": [
-        "리드모어 - 독서 기록을 깔끔하게",
-        "냥독 - 고양이와 독서 기록"
-      ],
-      "avgScore": 6.85
-    },
-    {
       "category": "Coins and Collectibles",
       "currentCount": 1,
       "previousCount": 0,
@@ -270,26 +250,36 @@
       "avgScore": 8.5
     },
     {
-      "category": "Games",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
+      "category": "Music",
+      "currentCount": 6,
+      "previousCount": 4,
+      "changePercent": 50,
       "changeDirection": "up",
       "apps": [
-        "Tapit - AI 게임 만들기"
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "Chord Lab",
+        "GLIMR: Strum Any Sound",
+        "Reel: 4트랙 레코더",
+        "Deck-Man: Cassette Player",
+        "Suno - AI Music & Songs Maker"
       ],
-      "avgScore": 8.5
+      "avgScore": 7.416666666666667
     },
     {
-      "category": "Transportation",
-      "currentCount": 1,
-      "previousCount": 0,
-      "changePercent": 100,
+      "category": "Productivity",
+      "currentCount": 6,
+      "previousCount": 4,
+      "changePercent": 50,
       "changeDirection": "up",
       "apps": [
-        "K패스 모두의카드, 기후동행 교통비 가이드"
+        "gtsync: Sync Tasks & Reminders",
+        "Private LLM - Offline AI Chat",
+        "비밀 투표",
+        "WordScreen - 켜자마자 영어 공부 ON",
+        "TypeDraw: Your Notebook",
+        "Tactly: AI 키보드 & 답장"
       ],
-      "avgScore": 6.5
+      "avgScore": 7.383333333333333
     },
     {
       "category": "Shopping",
@@ -303,62 +293,14 @@
         "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립"
       ],
       "avgScore": 7.5
-    },
-    {
-      "category": "Music",
-      "currentCount": 6,
-      "previousCount": 4,
-      "changePercent": 50,
-      "changeDirection": "up",
-      "apps": [
-        "Chord Lab",
-        "GLIMR: Strum Any Sound",
-        "Reel: 4트랙 레코더",
-        "Deck-Man: Cassette Player",
-        "Suno - AI Music & Songs Maker",
-        "Cuatro Cassette"
-      ],
-      "avgScore": 7.3
     }
   ],
   "decliningCategories": [
     {
-      "category": "Photo & Video",
+      "category": "Utilities",
       "currentCount": 5,
       "previousCount": 6,
       "changePercent": -17,
-      "changeDirection": "down",
-      "apps": [
-        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-        "tomatolayer - 레퍼런스 구도 카메라",
-        "AI 영상 편집 다듬이와 자막이",
-        "구도캠: AI 사진구도 가이드",
-        "ねこびんせん - 猫の交換日記"
-      ],
-      "avgScore": 7.5
-    },
-    {
-      "category": "Entertainment",
-      "currentCount": 7,
-      "previousCount": 9,
-      "changePercent": -22,
-      "changeDirection": "down",
-      "apps": [
-        "FreeDrama: Short Drama & Reels",
-        "huntnow(ハントナウ) - リアル鬼ごっこ",
-        "Defilade",
-        "Plotta: Chat in Comics",
-        "크랙 - 내가 주인공인 웹소설, AI 채팅",
-        "zeta: AI Chat, Story, Play",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR"
-      ],
-      "avgScore": 7.3
-    },
-    {
-      "category": "Utilities",
-      "currentCount": 5,
-      "previousCount": 7,
-      "changePercent": -29,
       "changeDirection": "down",
       "apps": [
         "メタモルキーボード",
@@ -371,20 +313,87 @@
     },
     {
       "category": "Lifestyle",
-      "currentCount": 4,
+      "currentCount": 6,
       "previousCount": 8,
-      "changePercent": -50,
+      "changePercent": -25,
       "changeDirection": "down",
       "apps": [
+        "DOOD - 매일을 그림일기로",
+        "공군 PTSD 알람",
         "LottaPaws - Collection Tracker",
         "Open Me Later",
         "mote - 사진으로 그리는 그림일기",
         "DuoFridge"
       ],
-      "avgScore": 7.175
+      "avgScore": 7.2
+    },
+    {
+      "category": "Entertainment",
+      "currentCount": 6,
+      "previousCount": 8,
+      "changePercent": -25,
+      "changeDirection": "down",
+      "apps": [
+        "FreeDrama: Short Drama & Reels",
+        "huntnow(ハントナウ) - リアル鬼ごっこ",
+        "Defilade",
+        "Plotta: Chat in Comics",
+        "크랙 - 내가 주인공인 웹소설, AI 채팅",
+        "zeta: AI Chat, Story, Play"
+      ],
+      "avgScore": 7.3500000000000005
+    },
+    {
+      "category": "Education",
+      "currentCount": 2,
+      "previousCount": 3,
+      "changePercent": -33,
+      "changeDirection": "down",
+      "apps": [
+        "Fahlo Animal Tracker",
+        "Deepstash: Smarter Every Day!"
+      ],
+      "avgScore": 7.75
+    },
+    {
+      "category": "Photo & Video",
+      "currentCount": 4,
+      "previousCount": 8,
+      "changePercent": -50,
+      "changeDirection": "down",
+      "apps": [
+        "Log to LUT",
+        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
+        "tomatolayer - 레퍼런스 구도 카메라",
+        "AI 영상 편집 다듬이와 자막이"
+      ],
+      "avgScore": 7.625
+    },
+    {
+      "category": "Health & Fitness",
+      "currentCount": 1,
+      "previousCount": 2,
+      "changePercent": -50,
+      "changeDirection": "down",
+      "apps": [
+        "Miles: Running Pet"
+      ],
+      "avgScore": 7.5
     }
   ],
   "stableCategories": [
+    {
+      "category": "Artificial Intelligence",
+      "currentCount": 2,
+      "previousCount": 2,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "피클: 나만의 AI 에이전트",
+        "キャラぷ - 物語はキミ次第・AIチャット"
+      ],
+      "avgScore": 8.35
+    },
     {
       "category": "News",
       "currentCount": 1,
@@ -409,6 +418,17 @@
       "avgScore": 6.8
     },
     {
+      "category": "Books",
+      "currentCount": 1,
+      "previousCount": 1,
+      "changePercent": 0,
+      "changeDirection": "stable",
+      "apps": [
+        "리드모어 - 독서 기록을 깔끔하게"
+      ],
+      "avgScore": 6.5
+    },
+    {
       "category": "Safety",
       "currentCount": 1,
       "previousCount": 1,
@@ -424,8 +444,17 @@
     {
       "keyword": "B2C",
       "category": "tag",
-      "count": 62,
+      "count": 61,
       "apps": [
+        "Log to LUT",
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "Miles: Running Pet",
+        "DOOD - 매일을 그림일기로",
+        "피클: 나만의 AI 에이전트",
+        "Fahlo Animal Tracker",
+        "tonies",
+        "Deepstash: Smarter Every Day!",
+        "Frameo: Share to photo frames",
         "듀얼샷 – 무음 듀얼 카메라 & 복붙",
         "メタモルキーボード",
         "LottaPaws - Collection Tracker",
@@ -477,24 +506,18 @@
         "スキマバイトはタイミー｜単発バイト・短期バイト探しアプリ",
         "크랙 - 내가 주인공인 웹소설, AI 채팅",
         "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "zeta: AI Chat, Story, Play",
-        "구도캠: AI 사진구도 가이드",
-        "노그미: AI 녹음 노트",
-        "냥독 - 고양이와 독서 기록",
-        "ねこびんせん - 猫の交換日記",
-        "Cuatro Cassette",
-        "Tapit - AI 게임 만들기",
-        "모두의 AI - 모아이",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "K패스 모두의카드, 기후동행 교통비 가이드",
-        "setlog"
+        "zeta: AI Chat, Story, Play"
       ]
     },
     {
       "keyword": "1인개발가능",
       "category": "tag",
-      "count": 43,
+      "count": 38,
       "apps": [
+        "Log to LUT",
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "Miles: Running Pet",
+        "DOOD - 매일을 그림일기로",
         "듀얼샷 – 무음 듀얼 카메라 & 복붙",
         "メタモルキーボード",
         "LottaPaws - Collection Tracker",
@@ -528,23 +551,16 @@
         "AI 영상 편집 다듬이와 자막이",
         "DuoFridge",
         "Sumline: 테이프 계산기",
-        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-        "구도캠: AI 사진구도 가이드",
-        "노그미: AI 녹음 노트",
-        "냥독 - 고양이와 독서 기록",
-        "ねこびんせん - 猫の交換日記",
-        "Cuatro Cassette",
-        "모두의 AI - 모아이",
-        "ぷにぽち - ロック画面のスクイーズ・キーキャップASMR",
-        "K패스 모두의카드, 기후동행 교통비 가이드",
-        "setlog"
+        "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립"
       ]
     },
     {
       "keyword": "AI",
       "category": "ai",
-      "count": 20,
+      "count": 18,
       "apps": [
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "피클: 나만의 AI 에이전트",
         "キャラぷ - 物語はキミ次第・AIチャット",
         "Private LLM - Offline AI Chat",
         "웰로",
@@ -559,18 +575,15 @@
         "AI 영상 편집 다듬이와 자막이",
         "Suno - AI Music & Songs Maker",
         "크랙 - 내가 주인공인 웹소설, AI 채팅",
-        "zeta: AI Chat, Story, Play",
-        "구도캠: AI 사진구도 가이드",
-        "노그미: AI 녹음 노트",
-        "Tapit - AI 게임 만들기",
-        "모두의 AI - 모아이"
+        "zeta: AI Chat, Story, Play"
       ]
     },
     {
       "keyword": "콘텐츠",
       "category": "creator",
-      "count": 8,
+      "count": 9,
       "apps": [
+        "tonies",
         "듀얼샷 – 무음 듀얼 카메라 & 복붙",
         "FreeDrama: Short Drama & Reels",
         "Open Me Later",
@@ -582,15 +595,17 @@
       ]
     },
     {
-      "keyword": "생산성",
-      "category": "productivity",
+      "keyword": "글로벌",
+      "category": "tag",
       "count": 7,
       "apps": [
-        "gtsync: Sync Tasks & Reminders",
-        "비밀 투표",
-        "TypeDraw: Your Notebook",
-        "노그미: AI 녹음 노트",
-        "setlog"
+        "피클: 나만의 AI 에이전트",
+        "Fahlo Animal Tracker",
+        "Deepstash: Smarter Every Day!",
+        "CoinScope: AI Identifier",
+        "Wander Weather",
+        "Moveira",
+        "Suno - AI Music & Songs Maker"
       ]
     },
     {
@@ -608,26 +623,51 @@
       ]
     },
     {
-      "keyword": "스트리밍",
-      "category": "creator",
-      "count": 5,
+      "keyword": "AR",
+      "category": "ar_vr",
+      "count": 6,
       "apps": [
-        "FreeDrama: Short Drama & Reels",
-        "VibeShort: AI Short Dramas",
-        "Deck-Man: Cassette Player",
-        "Cuatro Cassette"
+        "Deepstash: Smarter Every Day!",
+        "Frameo: Share to photo frames",
+        "CrimeRadar by TownTalk",
+        "Reel: 4트랙 레코더",
+        "CHARON DOT PAINT",
+        "Emochi: Chat With Character"
       ]
     },
     {
-      "keyword": "팀개발권장",
+      "keyword": "편집",
+      "category": "creator",
+      "count": 5,
+      "apps": [
+        "Log to LUT",
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "スタンプ・どうぶつアートシール",
+        "Scoopz: Real Life, Real Videos",
+        "AI 영상 편집 다듬이와 자막이"
+      ]
+    },
+    {
+      "keyword": "라이프스타일",
       "category": "tag",
       "count": 5,
       "apps": [
-        "당근 - 당신 근처의 지역 생활 커뮤니티",
-        "Scoopz: Real Life, Real Videos",
-        "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
-        "VibeShort: AI Short Dramas",
-        "Tapit - AI 게임 만들기"
+        "DOOD - 매일을 그림일기로",
+        "LottaPaws - Collection Tracker",
+        "Open Me Later",
+        "리드모어 - 독서 기록을 깔끔하게",
+        "Moveira"
+      ]
+    },
+    {
+      "keyword": "틈새시장",
+      "category": "tag",
+      "count": 4,
+      "apps": [
+        "공군 PTSD 알람",
+        "GLIMR: Strum Any Sound",
+        "DuctWise HVAC Duct Calculator",
+        "Defilade"
       ]
     },
     {
@@ -642,67 +682,54 @@
       ]
     },
     {
-      "keyword": "라이프스타일",
+      "keyword": "생산성",
+      "category": "productivity",
+      "count": 4,
+      "apps": [
+        "gtsync: Sync Tasks & Reminders",
+        "비밀 투표",
+        "TypeDraw: Your Notebook"
+      ]
+    },
+    {
+      "keyword": "스트리밍",
+      "category": "creator",
+      "count": 4,
+      "apps": [
+        "FreeDrama: Short Drama & Reels",
+        "VibeShort: AI Short Dramas",
+        "Deck-Man: Cassette Player"
+      ]
+    },
+    {
+      "keyword": "팀개발권장",
       "category": "tag",
       "count": 4,
       "apps": [
-        "LottaPaws - Collection Tracker",
-        "Open Me Later",
-        "리드모어 - 독서 기록을 깔끔하게",
-        "Moveira"
-      ]
-    },
-    {
-      "keyword": "AR",
-      "category": "ar_vr",
-      "count": 4,
-      "apps": [
-        "CrimeRadar by TownTalk",
-        "Reel: 4트랙 레코더",
-        "CHARON DOT PAINT",
-        "Emochi: Chat With Character"
-      ]
-    },
-    {
-      "keyword": "소셜",
-      "category": "social",
-      "count": 4,
-      "apps": [
-        "Emochi: Chat With Character",
+        "당근 - 당신 근처의 지역 생활 커뮤니티",
         "Scoopz: Real Life, Real Videos",
-        "huntnow(ハントナウ) - リアル鬼ごっこ",
-        "ねこびんせん - 猫の交換日記"
+        "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
+        "VibeShort: AI Short Dramas"
       ]
     },
     {
-      "keyword": "글로벌",
-      "category": "tag",
-      "count": 4,
-      "apps": [
-        "CoinScope: AI Identifier",
-        "Wander Weather",
-        "Moveira",
-        "Suno - AI Music & Songs Maker"
-      ]
-    },
-    {
-      "keyword": "캐릭터IP",
-      "category": "tag",
-      "count": 3,
-      "apps": [
-        "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-        "キャラぷ - 物語はキミ次第・AIチャット",
-        "냥독 - 고양이와 독서 기록"
-      ]
-    },
-    {
-      "keyword": "편집",
+      "keyword": "크리에이터",
       "category": "creator",
       "count": 3,
       "apps": [
-        "スタンプ・どうぶつアートシール",
-        "Scoopz: Real Life, Real Videos",
+        "Log to LUT",
+        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
         "AI 영상 편집 다듬이와 자막이"
+      ]
+    },
+    {
+      "keyword": "감성앱",
+      "category": "tag",
+      "count": 3,
+      "apps": [
+        "DOOD - 매일을 그림일기로",
+        "mote - 사진으로 그리는 그림일기",
+        "Deck-Man: Cassette Player"
       ]
     },
     {
@@ -716,13 +743,13 @@
       ]
     },
     {
-      "keyword": "틈새시장",
-      "category": "tag",
+      "keyword": "소셜",
+      "category": "social",
       "count": 3,
       "apps": [
-        "GLIMR: Strum Any Sound",
-        "DuctWise HVAC Duct Calculator",
-        "Defilade"
+        "Emochi: Chat With Character",
+        "Scoopz: Real Life, Real Videos",
+        "huntnow(ハントナウ) - リアル鬼ごっこ"
       ]
     },
     {
@@ -744,53 +771,44 @@
         "모두닥 - 안과/치과 최저가, 인증된 리뷰",
         "올웨이즈 - 올팜으로 키우는 신선 농작물"
       ]
-    },
-    {
-      "keyword": "크리에이터",
-      "category": "creator",
-      "count": 2,
-      "apps": [
-        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-        "AI 영상 편집 다듬이와 자막이"
-      ]
     }
   ],
   "pricingTrends": {
     "distribution": {
       "free": {
-        "count": 56,
-        "percent": 80,
+        "count": 54,
+        "percent": 77,
         "examples": [
-          "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-          "メタモルキーボード",
-          "LottaPaws - Collection Tracker"
+          "Log to LUT",
+          "Miles: Running Pet",
+          "DOOD - 매일을 그림일기로"
         ]
       },
       "freemium": {
         "count": 60,
         "percent": 86,
         "examples": [
-          "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-          "メタモルキーボード",
-          "LottaPaws - Collection Tracker"
+          "Log to LUT",
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "Miles: Running Pet"
         ]
       },
       "subscription": {
-        "count": 44,
-        "percent": 63,
+        "count": 46,
+        "percent": 66,
         "examples": [
-          "メタモルキーボード",
-          "LottaPaws - Collection Tracker",
-          "gtsync: Sync Tasks & Reminders"
+          "Log to LUT",
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "Miles: Running Pet"
         ]
       },
       "onetime": {
-        "count": 27,
-        "percent": 39,
+        "count": 25,
+        "percent": 36,
         "examples": [
-          "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-          "メタモルキーボード",
-          "Manager for Scooters"
+          "Log to LUT",
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "Fahlo Animal Tracker"
         ]
       },
       "unknown": {
@@ -804,9 +822,9 @@
       "count": 60,
       "percent": 86,
       "examples": [
-        "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-        "メタモルキーボード",
-        "LottaPaws - Collection Tracker"
+        "Log to LUT",
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "Miles: Running Pet"
       ]
     },
     "insight": "구독 모델이 주류. 안정적 수익을 위한 구독 전환 전략이 중요."
@@ -815,20 +833,32 @@
     "trends": [
       {
         "tech": "ai",
-        "count": 21,
-        "percent": 30,
+        "count": 19,
+        "percent": 27,
         "apps": [
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "피클: 나만의 AI 에이전트",
           "キャラぷ - 物語はキミ次第・AIチャット",
           "Private LLM - Offline AI Chat",
-          "웰로",
-          "CHARON DOT PAINT",
-          "Emochi: Chat With Character"
+          "웰로"
+        ]
+      },
+      {
+        "tech": "ar_vr",
+        "count": 10,
+        "percent": 14,
+        "apps": [
+          "Deepstash: Smarter Every Day!",
+          "Frameo: Share to photo frames",
+          "メタモルキーボード",
+          "FreeDrama: Short Drama & Reels",
+          "Open Me Later"
         ]
       },
       {
         "tech": "social",
-        "count": 11,
-        "percent": 16,
+        "count": 10,
+        "percent": 14,
         "apps": [
           "현지뉴스",
           "tomatolayer - 레퍼런스 구도 카메라",
@@ -838,39 +868,25 @@
         ]
       },
       {
-        "tech": "ar_vr",
-        "count": 8,
-        "percent": 11,
-        "apps": [
-          "メタモルキーボード",
-          "FreeDrama: Short Drama & Reels",
-          "Open Me Later",
-          "CrimeRadar by TownTalk",
-          "CHARON DOT PAINT"
-        ]
-      },
-      {
         "tech": "creator",
-        "count": 6,
-        "percent": 9,
+        "count": 9,
+        "percent": 13,
         "apps": [
+          "Log to LUT",
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "tonies",
           "듀얼샷 – 무음 듀얼 카메라 & 복붙",
-          "FreeDrama: Short Drama & Reels",
-          "Open Me Later",
-          "VibeShort: AI Short Dramas",
-          "Plotta: Chat in Comics"
+          "FreeDrama: Short Drama & Reels"
         ]
       },
       {
         "tech": "productivity",
-        "count": 5,
-        "percent": 7,
+        "count": 3,
+        "percent": 4,
         "apps": [
           "gtsync: Sync Tasks & Reminders",
           "폴센트 - 최저가 알림ㆍ가격비교ㆍ경유쇼핑ㆍ핫딜",
-          "DuoFridge",
-          "Tapit - AI 게임 만들기",
-          "setlog"
+          "DuoFridge"
         ]
       },
       {
@@ -893,21 +909,45 @@
     ],
     "dominant": {
       "tech": "ai",
-      "count": 21,
-      "percent": 30,
+      "count": 19,
+      "percent": 27,
       "apps": [
+        "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+        "피클: 나만의 AI 에이전트",
         "キャラぷ - 物語はキミ次第・AIチャット",
         "Private LLM - Offline AI Chat",
-        "웰로",
-        "CHARON DOT PAINT",
-        "Emochi: Chat With Character"
+        "웰로"
       ]
     },
     "emerging": [
       {
+        "tech": "ai",
+        "count": 19,
+        "percent": 27,
+        "apps": [
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "피클: 나만의 AI 에이전트",
+          "キャラぷ - 物語はキミ次第・AIチャット",
+          "Private LLM - Offline AI Chat",
+          "웰로"
+        ]
+      },
+      {
+        "tech": "ar_vr",
+        "count": 10,
+        "percent": 14,
+        "apps": [
+          "Deepstash: Smarter Every Day!",
+          "Frameo: Share to photo frames",
+          "メタモルキーボード",
+          "FreeDrama: Short Drama & Reels",
+          "Open Me Later"
+        ]
+      },
+      {
         "tech": "social",
-        "count": 11,
-        "percent": 16,
+        "count": 10,
+        "percent": 14,
         "apps": [
           "현지뉴스",
           "tomatolayer - 레퍼런스 구도 카메라",
@@ -917,20 +957,34 @@
         ]
       },
       {
-        "tech": "ar_vr",
-        "count": 8,
-        "percent": 11,
+        "tech": "creator",
+        "count": 9,
+        "percent": 13,
         "apps": [
-          "メタモルキーボード",
-          "FreeDrama: Short Drama & Reels",
-          "Open Me Later",
-          "CrimeRadar by TownTalk",
-          "CHARON DOT PAINT"
+          "Log to LUT",
+          "Mai Drum 마이드럼 스튜디오 - 드럼 악보 채보",
+          "tonies",
+          "듀얼샷 – 무음 듀얼 카메라 & 복붙",
+          "FreeDrama: Short Drama & Reels"
         ]
       }
     ]
   },
   "opportunities": [
+    {
+      "type": "rising_category",
+      "title": "Children's Entertainment 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Children's Entertainment"
+    },
+    {
+      "type": "rising_category",
+      "title": "Photo Sharing 카테고리 급부상",
+      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
+      "confidence": "high",
+      "category": "Photo Sharing"
+    },
     {
       "type": "rising_category",
       "title": "Travel 카테고리 급부상",
@@ -944,13 +998,6 @@
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
       "category": "Personalization"
-    },
-    {
-      "type": "rising_category",
-      "title": "Artificial Intelligence 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Artificial Intelligence"
     },
     {
       "type": "rising_category",
@@ -1024,13 +1071,6 @@
     },
     {
       "type": "rising_category",
-      "title": "Books 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Books"
-    },
-    {
-      "type": "rising_category",
       "title": "Coins and Collectibles 카테고리 급부상",
       "description": "100% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
@@ -1087,20 +1127,6 @@
     },
     {
       "type": "rising_category",
-      "title": "Games 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Games"
-    },
-    {
-      "type": "rising_category",
-      "title": "Transportation 카테고리 급부상",
-      "description": "100% 증가했지만 앱 수가 적어 진입 기회",
-      "confidence": "high",
-      "category": "Transportation"
-    },
-    {
-      "type": "rising_category",
       "title": "Shopping 카테고리 급부상",
       "description": "50% 증가했지만 앱 수가 적어 진입 기회",
       "confidence": "high",
@@ -1109,27 +1135,27 @@
     {
       "type": "tech_trend",
       "title": "AI 기능 통합 트렌드",
-      "description": "30%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
+      "description": "27%의 앱이 AI 기능 포함. AI 미적용 카테고리에서 차별화 기회",
       "confidence": "high",
       "tech": "ai"
     }
   ],
   "insight": {
-    "trend_summary": "Productivity 카테고리가 167% 급성장하며 생산성 도구 수요가 폭발적으로 증가하고 있고, AI 기능을 탑재한 앱이 전체의 30%를 차지하며 AI 통합이 새로운 기본값이 되고 있습니다. '1인개발가능' 태그가 43회로 높은 빈도를 보여, 소규모 팀이나 개인 개발자에게 유리한 시장 환경이 형성되고 있습니다.",
+    "trend_summary": "이번 주 앱 시장은 Travel, Personalization, Children's Entertainment 등 다양한 카테고리가 동시에 급부상하며 틈새 시장 기회가 폭발적으로 열리고 있습니다. '1인개발가능' 태그가 38회로 높은 빈도를 보이며 인디 개발자 친화적 아이디어에 대한 관심이 높고, AI 기능은 27%의 앱에 통합되어 이제 기본 차별화 요소로 자리잡고 있습니다.",
     "trend_details": [
-      "Productivity 카테고리 167% 급등 — 연말연시 목표 설정 시즌과 맞물려 생산성 앱 수요가 집중 상승 중",
-      "AI 통합이 표준화되는 가운데 Travel, Personalization, Health 등 비AI 카테고리에서 AI 접목 시 차별화 여지가 큼",
-      "Freemium(86%) + Subscription(63%) 조합이 지배적 수익 모델로, 무료 진입 후 구독 전환 전략이 시장 표준으로 자리잡음"
+      "Travel 및 Weather 카테고리 동시 급부상: 연말연시 여행 수요와 맞물려 위치 기반, 날씨 연동 여행 앱의 진입 적기",
+      "AI 기능 통합이 27%까지 확대되었지만 아직 73%의 앱은 AI 미적용 상태로, AI를 접목한 기존 카테고리 재해석이 유효한 전략",
+      "Freemium 모델이 86%로 압도적 우위를 차지하며 무료 진입 후 구독 전환 구조가 현재 시장의 표준 수익 모델로 정착"
     ],
     "hot_categories": [
-      "Productivity",
-      "Artificial Intelligence",
       "Travel",
       "Personalization",
-      "Health & Medical"
+      "Children's Entertainment",
+      "AI Character Chat",
+      "Social Video"
     ],
-    "opportunity": "Travel 및 Personalization 카테고리는 100% 급성장했음에도 진입 앱 수가 적어, AI 기능을 결합한 개인화 여행 플래너나 맞춤형 루틴 앱이 블루오션 포지션을 선점할 수 있습니다.",
-    "action_item": "생산성 또는 여행 카테고리에서 AI 기반 핵심 기능 하나를 Freemium 모델로 1월 초 출시 목표로 MVP를 설계하세요.",
-    "weekly_theme": "AI 생산성 도구"
+    "opportunity": "AI 기능을 접목한 어린이 엔터테인먼트 또는 여행 개인화 앱이 경쟁이 적은 급성장 카테고리에서 1인 개발자도 빠르게 선점할 수 있는 가장 유망한 기회 영역입니다.",
+    "action_item": "Travel 또는 Personalization 카테고리에서 AI 기반 간단한 MVP를 Freemium 모델로 출시하고, '1인개발가능' + '글로벌' 태그 조합으로 포지셔닝하여 연초 시장 선점을 노리세요.",
+    "weekly_theme": "AI 틈새 선점"
   }
 }
